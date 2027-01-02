@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: jaspMetaAnalysis 0.95.5\n"
 "POT-Creation-Date: 2026-11-28 02:32\n"
-"PO-Revision-Date: 2026-12-25 04:51+0000\n"
+"PO-Revision-Date: 2027-01-02 09:09+0000\n"
 "Last-Translator: 陳正昌 <chencc99@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Chinese (Traditional Han script) <https://hosted.weblate.org/"
 "projects/jasp/jaspmetaanalysis-r/zh_Hant/>\n"
@@ -379,7 +379,7 @@ msgid "Subgroup: %1$s"
 msgstr "子群：%1$s"
 
 msgid "%1$s (%2$s)"
-msgstr "%1$s（%2$s）"
+msgstr ""
 
 msgid "Profile Likelihood Plot"
 msgstr "剖面概似圖"
@@ -676,7 +676,7 @@ msgid "Moderation: %1$s"
 msgstr "調節作用：%1$s"
 
 msgid "%s%% CI"
-msgstr "%s%% 可信區間（CI）"
+msgstr "%s%% 信賴區間"
 
 msgid "%s%% PI"
 msgstr "%s%% 預測區間"
@@ -942,7 +942,7 @@ msgid "Subgroup %1$s"
 msgstr "子群 %1$s："
 
 msgid "%1$s: %2$s"
-msgstr "%1$s：%2$s"
+msgstr "%1$s: %2$s"
 
 msgid ""
 "NAs in the %1$s were introduced due to the %2$s transformation. Please "
@@ -1848,9 +1848,8 @@ msgstr "調整後效果"
 msgid "Funnel Plot Asymmetry Tests"
 msgstr "漏斗圖不對稱性檢定"
 
-#, fuzzy
 msgid "Statistic"
-msgstr "t 統計量"
+msgstr "統計量"
 
 msgid "Asymmetry tests require at least 10 comparisons."
 msgstr ""
@@ -2981,7 +2980,7 @@ msgid "RoBMA R Code"
 msgstr "RoBMA R 程式碼"
 
 msgid "Model Specification"
-msgstr "模型規格"
+msgstr "模型設定"
 
 msgid "Model Components"
 msgstr "模型組成"
