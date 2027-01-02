@@ -2,9 +2,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: JASP 0.9.2\n"
 "POT-Creation-Date: 2026-11-28 02:32\n"
-"PO-Revision-Date: 2026-12-25 04:51+0000\n"
-"Last-Translator: Jose Ramon Rueda <joserra@users.noreply.hosted.weblate.org>"
-"\n"
+"PO-Revision-Date: 2026-12-28 18:42+0000\n"
+"Last-Translator: ecadrian <ecadrian@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Spanish <https://hosted.weblate.org/projects/jasp/"
 "jaspmetaanalysis-r/es/>\n"
 "Language: es\n"
@@ -54,7 +53,7 @@ msgid "Observed"
 msgstr "Observado"
 
 msgid "Effect size"
-msgstr "Magnitud del efecto"
+msgstr "Tamaño del efecto"
 
 msgid "Prior"
 msgstr "Previa"
@@ -63,7 +62,7 @@ msgid "Overall effect size"
 msgstr "Magnitud global del efecto"
 
 msgid "Effect Size"
-msgstr "Magnitud del efecto"
+msgstr "Tamaño del Efecto"
 
 msgid "Heterogeneity"
 msgstr "Heterogeneidad"
@@ -424,13 +423,16 @@ msgid ""
 "Profile likelihood is not available for models that contain meta-regression "
 "on heterogeneity."
 msgstr ""
-"La vesomilitud de perfil no está disponible para modelos con Meta-Regresión "
-"sobre heterogeneidad."
+"La verosimilitud del perfil no está disponible para modelos con Meta-"
+"Regresión sobre heterogeneidad."
 
 msgid ""
 "Profile likelihood is not available for equal effects, fixed effects, or "
 "unrestricted weighted least squares models."
 msgstr ""
+"La verosimilitud del perfil no está disponible para modelos de efectos "
+"iguales, de efectos fijos ni de mínimos cuadrados ponderados sin "
+"restricciones."
 
 msgid "Baujat Plot"
 msgstr "Gráfico de Baujat"
@@ -455,7 +457,7 @@ msgid "Residual Value"
 msgstr "Valor del Error"
 
 msgid "Standard Error"
-msgstr "Error Típico"
+msgstr "Error típico"
 
 msgid "Profile Likelihood"
 msgstr "Verosimilitud del perfil"
@@ -574,7 +576,7 @@ msgid "Level"
 msgstr "Nivel"
 
 msgid "Estimate"
-msgstr "Estimar"
+msgstr "Estimación"
 
 msgid "Heterogeneity Level"
 msgstr "Nivel de Heterogeneidad"
@@ -747,10 +749,10 @@ msgid "Moderation: %1$s"
 msgstr "Moderación: %1$s"
 
 msgid "%s%% CI"
-msgstr "IC del %s%%"
+msgstr "IC do %s%%"
 
 msgid "%s%% PI"
-msgstr "IP del %s%%"
+msgstr "IP do %s%%"
 
 msgid "Subgroup"
 msgstr "Subgrupo"
@@ -943,7 +945,7 @@ msgid "Subgroup differences"
 msgstr "Diferencias de subgrupos"
 
 msgid "Model Summary"
-msgstr "Resumen del Modelo"
+msgstr "Resumen del modelo"
 
 msgid "Meta-Analytic Tests"
 msgstr "Contrastes Meta-Analíticos"
@@ -1630,9 +1632,8 @@ msgstr ""
 msgid "Computing Contribution Matrix"
 msgstr ""
 
-#, fuzzy
 msgid "Contribution Matrix"
-msgstr "Matriz de correlaciones"
+msgstr "Matriz de contribuciones"
 
 #, fuzzy
 msgid "Network comparison"
@@ -2002,9 +2003,8 @@ msgstr ""
 msgid "vs. %1$s"
 msgstr ""
 
-#, fuzzy
 msgid "Small-Study Effects"
-msgstr "Efectos estimados del estudio"
+msgstr "Efectos de estudio pequeño"
 
 msgid "Comparison-Adjusted Funnel Plot"
 msgstr ""
@@ -2179,9 +2179,8 @@ msgstr ""
 msgid "Subgroup '%1$s'"
 msgstr "Subgrupo %1$s"
 
-#, fuzzy
 msgid "%1$s: the results could not be computed: %2$s"
-msgstr "No se pueden calcular los diagnósticos caso a caso: %1$s"
+msgstr "%1$s: Los resultados no se pueden calcular: %2$s"
 
 msgid ""
 "The ranking is not available because some treatment comparisons are not "
@@ -2247,12 +2246,11 @@ msgstr ""
 msgid "Additive model"
 msgstr ""
 
-#, fuzzy
 msgid "Standard model"
-msgstr "Error Típico"
+msgstr "Modelo estándar"
 
 msgid "Total"
-msgstr ""
+msgstr "Total"
 
 msgid "Within designs"
 msgstr ""
@@ -2317,9 +2315,8 @@ msgstr ""
 msgid "League Table"
 msgstr ""
 
-#, fuzzy
 msgid "The treatments could not be ordered by the ranking: %1$s"
-msgstr "No se pueden calcular los diagnósticos caso a caso: %1$s"
+msgstr "Los tratamientos no se pueden ordenar según el ranking: %1$s"
 
 msgid ""
 "Lower triangle: network estimates of the column treatment versus the row "
@@ -2929,22 +2926,19 @@ msgstr "Estimaciones de los Efectos Fijos"
 msgid "The coefficient is not transformed."
 msgstr ""
 
-#, fuzzy
 msgid "Results are based on the %1$s model."
-msgstr "Los diagnósticos se basan en el modelo no conglomerado."
+msgstr "Los resultados se basan en el modelo %1$s."
 
 msgid ""
 "Results are based on the %1$s model: the PET adjusted effect test resulted "
 "in %2$s (threshold %3$s)."
 msgstr ""
 
-#, fuzzy
 msgid "Standard error (PET)"
-msgstr "Error típico"
+msgstr "Error típico (PET)"
 
-#, fuzzy
 msgid "Standard error² (PEESE)"
-msgstr "Error típico"
+msgstr "Error² típico (PEESE)"
 
 msgid ""
 "The unaffected level is not present in the no-selection variable. Choose an "
@@ -2971,9 +2965,8 @@ msgid ""
 "(%1$i)."
 msgstr ""
 
-#, fuzzy
 msgid "The PET model could not be estimated: %1$s"
-msgstr "No se pueden calcular los diagnósticos caso a caso: %1$s"
+msgstr "El modelo PET no se pudo estimar: %1$s"
 
 msgid ""
 "The PET model for subgroup '%1$s' could not be estimated because there are "
@@ -3186,7 +3179,7 @@ msgid "Moderation: Estimated Marginal Means"
 msgstr "Moderación: Medias marginales estimadas"
 
 msgid "Weight Function"
-msgstr "Función de Ponderación"
+msgstr "Función de ponderación"
 
 msgid "PET-PEESE"
 msgstr "PET-PEESE"
@@ -3325,9 +3318,8 @@ msgstr ""
 "Actualmente, los términos de interacción no son posibles en Meta-Análisis "
 "Bayesianos."
 
-#, fuzzy
 msgid "Model %1$i"
-msgstr "Ajuste del modelo"
+msgstr "Modelo %1$i"
 
 #, fuzzy
 msgid "Model Comparison"
@@ -3439,110 +3431,99 @@ msgstr "Especificación del Modelo"
 msgid "None (unadjusted)"
 msgstr "Efectos aleatorios (ajustados)"
 
-#, fuzzy
 msgid "Step function"
-msgstr "Función de Ponderación"
+msgstr "Función de etapa"
 
 msgid "Beta"
-msgstr ""
+msgstr "Beta"
 
 msgid "Half-normal"
-msgstr ""
+msgstr "Mitad-Normal"
 
-#, fuzzy
 msgid "Negative exponential"
-msgstr "Exponencial"
+msgstr "Exponencial negativa"
 
 msgid "Logistic"
-msgstr ""
+msgstr "Logística"
 
 msgid "Negative exponential power"
-msgstr ""
+msgstr "Potencia de la exponencial negativa"
 
-#, fuzzy
 msgid "Truncation"
-msgstr "Iteración"
+msgstr "Truncamiento"
 
-#, fuzzy
 msgid "Estimated truncation"
-msgstr "Efectos estimados del estudio"
+msgstr "Truncamiento estimado"
 
-#, fuzzy
 msgid "Variance"
-msgstr "Covarianza"
+msgstr "Varianza"
 
-#, fuzzy
 msgid "Inverse sample size"
-msgstr "Tamaño de la muestra"
+msgstr "Tamaño inverso de la muestra"
 
 msgid "Inverse square root sample size"
-msgstr ""
+msgstr "Raíz cuadrada de la inversa del tamaño muestral"
 
 msgid "; ordinal"
-msgstr ""
+msgstr "; ordinal"
 
 msgid "; two-sided"
-msgstr ""
+msgstr "; bilateral"
 
-#, fuzzy
 msgid "; one-sided"
-msgstr "Valor P (unilateral)"
+msgstr "; unilateral"
 
-#, fuzzy
 msgid "; sample size: %1$s"
-msgstr "Tamaño de la muestra"
+msgstr "; tamaño muestral: %1$s"
 
 msgid "; unscaled precision"
-msgstr ""
+msgstr "; precisión no escalada"
 
-#, fuzzy
 msgid "Publication bias test: not available"
-msgstr "Sesgo de publicación: %1$s"
+msgstr "Contraste de sesgo de publicación: no disponible"
 
 msgid "Precision index: %1$.3f"
-msgstr ""
+msgstr "Índice de precisión: %1$.3f"
 
-#, fuzzy
 msgid "P-value"
 msgstr "Valor P"
 
-#, fuzzy
 msgid "P-value (two-sided)"
-msgstr "Valor P (unilateral)"
+msgstr "Valor P (bilateral)"
 
-#, fuzzy
 msgid "P-value (one-sided)"
 msgstr "Valor P (unilateral)"
 
 msgid "Relative selection likelihood"
-msgstr ""
+msgstr "Verosimilitud relativa de la selección"
 
 msgid "No fitted model is available for profile likelihood diagnostics."
 msgstr ""
+"No hay disponible ningún modelo ajustado para diagnósticos de la "
+"verosimilitud del perfil."
 
-#, fuzzy
 msgid "The model could not be fitted: %1$s"
-msgstr "No se pueden calcular los diagnósticos caso a caso: %1$s"
+msgstr "No se puede ajustar el modelo: %1$s"
 
-#, fuzzy
 msgid ""
 "Profile likelihood diagnostics are not available for ordinal selection "
 "models."
 msgstr ""
-"La vesomilitud de perfil no está disponible para modelos con Meta-Regresión "
-"sobre heterogeneidad."
+"Los diagnósticos de la verosimilitud del perfil no están disponibles para "
+"modelos ordinales de selección."
 
 msgid "There are no free heterogeneity or selection parameters to profile."
-msgstr ""
+msgstr "No hay heterogeneidad libre ni parámetros de selección para el perfil."
 
 msgid "Selection Parameter %1$i"
-msgstr ""
+msgstr "Parámetro %1$i de selección"
 
 msgid "Fewer than two finite profile likelihood values are available."
 msgstr ""
+"Hay disponibles menos de dos valores finitos de verosimilitud del perfil."
 
 msgid "R code unavailable until the specification is valid: %1$s"
-msgstr ""
+msgstr "Código de R no disponible hasta que la especificación es válida: %1$s"
 
 msgid "R Code"
 msgstr "Código de R"
@@ -3551,6 +3532,8 @@ msgid ""
 "Selection p-values were supplied rather than calculated from effect sizes "
 "and standard errors."
 msgstr ""
+"Los valores P de la selección se proporcionaron en lugar de calcularse a "
+"partir de las magnitudes de efectos y errores típicos."
 
 msgid ""
 "Coefficient standard errors could not be estimated. Wald tests and "
@@ -3591,9 +3574,8 @@ msgstr "Estimaciones de parámetros del embudo bajo H₁"
 msgid "Selection uses two-sided p-values."
 msgstr ""
 
-#, fuzzy
 msgid "Expected effect direction: %1$s."
-msgstr "Magnitud del efecto (coef: %1$s)"
+msgstr "Dirección esperada del efecto: %1$s."
 
 msgid ""
 "Fixed selection parameters have no standard errors or confidence intervals."
@@ -3675,13 +3657,11 @@ msgstr "Resumen de coeficientes"
 msgid "Computed Estimates Summary"
 msgstr "Resumen de estimaciones calculadas"
 
-#, fuzzy
 msgid "Results are based on the WAAP model."
-msgstr "Los diagnósticos se basan en el modelo no conglomerado."
+msgstr "Los resultados se basan en el modelo WAAP."
 
-#, fuzzy
 msgid "Results are based on the WLS model. %1$s"
-msgstr "Los diagnósticos se basan en el modelo no conglomerado."
+msgstr "Los resultados se basan en el modelo MCP. %1$s"
 
 msgid ""
 "Results are based on the WLS model: the WAAP model requires at least %1$i "
@@ -3701,13 +3681,11 @@ msgstr ""
 msgid "The power is evaluated at the pooled effect of the WLS model."
 msgstr ""
 
-#, fuzzy
 msgid "The power of the estimates could not be computed: %1$s"
-msgstr "No se pueden calcular los diagnósticos caso a caso: %1$s"
+msgstr "La potencia de las estimaciones no se puede calcular : %1$s"
 
-#, fuzzy
 msgid "The WAAP model failed: %1$s"
-msgstr "No se pueden calcular los diagnósticos caso a caso: %1$s"
+msgstr "Falló el modelo WAAP: %1$s"
 
 msgid ""
 "The moderators of the WAAP model are not estimable from the retained "
