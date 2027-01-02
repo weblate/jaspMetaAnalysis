@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: jaspMetaAnalysis 0.97.5\n"
 "POT-Creation-Date: 2026-11-28 02:32\n"
-"PO-Revision-Date: 2027-01-02 11:27+0000\n"
+"PO-Revision-Date: 2027-01-02 11:37+0000\n"
 "Last-Translator: Daniel Nylander "
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/jasp/"
@@ -51,7 +51,7 @@ msgid "Estimated"
 msgstr "Skattade"
 
 msgid "Observed"
-msgstr "Observerade"
+msgstr "Observerat"
 
 msgid "Effect size"
 msgstr "Effektstorlek"
@@ -263,7 +263,7 @@ msgid "Model Probabilities"
 msgstr "Modellsannolikheter"
 
 msgid "Posterior"
-msgstr "Posteriorfördelning"
+msgstr "Posterior"
 
 msgid "Fixed H%s"
 msgstr "Fast H%s"
@@ -449,7 +449,7 @@ msgid "Residual Value"
 msgstr "Residualvärde"
 
 msgid "Standard Error"
-msgstr "Standardfel"
+msgstr "Medelfel"
 
 msgid "Profile Likelihood"
 msgstr "Profillikelihood"
@@ -733,7 +733,7 @@ msgid "Moderation: %1$s"
 msgstr "Moderering: %1$s"
 
 msgid "%s%% CI"
-msgstr "%s %% KI"
+msgstr "%s %% intervall"
 
 msgid "%s%% PI"
 msgstr "%s %% prediktionsintervall"
@@ -1266,7 +1266,7 @@ msgid "Gaussian"
 msgstr "Gaussisk"
 
 msgid "Linear"
-msgstr "Linjär"
+msgstr "linjär"
 
 msgid "Rational Quadratic"
 msgstr "Rationellt kvadratisk"
@@ -2147,7 +2147,7 @@ msgid "Rankogram"
 msgstr "Rangdiagram"
 
 msgid "Rank"
-msgstr "Rang"
+msgstr "Rangbaserad"
 
 msgid "Cumulative probability"
 msgstr "Kumulativ sannolikhet"
@@ -3179,7 +3179,7 @@ msgid "Publication bias"
 msgstr "Publikationsbias"
 
 msgid "Baseline"
-msgstr "Baslinje"
+msgstr "Basnivå"
 
 msgid "Inclusion BF"
 msgstr "Inklusions-BF"
