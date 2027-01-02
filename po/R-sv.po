@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: jaspMetaAnalysis 0.97.5\n"
 "POT-Creation-Date: 2026-11-28 02:32\n"
-"PO-Revision-Date: 2027-01-02 09:15+0000\n"
+"PO-Revision-Date: 2027-01-02 09:20+0000\n"
 "Last-Translator: Daniel Nylander "
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/jasp/"
@@ -18,10 +18,10 @@ msgid "There must be at least one observation in each group."
 msgstr "Det måste finnas minst en observation i varje grupp."
 
 msgid "Forest Plot"
-msgstr ""
+msgstr "Skogsdiagram"
 
 msgid "Study"
-msgstr ""
+msgstr "Studie"
 
 msgid "Observed study effects"
 msgstr "Observerade studieeffekter"
@@ -33,7 +33,7 @@ msgid "Observed and estimated study effects"
 msgstr "Observerade och skattade studieeffekter"
 
 msgid "Cumulative forest plot"
-msgstr ""
+msgstr "Kumulativt skogsdiagram"
 
 msgid "Fixed effects"
 msgstr ""
@@ -54,7 +54,7 @@ msgid "Observed"
 msgstr ""
 
 msgid "Effect size"
-msgstr ""
+msgstr "Effektstorlek"
 
 msgid "Prior"
 msgstr ""
@@ -63,10 +63,10 @@ msgid "Overall effect size"
 msgstr ""
 
 msgid "Effect Size"
-msgstr ""
+msgstr "Effektstorlek"
 
 msgid "Heterogeneity"
-msgstr ""
+msgstr "Heterogenitet"
 
 msgid "Density"
 msgstr "Täthet"
@@ -99,7 +99,7 @@ msgid "Bayes factors heterogeneity"
 msgstr "Bayesfaktorer för heterogenitet"
 
 msgid "Posterior model probabilities"
-msgstr ""
+msgstr "Posteriora modellsannolikheter"
 
 msgid "Evidence for random effects"
 msgstr "Evidens för slumpmässiga effekter"
@@ -286,7 +286,7 @@ msgid ""
 msgstr ""
 
 msgid "Prior and posterior plot"
-msgstr ""
+msgstr "Diagram över prior- och posteriorfördelning"
 
 msgid "Value"
 msgstr ""
@@ -441,7 +441,7 @@ msgid "Heterogeneity Meta-Regression Variance Inflation"
 msgstr "Variansinflation i metaregression för heterogenitet"
 
 msgid "Parameters"
-msgstr ""
+msgstr "Parametrar"
 
 msgid "VIF"
 msgstr "VIF"
@@ -471,13 +471,13 @@ msgid "Covariance ratio"
 msgstr "Kovarianskvot"
 
 msgid "𝜏"
-msgstr ""
+msgstr "𝜏"
 
 msgid "Leave One Out"
 msgstr "Uteslut en i taget"
 
 msgid "𝜏²"
-msgstr ""
+msgstr "𝜏²"
 
 msgid "Qₑ"
 msgstr "Qₑ"
@@ -489,7 +489,7 @@ msgid "Weight"
 msgstr ""
 
 msgid "Difference in coefficients"
-msgstr ""
+msgstr "Skillnad i koefficienter"
 
 msgid "Influential"
 msgstr "Inflytelserik"
@@ -522,7 +522,7 @@ msgid "Adjusted Estimate"
 msgstr "Justerad skattning"
 
 msgid "Estimated Marginal Means"
-msgstr ""
+msgstr "Skattade marginalmedelvärden"
 
 msgid "Level"
 msgstr "Nivå"
@@ -537,7 +537,7 @@ msgid "t"
 msgstr "t"
 
 msgid "z"
-msgstr ""
+msgstr "z"
 
 msgid "df"
 msgstr ""
@@ -546,7 +546,7 @@ msgid "p"
 msgstr "p"
 
 msgid "Contrasts"
-msgstr ""
+msgstr "Kontraster"
 
 msgid "Comparison"
 msgstr "Jämförelse"
@@ -1093,7 +1093,7 @@ msgstr ""
 "meddelande: %1$s"
 
 msgid "Fisher's z to r"
-msgstr ""
+msgstr "Fishers z till r"
 
 msgid "exponential"
 msgstr ""
@@ -1108,31 +1108,31 @@ msgid "log odds to SMD (logistic)"
 msgstr "logaritmerade odds till SMD (logistisk)"
 
 msgid "SMD to log odds (normal)"
-msgstr ""
+msgstr "SMD till logaritmerade odds (normal)"
 
 msgid "SMD to log odds (logistic)"
-msgstr ""
+msgstr "SMD till logaritmerade odds (logistisk)"
 
 msgid "Hakstian & Whalen inverse α"
-msgstr ""
+msgstr "Hakstian–Whalens inversa α"
 
 msgid "Bonett inverse α"
-msgstr ""
+msgstr "Bonetts inversa α"
 
 msgid "z to R²"
 msgstr "z till R²"
 
 msgid "SMD to Cohen's U₁"
-msgstr ""
+msgstr "SMD till Cohens U₁"
 
 msgid "SMD to Cohen's U₂"
-msgstr ""
+msgstr "SMD till Cohens U₂"
 
 msgid "SMD to Cohen's U₃"
-msgstr ""
+msgstr "SMD till Cohens U₃"
 
 msgid "SMD to CLES, Pr(superiority)"
-msgstr ""
+msgstr "SMD till CLES, Pr(överlägsenhet)"
 
 msgid "None"
 msgstr ""
@@ -1162,7 +1162,7 @@ msgid "Distance Matrix"
 msgstr "Avståndsmatris"
 
 msgid "Correlation Matrix"
-msgstr ""
+msgstr "Korrelationsmatris"
 
 msgid "All standard errors must be positive."
 msgstr "Alla medelfel måste vara positiva."
@@ -1198,7 +1198,7 @@ msgid "Random Slopes"
 msgstr "Slumpmässiga lutningar"
 
 msgid "Compound Symmetry"
-msgstr ""
+msgstr "Sammansatt symmetri"
 
 msgid "Heteroscedastic Compound Symmetry"
 msgstr "Heteroskedastisk sammansatt symmetri"
@@ -1210,10 +1210,10 @@ msgid "Identity"
 msgstr ""
 
 msgid "Diagonal"
-msgstr ""
+msgstr "Diagonal"
 
 msgid "AR(1)"
-msgstr ""
+msgstr "AR(1)"
 
 msgid "Heteroskedastic AR(1)"
 msgstr "Heteroskedastisk AR(1)"
@@ -1234,7 +1234,7 @@ msgid "Rational Quadratic"
 msgstr "Rationellt kvadratisk"
 
 msgid "Spherical"
-msgstr ""
+msgstr "Sfärisk"
 
 msgid "Random Effects / Model Structure Summary"
 msgstr "Sammanfattning av slumpmässiga effekter / modellstruktur"
@@ -1243,7 +1243,7 @@ msgid "Simple / Nested Summary"
 msgstr "Sammanfattning av enkla / nästlade effekter"
 
 msgid "Estimates"
-msgstr ""
+msgstr "Skattningar"
 
 msgid "σ²"
 msgstr "σ²"
@@ -1289,16 +1289,16 @@ msgid "Random Slopes Summary"
 msgstr "Sammanfattning av slumpmässiga lutningar"
 
 msgid "Structured"
-msgstr ""
+msgstr "Strukturerad"
 
 msgid "Summary"
 msgstr "Sammanfattning"
 
 msgid "Autoregressive"
-msgstr ""
+msgstr "Autoregressiv"
 
 msgid "Spatial"
-msgstr ""
+msgstr "Rumslig"
 
 msgid "Known Correlation Summary"
 msgstr "Sammanfattning av känd korrelation"
@@ -1688,7 +1688,7 @@ msgid "Network Meta-Regression Tests"
 msgstr "Test i nätverksmetaregression"
 
 msgid "Moderation"
-msgstr ""
+msgstr "Moderering"
 
 msgid ""
 "The treatment effects are estimated at %1$s = %2$s (the reference level of "
@@ -2394,22 +2394,22 @@ msgid "Effect size aggregation was not run yet."
 msgstr "Aggregering av effektstorlekar har ännu inte körts."
 
 msgid "Independent"
-msgstr ""
+msgstr "Oberoende"
 
 msgid "Compound symmetry"
-msgstr ""
+msgstr "Sammansatt symmetri"
 
 msgid "Compound symmetry + autoregressive"
-msgstr ""
+msgstr "Sammansatt symmetri + autoregressiv"
 
 msgid "Compound symmetry × autoregressive"
-msgstr ""
+msgstr "Sammansatt symmetri × autoregressiv"
 
 msgid "Precomputed variance-covariance matrix"
 msgstr "Förberäknad varians-kovariansmatris"
 
 msgid "Correlation matrix"
-msgstr ""
+msgstr "Korrelationsmatris"
 
 msgid "Constructs/groups/times"
 msgstr "Konstrukt/grupper/tidpunkter"
@@ -2527,7 +2527,7 @@ msgid "The fixed effect effect size could not be calculated."
 msgstr "Effektstorleksskattningen med fasta effekter kunde inte beräknas."
 
 msgid "Fixed effect estimate"
-msgstr ""
+msgstr "Skattning med fasta effekter"
 
 msgid "Intercept estimate"
 msgstr "Interceptskattning"
@@ -2579,7 +2579,7 @@ msgid "At least one manual x-axis tick must fall within the x-axis limits."
 msgstr "Minst ett eget skalstreck för x-axeln måste ligga inom axelgränserna."
 
 msgid "Funnel Plot"
-msgstr ""
+msgstr "Trattdiagram"
 
 msgid ""
 "Funnel plot prediction interval was specified in an incorrect format. Try "
@@ -2667,13 +2667,13 @@ msgid "Fail-Safe N Summary Table"
 msgstr "Sammanfattning av fail-safe N"
 
 msgid "Rosenthal"
-msgstr ""
+msgstr "Rosenthal"
 
 msgid "Orwin"
-msgstr ""
+msgstr "Orwin"
 
 msgid "Rosenberg"
-msgstr ""
+msgstr "Rosenberg"
 
 msgid "General"
 msgstr ""
@@ -2737,7 +2737,7 @@ msgid "Available Variable Names"
 msgstr "Tillgängliga variabelnamn"
 
 msgid "Descriptives"
-msgstr ""
+msgstr "Beskrivande statistik"
 
 msgid "%1$s: %1$s Matrix"
 msgstr "%1$s: matris för %1$s"
@@ -2761,10 +2761,10 @@ msgstr ""
 "statistik”."
 
 msgid "Correlation"
-msgstr ""
+msgstr "Korrelation"
 
 msgid "Covariance"
-msgstr ""
+msgstr "Kovarians"
 
 msgid "Random Effect"
 msgstr "Slumpmässig effekt"
@@ -2849,7 +2849,7 @@ msgid "%1$s observations were ommited due to missing values."
 msgstr "%1$s observationer uteslöts på grund av saknade värden."
 
 msgid "Posterior distribution"
-msgstr ""
+msgstr "Posteriorfördelning"
 
 msgid "Sampling diagnostics"
 msgstr "Samplingsdiagnostik"
@@ -2975,28 +2975,28 @@ msgid "Funnel Plot Asymmetry Plots"
 msgstr "Diagram för trattdiagrammets asymmetri"
 
 msgid "Egger (unweighted)"
-msgstr ""
+msgstr "Egger (oviktad)"
 
 msgid "Egger (multiplicative overdispersion)"
-msgstr ""
+msgstr "Egger (multiplikativ överdispersion)"
 
 msgid "Macaskill"
-msgstr ""
+msgstr "Macaskill"
 
 msgid "Macaskill (pooled)"
-msgstr ""
+msgstr "Macaskill (sammanvägd)"
 
 msgid "Peters"
-msgstr ""
+msgstr "Peters"
 
 msgid "Debray"
-msgstr ""
+msgstr "Debray"
 
 msgid "Standard error"
 msgstr ""
 
 msgid "Sample size"
-msgstr ""
+msgstr "Stickprovsstorlek"
 
 msgid "Total events"
 msgstr "Totalt antal händelser"
@@ -3017,7 +3017,7 @@ msgid "The model was estimated using MCMC with %1$s link function."
 msgstr "Modellen skattades med MCMC och länkfunktionen %1$s."
 
 msgid "Forest plot"
-msgstr ""
+msgstr "Skogsdiagram"
 
 msgid "Observed-Expected Ratio"
 msgstr "Kvot mellan observerat och förväntat"
@@ -3045,7 +3045,7 @@ msgid "Diagnostics Summary"
 msgstr "Sammanfattning av diagnostik"
 
 msgid "MCMC error"
-msgstr ""
+msgstr "MCMC-fel"
 
 msgid "MCMC error/SD"
 msgstr "MCMC-fel/SD"
@@ -3066,10 +3066,10 @@ msgid "Weights"
 msgstr ""
 
 msgid "PET"
-msgstr ""
+msgstr "PET"
 
 msgid "PEESE"
-msgstr ""
+msgstr "PEESE"
 
 msgid "Trace Plot"
 msgstr "Spårdiagram"
@@ -3135,7 +3135,7 @@ msgid "Effect intercept"
 msgstr "Effektintercept"
 
 msgid "Publication bias"
-msgstr ""
+msgstr "Publikationsbias"
 
 msgid "Baseline"
 msgstr ""
@@ -3164,13 +3164,13 @@ msgid "Moderation: Estimated Marginal Means"
 msgstr "Moderering: skattade marginalmedelvärden"
 
 msgid "Weight Function"
-msgstr ""
+msgstr "Viktfunktion"
 
 msgid "PET-PEESE"
-msgstr ""
+msgstr "PET-PEESE"
 
 msgid "P-Value"
-msgstr ""
+msgstr "p-värde"
 
 msgid ""
 "At least one prior distribution for the Effect component has to be specified."
@@ -3429,7 +3429,7 @@ msgid "Negative exponential power"
 msgstr "Negativ exponentialfunktion med potens"
 
 msgid "Truncation"
-msgstr ""
+msgstr "Trunkering"
 
 msgid "Estimated truncation"
 msgstr "Skattad trunkering"
@@ -3465,13 +3465,13 @@ msgid "Precision index: %1$.3f"
 msgstr "Precisionsindex: %1$.3f"
 
 msgid "P-value"
-msgstr ""
+msgstr "p-värde"
 
 msgid "P-value (two-sided)"
 msgstr "p-värde (tvåsidigt)"
 
 msgid "P-value (one-sided)"
-msgstr ""
+msgstr "p-värde (ensidigt)"
 
 msgid "Relative selection likelihood"
 msgstr "Relativ selektionssannolikhet"
