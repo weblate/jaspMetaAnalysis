@@ -10,12 +10,12 @@ msgstr ""
 "Language-Team: Swedish <https://hosted.weblate.org/projects/jasp/"
 "jaspmetaanalysis-qml/sv/>\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"PO-Revision-Date: 2027-01-02 09:09+0000\n"
+"PO-Revision-Date: 2027-01-02 09:15+0000\n"
 "X-Generator: Weblate 2027.1.0.dev0\n"
 
 msgctxt "Description|"
 msgid "Meta-Analysis"
-msgstr ""
+msgstr "Metaanalys"
 
 msgctxt "Description|"
 msgid "Classical Meta-Analysis"
@@ -35,11 +35,11 @@ msgstr "Robust bayesiansk metaanalys"
 
 msgctxt "BayesianMetaAnalysis|"
 msgid "Effect Size"
-msgstr ""
+msgstr "Effektstorlek"
 
 msgctxt "BayesianMetaAnalysis|"
 msgid "Effect Size Standard Error"
-msgstr ""
+msgstr "Effektstorlekens medelfel"
 
 msgctxt "ClassicalMetaAnalysis|"
 msgid "Effect Size"
@@ -51,7 +51,7 @@ msgstr ""
 
 msgctxt "ClassicalMetaAnalysis|"
 msgid "Study Labels"
-msgstr ""
+msgstr "Studieetiketter"
 
 msgctxt "MultilevelMetaAnalysis|"
 msgid "Effect Size"
@@ -63,7 +63,7 @@ msgstr "Effektstorlekens varians"
 
 msgctxt "MultilevelMetaAnalysis|"
 msgid "Fixed Effects"
-msgstr ""
+msgstr "Fasta effekter"
 
 msgctxt "MultilevelMetaAnalysis|"
 msgid "Inner Grouping (Multivariate Structure)"
@@ -83,11 +83,11 @@ msgstr "Modell med fasta effekter"
 
 msgctxt "MultilevelMetaAnalysis|"
 msgid "Predictors"
-msgstr ""
+msgstr "Prediktorer"
 
 msgctxt "MultilevelMetaAnalysis|"
 msgid "Model Terms"
-msgstr ""
+msgstr "Modelltermer"
 
 msgctxt "MultilevelMetaAnalysis|"
 msgid "Use intercept"
@@ -115,11 +115,11 @@ msgstr "ANOVA-tabell"
 
 msgctxt "MultilevelMetaAnalysis|"
 msgid "Fit Indices"
-msgstr ""
+msgstr "Anpassningsindex"
 
 msgctxt "MultilevelMetaAnalysis|"
 msgid "Coefficients"
-msgstr ""
+msgstr "Koefficienter"
 
 msgctxt "MultilevelMetaAnalysis|"
 msgid "Fixed Effects Coefficients Table"
@@ -135,7 +135,7 @@ msgstr "Modellbaserad statistik"
 
 msgctxt "MultilevelMetaAnalysis|"
 msgid "Estimated Marginal Means"
-msgstr ""
+msgstr "Skattade marginalmedelvärden"
 
 msgctxt "MultilevelMetaAnalysis|"
 msgid "Plots"
@@ -143,11 +143,11 @@ msgstr ""
 
 msgctxt "MultilevelMetaAnalysis|"
 msgid "Funnel plot"
-msgstr ""
+msgstr "Trattdiagram"
 
 msgctxt "MultilevelMetaAnalysis|"
 msgid "Forest plot"
-msgstr ""
+msgstr "Skogsdiagram"
 
 msgctxt "MultilevelMetaAnalysis|"
 msgid "Advanced"
@@ -199,15 +199,15 @@ msgstr "Profilera parametrar för slumpmässiga effekter (tar tid)"
 
 msgctxt "SelectionModels|"
 msgid "Effect sizes & SE"
-msgstr ""
+msgstr "Effektstorlekar och medelfel"
 
 msgctxt "SelectionModels|"
 msgid "Correlations & N"
-msgstr ""
+msgstr "Korrelationer och N"
 
 msgctxt "SelectionModels|"
 msgid "Correlation"
-msgstr ""
+msgstr "Korrelation"
 
 msgctxt "SelectionModels|"
 msgid "Effect Size"
@@ -223,7 +223,7 @@ msgstr ""
 
 msgctxt "SelectionModels|"
 msgid "P-value (one-sided)"
-msgstr ""
+msgstr "p-värde (ensidigt)"
 
 msgctxt "SelectionModels|"
 msgid "Model"
@@ -251,15 +251,15 @@ msgstr ""
 
 msgctxt "SelectionModels|"
 msgid "Cohen's d"
-msgstr ""
+msgstr "Cohens d"
 
 msgctxt "SelectionModels|"
 msgid "Fisher's z"
-msgstr ""
+msgstr "Fishers z"
 
 msgctxt "SelectionModels|"
 msgid "Inference"
-msgstr ""
+msgstr "Inferens"
 
 msgctxt "SelectionModels|"
 msgid "Fixed Effects"
@@ -267,7 +267,7 @@ msgstr ""
 
 msgctxt "SelectionModels|"
 msgid "Random Effects"
-msgstr ""
+msgstr "Slumpmässiga effekter"
 
 msgctxt "SelectionModels|"
 msgid "Plots"
@@ -275,7 +275,7 @@ msgstr ""
 
 msgctxt "SelectionModels|"
 msgid "Weight Function"
-msgstr ""
+msgstr "Viktfunktion"
 
 msgctxt "SelectionModels|"
 msgid "Fixed effects"
@@ -287,11 +287,11 @@ msgstr ""
 
 msgctxt "SelectionModels|"
 msgid "Rescale x-axis"
-msgstr ""
+msgstr "Skala om x-axeln"
 
 msgctxt "SelectionModels|"
 msgid "Mean model estimates"
-msgstr ""
+msgstr "Skattningar av medelvärdesmodellen"
 
 msgctxt "Description|"
 msgid "Synthesize evidence across multiple studies"
@@ -315,19 +315,19 @@ msgstr ""
 
 msgctxt "BayesianMetaAnalysisAdvanced|"
 msgid "Estimation settings (MCMC)"
-msgstr ""
+msgstr "Skattningsinställningar (MCMC)"
 
 msgctxt "BayesianMetaAnalysisAdvanced|"
 msgid "iterations:"
-msgstr ""
+msgstr "iterationer:"
 
 msgctxt "BayesianMetaAnalysisAdvanced|"
 msgid "chains:"
-msgstr ""
+msgstr "kedjor:"
 
 msgctxt "BayesianMetaAnalysisAdvanced|"
 msgid "Bayes factor computation"
-msgstr ""
+msgstr "Beräkning av bayesfaktor"
 
 msgctxt "BayesianMetaAnalysisAdvanced|"
 msgid "Integration"
@@ -335,7 +335,7 @@ msgstr ""
 
 msgctxt "BayesianMetaAnalysisAdvanced|"
 msgid "Bridge sampling"
-msgstr ""
+msgstr "Bryggsampling"
 
 msgctxt "BayesianMetaAnalysisInference|"
 msgid "Inference"
@@ -355,31 +355,31 @@ msgstr ""
 
 msgctxt "BayesianMetaAnalysisInference|"
 msgid "Model averaging"
-msgstr ""
+msgstr "Modellmedelvärdesbildning"
 
 msgctxt "BayesianMetaAnalysisInference|"
 msgid "Constrained random effects"
-msgstr ""
+msgstr "Slumpmässiga effekter med restriktioner"
 
 msgctxt "BayesianMetaAnalysisInference|"
 msgid "All positive"
-msgstr ""
+msgstr "Alla positiva"
 
 msgctxt "BayesianMetaAnalysisInference|"
 msgid "All negative"
-msgstr ""
+msgstr "Alla negativa"
 
 msgctxt "BayesianMetaAnalysisInference|"
 msgid "Table"
-msgstr ""
+msgstr "Tabell"
 
 msgctxt "BayesianMetaAnalysisInference|"
 msgid "Model probabilities"
-msgstr ""
+msgstr "Modellsannolikheter"
 
 msgctxt "BayesianMetaAnalysisInference|"
 msgid "Effect sizes per study"
-msgstr ""
+msgstr "Effektstorlekar per studie"
 
 msgctxt "BayesianMetaAnalysisPlots|"
 msgid "Plots"
@@ -403,27 +403,27 @@ msgstr ""
 
 msgctxt "BayesianMetaAnalysisPlots|"
 msgid "Show labels"
-msgstr ""
+msgstr "Visa etiketter"
 
 msgctxt "BayesianMetaAnalysisPlots|"
 msgid "Ordering"
-msgstr ""
+msgstr "Sortering"
 
 msgctxt "BayesianMetaAnalysisPlots|"
 msgid "Year (ascending)"
-msgstr ""
+msgstr "År (stigande)"
 
 msgctxt "BayesianMetaAnalysisPlots|"
 msgid "Year (descending)"
-msgstr ""
+msgstr "År (fallande)"
 
 msgctxt "BayesianMetaAnalysisPlots|"
 msgid "Effect size (ascending)"
-msgstr ""
+msgstr "Effektstorlek (stigande)"
 
 msgctxt "BayesianMetaAnalysisPlots|"
 msgid "Effect size (descending)"
-msgstr ""
+msgstr "Effektstorlek (fallande)"
 
 msgctxt "BayesianMetaAnalysisPlots|"
 msgid "Order"
@@ -439,11 +439,11 @@ msgstr ""
 
 msgctxt "BayesianMetaAnalysisPlots|"
 msgid "Row order"
-msgstr ""
+msgstr "Radordning"
 
 msgctxt "BayesianMetaAnalysisPlots|"
 msgid "Cumulative forest plot"
-msgstr ""
+msgstr "Kumulativt skogsdiagram"
 
 msgctxt "BayesianMetaAnalysisPlots|"
 msgid "Prior and posterior"
@@ -455,7 +455,7 @@ msgstr ""
 
 msgctxt "BayesianMetaAnalysisPlots|"
 msgid "Add fixed and random effects posterior"
-msgstr ""
+msgstr "Lägg till posteriorfördelningar för fasta och slumpmässiga effekter"
 
 msgctxt "BayesianMetaAnalysisPlots|"
 msgid "Shade 95% CI"
@@ -463,23 +463,23 @@ msgstr ""
 
 msgctxt "BayesianMetaAnalysisPlots|"
 msgid "Sequential plot"
-msgstr ""
+msgstr "Sekventiellt diagram"
 
 msgctxt "BayesianMetaAnalysisPlots|"
 msgid "Bayes factors"
-msgstr ""
+msgstr "Bayesfaktorer"
 
 msgctxt "BayesianMetaAnalysisPlots|"
 msgid "Posterior model probabilities"
-msgstr ""
+msgstr "Posteriora modellsannolikheter"
 
 msgctxt "BayesianMetaAnalysisPriors|"
 msgid "Priors"
-msgstr ""
+msgstr "Priorfördelningar"
 
 msgctxt "BayesianMetaAnalysisPriors|"
 msgid "Effect size"
-msgstr ""
+msgstr "Effektstorlek"
 
 msgctxt "BayesianMetaAnalysisPriors|"
 msgid "Cauchy"
@@ -499,15 +499,15 @@ msgstr ""
 
 msgctxt "BayesianMetaAnalysisPriors|"
 msgid "mean:"
-msgstr ""
+msgstr "medelvärde:"
 
 msgctxt "BayesianMetaAnalysisPriors|"
 msgid "std:"
-msgstr ""
+msgstr "standardavvikelse:"
 
 msgctxt "BayesianMetaAnalysisPriors|"
 msgid "t"
-msgstr ""
+msgstr "t"
 
 msgctxt "BayesianMetaAnalysisPriors|"
 msgid "df:"
@@ -515,15 +515,15 @@ msgstr ""
 
 msgctxt "BayesianMetaAnalysisPriors|"
 msgid "Truncation"
-msgstr ""
+msgstr "Trunkering"
 
 msgctxt "BayesianMetaAnalysisPriors|"
 msgid "Lower bound:"
-msgstr ""
+msgstr "Nedre gräns:"
 
 msgctxt "BayesianMetaAnalysisPriors|"
 msgid "Upper bound:"
-msgstr ""
+msgstr "Övre gräns:"
 
 msgctxt "BayesianMetaAnalysisPriors|"
 msgid "Inverse gamma"
@@ -563,27 +563,27 @@ msgstr ""
 
 msgctxt "ClassicalMetaAnalysisStatistics|"
 msgid "Fit measures"
-msgstr ""
+msgstr "Anpassningsmått"
 
 msgctxt "BayesianMetaAnalysisPlots|"
 msgid "Add prior"
-msgstr ""
+msgstr "Lägg till priorfördelning"
 
 msgctxt "BayesianMetaAnalysisPriors|"
 msgid "Heterogeneity (between-study SD)"
-msgstr ""
+msgstr "Heterogenitet (standardavvikelse mellan studier)"
 
 msgctxt "RobustBayesianMetaAnalysisPriors|"
 msgid "Effect"
-msgstr ""
+msgstr "Effekt"
 
 msgctxt "RobustBayesianMetaAnalysisPriors|"
 msgid "Effect (null)"
-msgstr ""
+msgstr "Effekt (nollhypotes)"
 
 msgctxt "RobustBayesianMetaAnalysisPriors|"
 msgid "Heterogeneity"
-msgstr ""
+msgstr "Heterogenitet"
 
 msgctxt "RobustBayesianMetaAnalysisPriors|"
 msgid "Heterogeneity (null)"
@@ -619,47 +619,47 @@ msgstr ""
 
 msgctxt "RobustBayesianMetaAnalysisPriors|"
 msgid "Prior weights"
-msgstr ""
+msgstr "Priorvikter"
 
 msgctxt "RobustBayesianMetaAnalysisPriors|"
 msgid "Normal(μ,σ)"
-msgstr ""
+msgstr "Normal(μ,σ)"
 
 msgctxt "RobustBayesianMetaAnalysisPriors|"
 msgid "Student-t(μ,σ,v)"
-msgstr ""
+msgstr "Student-t(μ,σ,v)"
 
 msgctxt "RobustBayesianMetaAnalysisPriors|"
 msgid "Cauchy(x₀,θ)"
-msgstr ""
+msgstr "Cauchy(x₀,θ)"
 
 msgctxt "RobustBayesianMetaAnalysisPriors|"
 msgid "Gamma(α,β)"
-msgstr ""
+msgstr "Gamma(α,β)"
 
 msgctxt "RobustBayesianMetaAnalysisPriors|"
 msgid "Gamma(k,θ)"
-msgstr ""
+msgstr "Gamma(k,θ)"
 
 msgctxt "RobustBayesianMetaAnalysisPriors|"
 msgid "Inverse-Gamma(α,β)"
-msgstr ""
+msgstr "Invers gamma(α,β)"
 
 msgctxt "RobustBayesianMetaAnalysisPriors|"
 msgid "Log-Normal(μ,σ)"
-msgstr ""
+msgstr "Lognormal(μ,σ)"
 
 msgctxt "RobustBayesianMetaAnalysisPriors|"
 msgid "Beta(α,β)"
-msgstr ""
+msgstr "Beta(α,β)"
 
 msgctxt "RobustBayesianMetaAnalysisPriors|"
 msgid "Uniform(a,b)"
-msgstr ""
+msgstr "Likformig(a,b)"
 
 msgctxt "RobustBayesianMetaAnalysisPriors|"
 msgid "Spike(x₀)"
-msgstr ""
+msgstr "Punktmassa(x₀)"
 
 msgctxt "RobustBayesianMetaAnalysisPriors|"
 msgid "None"
@@ -671,7 +671,7 @@ msgstr ""
 
 msgctxt "RobustBayesianMetaAnalysisPriors|"
 msgid "upper"
-msgstr ""
+msgstr "övre"
 
 msgctxt "RobustBayesianMetaAnalysisPriors|"
 msgid "Weight"
@@ -687,7 +687,7 @@ msgstr "Publikationsbias: selektionsmodeller (nollhypotes)"
 
 msgctxt "RobustBayesianMetaAnalysisWeightfunctions|"
 msgid "Weight function"
-msgstr ""
+msgstr "Viktfunktion"
 
 msgctxt "RobustBayesianMetaAnalysisWeightfunctions|"
 msgid "Cut-points"
@@ -707,7 +707,7 @@ msgstr ""
 
 msgctxt "RobustBayesianMetaAnalysisWeightfunctions|"
 msgid "One-sided"
-msgstr ""
+msgstr "Ensidig"
 
 msgctxt "RobustBayesianMetaAnalysisWeightfunctions|"
 msgid "Two-sided (fixed)"
@@ -723,7 +723,7 @@ msgstr ""
 
 msgctxt "RobustBayesianMetaAnalysisWeightfunctions|"
 msgid "p-values"
-msgstr ""
+msgstr "p-värden"
 
 msgctxt "RobustBayesianMetaAnalysisWeightfunctions|"
 msgid "Weight"
@@ -751,7 +751,7 @@ msgstr "WAAP-WLS"
 
 msgctxt "Description|"
 msgid "PET-PEESE"
-msgstr ""
+msgstr "PET-PEESE"
 
 msgctxt "Description|"
 msgid "Bayesian Prediction Model Performance"
@@ -759,7 +759,7 @@ msgstr "Bayesiansk analys av prediktionsmodellers prestanda"
 
 msgctxt "BayesianPredictionPerformance|"
 msgid "MCMC Diagnostics"
-msgstr ""
+msgstr "MCMC-diagnostik"
 
 msgctxt "BayesianPredictionPerformance|"
 msgid "Plots"
@@ -839,11 +839,11 @@ msgstr ""
 
 msgctxt "PetPeese|"
 msgid "PET"
-msgstr ""
+msgstr "PET"
 
 msgctxt "PetPeese|"
 msgid "PEESE"
-msgstr ""
+msgstr "PEESE"
 
 msgctxt "PetPeese|"
 msgid "Mean model estimates"
@@ -851,7 +851,7 @@ msgstr ""
 
 msgctxt "PredictionPerformanceData|"
 msgid "Measure"
-msgstr ""
+msgstr "Mått"
 
 msgctxt "PredictionPerformanceData|"
 msgid "C statistic"
@@ -867,7 +867,7 @@ msgstr ""
 
 msgctxt "PredictionPerformanceData|"
 msgid "95% CI Lower and Upper Bound"
-msgstr ""
+msgstr "Nedre och övre gräns för 95 % konfidensintervall"
 
 msgctxt "PredictionPerformanceData|"
 msgid "Number of Participants"
@@ -907,7 +907,7 @@ msgstr "Poisson/log"
 
 msgctxt "PredictionPerformanceInference|"
 msgid "Prior and posterior plot"
-msgstr ""
+msgstr "Diagram över prior- och posteriorfördelning"
 
 msgctxt "PredictionPerformanceInference|"
 msgid "Forest plot"
@@ -915,7 +915,7 @@ msgstr ""
 
 msgctxt "PredictionPerformanceInference|"
 msgid "Labels"
-msgstr ""
+msgstr "Etiketter"
 
 msgctxt "PredictionPerformanceInference|"
 msgid "Estimates"
@@ -947,31 +947,31 @@ msgstr "Test av trattdiagrammets asymmetri"
 
 msgctxt "PredictionPerformanceInference|"
 msgid "Egger (unweighted)"
-msgstr ""
+msgstr "Egger (oviktad)"
 
 msgctxt "PredictionPerformanceInference|"
 msgid "Egger (multiplicative overdispersion)"
-msgstr ""
+msgstr "Egger (multiplikativ överdispersion)"
 
 msgctxt "PredictionPerformanceInference|"
 msgid "Macaskill"
-msgstr ""
+msgstr "Macaskill"
 
 msgctxt "PredictionPerformanceInference|"
 msgid "Macaskill (pooled)"
-msgstr ""
+msgstr "Macaskill (sammanvägd)"
 
 msgctxt "PredictionPerformanceInference|"
 msgid "Peters"
-msgstr ""
+msgstr "Peters"
 
 msgctxt "PredictionPerformanceInference|"
 msgid "Debray"
-msgstr ""
+msgstr "Debray"
 
 msgctxt "PredictionPerformanceInference|"
 msgid "Plot"
-msgstr ""
+msgstr "Diagram"
 
 msgctxt "PredictionPerformancePriors|"
 msgid "Priors"
@@ -995,7 +995,7 @@ msgstr "min:"
 
 msgctxt "PredictionPerformancePriors|"
 msgid "max:"
-msgstr ""
+msgstr "max:"
 
 msgctxt "PredictionPerformancePriors|"
 msgid "location:"
@@ -1051,7 +1051,7 @@ msgstr ""
 
 msgctxt "PetPeese|"
 msgid "Transform correlations to"
-msgstr ""
+msgstr "Transformera korrelationer till"
 
 msgctxt "SelectionModels|"
 msgid "Transform correlations to"
@@ -1099,7 +1099,7 @@ msgstr "Hästskoprior"
 
 msgctxt "PenalizedMetaAnalysis|"
 msgid "Lasso"
-msgstr ""
+msgstr "Lasso"
 
 msgctxt "PenalizedMetaAnalysis|"
 msgid "Covariates"
@@ -1111,7 +1111,7 @@ msgstr ""
 
 msgctxt "PenalizedMetaAnalysis|"
 msgid "Clustering"
-msgstr ""
+msgstr "Klustring"
 
 msgctxt "PenalizedMetaAnalysis|"
 msgid "Model"
@@ -1135,7 +1135,7 @@ msgstr ""
 
 msgctxt "PenalizedMetaAnalysis|"
 msgid "Df"
-msgstr ""
+msgstr "Frihetsgrader"
 
 msgctxt "PenalizedMetaAnalysis|"
 msgid "Scale"
@@ -1163,7 +1163,7 @@ msgstr ""
 
 msgctxt "PenalizedMetaAnalysis|"
 msgid "I²"
-msgstr ""
+msgstr "I²"
 
 msgctxt "PenalizedMetaAnalysis|"
 msgid "Posterior plots"
@@ -1179,7 +1179,7 @@ msgstr ""
 
 msgctxt "PenalizedMetaAnalysis|"
 msgid "MCMC diagnostics"
-msgstr ""
+msgstr "MCMC-diagnostik"
 
 msgctxt "PenalizedMetaAnalysis|"
 msgid "Horizontal axis"
@@ -1195,11 +1195,11 @@ msgstr ""
 
 msgctxt "PenalizedMetaAnalysis|"
 msgid "Traceplot"
-msgstr ""
+msgstr "Spårdiagram"
 
 msgctxt "PenalizedMetaAnalysis|"
 msgid "Scatterplot"
-msgstr ""
+msgstr "Spridningsdiagram"
 
 msgctxt "PenalizedMetaAnalysis|"
 msgid "Histogram"
@@ -1211,7 +1211,7 @@ msgstr ""
 
 msgctxt "PenalizedMetaAnalysis|"
 msgid "Autocorrelations"
-msgstr ""
+msgstr "Autokorrelationer"
 
 msgctxt "PenalizedMetaAnalysis|"
 msgid "Advanced"
@@ -1235,11 +1235,11 @@ msgstr ""
 
 msgctxt "PenalizedMetaAnalysis|"
 msgid "Adapt delta"
-msgstr ""
+msgstr "Målacceptans (adapt_delta)"
 
 msgctxt "PenalizedMetaAnalysis|"
 msgid "Maximum treedepth"
-msgstr ""
+msgstr "Maximalt träddjup"
 
 msgctxt "BayesianMetaAnalysisAdvanced|"
 msgid "samples:"
@@ -1247,7 +1247,7 @@ msgstr ""
 
 msgctxt "PenalizedMetaAnalysis|"
 msgid "Terms"
-msgstr ""
+msgstr "Termer"
 
 msgctxt "PenalizedMetaAnalysis|"
 msgid "Estimates table"
@@ -1271,7 +1271,7 @@ msgstr ""
 
 msgctxt "PetPeese|"
 msgid "Mean estimates table"
-msgstr ""
+msgstr "Tabell över medelvärdesskattningar"
 
 msgctxt "PetPeese|"
 msgid "Regression estimates table"
@@ -1323,7 +1323,7 @@ msgstr "tau: heterogenitet (standardavvikelse mellan studier)"
 
 msgctxt "PredictionPerformancePriors|"
 msgid "T"
-msgstr ""
+msgstr "T"
 
 msgctxt "SelectionModels|"
 msgid "P-value frequency table"
@@ -1371,7 +1371,7 @@ msgstr ""
 
 msgctxt "RobustBayesianMetaAnalysisAdvanced|"
 msgid "MCMC"
-msgstr ""
+msgstr "MCMC"
 
 msgctxt "RobustBayesianMetaAnalysisAdvanced|"
 msgid "Adaptation"
@@ -1403,11 +1403,11 @@ msgstr ""
 
 msgctxt "RobustBayesianMetaAnalysisAdvanced|"
 msgid "Effective sample size"
-msgstr ""
+msgstr "Effektiv stickprovsstorlek"
 
 msgctxt "RobustBayesianMetaAnalysisAdvanced|"
 msgid "MCMC error"
-msgstr ""
+msgstr "MCMC-fel"
 
 msgctxt "RobustBayesianMetaAnalysisAdvanced|"
 msgid "MCMC error / SD"
@@ -1479,7 +1479,7 @@ msgstr ""
 
 msgctxt "RobustBayesianMetaAnalysisDiagnostics|"
 msgid "Overview table"
-msgstr ""
+msgstr "Översiktstabell"
 
 msgctxt "RobustBayesianMetaAnalysisDiagnostics|"
 msgid "Plot"
@@ -1547,7 +1547,7 @@ msgstr ""
 
 msgctxt "Description|"
 msgid "Miscellaneous"
-msgstr ""
+msgstr "Övrigt"
 
 msgctxt "Description|"
 msgid "Effect Size Computation"
@@ -1555,16 +1555,16 @@ msgstr "Beräkning av effektstorlek"
 
 msgctxt "Description|"
 msgid "Funnel Plot"
-msgstr ""
+msgstr "Trattdiagram"
 
 msgctxt "ClassicalMetaAnalysis|"
 msgid "Variable containing the observed effect sizes."
-msgstr ""
+msgstr "Variabel som innehåller de observerade effektstorlekarna."
 
 msgctxt "ClassicalMetaAnalysis|"
 msgid ""
 "Variable containing the standard errors corresponding to the effect sizes."
-msgstr ""
+msgstr "Variabel som innehåller de medelfel som hör till effektstorlekarna."
 
 msgctxt "ClassicalMetaAnalysis|"
 msgid "Method"
@@ -1572,7 +1572,7 @@ msgstr ""
 
 msgctxt "ClassicalMetaAnalysis|"
 msgid "Equal Effects"
-msgstr ""
+msgstr "Lika effekter"
 
 msgctxt "ClassicalMetaAnalysis|"
 msgid "Fixed Effects"
@@ -1580,7 +1580,7 @@ msgstr ""
 
 msgctxt "ClassicalMetaAnalysis|"
 msgid "Maximum Likelihood"
-msgstr ""
+msgstr "Maximum likelihood"
 
 msgctxt "ClassicalMetaAnalysis|"
 msgid "Restricted ML"
@@ -1588,35 +1588,35 @@ msgstr ""
 
 msgctxt "ClassicalMetaAnalysis|"
 msgid "DerSimonian-Laird"
-msgstr ""
+msgstr "DerSimonian–Laird"
 
 msgctxt "ClassicalMetaAnalysis|"
 msgid "Hedges"
-msgstr ""
+msgstr "Hedges"
 
 msgctxt "ClassicalMetaAnalysis|"
 msgid "Hunter-Schmidt"
-msgstr ""
+msgstr "Hunter–Schmidt"
 
 msgctxt "ClassicalMetaAnalysis|"
 msgid "Hunter-Schmidt (SSC)"
-msgstr ""
+msgstr "Hunter–Schmidt (SSC)"
 
 msgctxt "ClassicalMetaAnalysis|"
 msgid "Sidik-Jonkman"
-msgstr ""
+msgstr "Sidik–Jonkman"
 
 msgctxt "ClassicalMetaAnalysis|"
 msgid "Empirical Bayes"
-msgstr ""
+msgstr "Empirisk Bayes"
 
 msgctxt "ClassicalMetaAnalysis|"
 msgid "Paule-Mandel"
-msgstr ""
+msgstr "Paule–Mandel"
 
 msgctxt "ClassicalMetaAnalysis|"
 msgid "Paule-Mandel (MU)"
-msgstr ""
+msgstr "Paule–Mandel (MU)"
 
 msgctxt "ClassicalMetaAnalysis|"
 msgid "Generalized Q-stat"
@@ -1649,6 +1649,8 @@ msgid ""
 "Variable containing labels for the studies. Used for labeling outputs and "
 "plots."
 msgstr ""
+"Variabel som innehåller studieetiketter. Används för att märka resultat och "
+"diagram."
 
 msgctxt "ClassicalMetaAnalysisMultilevelMultivariate|"
 msgid "Effect Size"
@@ -1734,7 +1736,7 @@ msgstr "Typ av slumpmässig effekt som ska ingå i modellen."
 
 msgctxt "ClassicalMetaAnalysisMultilevelMultivariate|"
 msgid "Simple"
-msgstr ""
+msgstr "Enkel"
 
 msgctxt "ClassicalMetaAnalysisMultilevelMultivariate|"
 msgid "Nested (multilevel)"
@@ -1746,15 +1748,15 @@ msgstr "Slumpmässiga lutningar"
 
 msgctxt "ClassicalMetaAnalysisMultilevelMultivariate|"
 msgid "Structured"
-msgstr ""
+msgstr "Strukturerad"
 
 msgctxt "ClassicalMetaAnalysisMultilevelMultivariate|"
 msgid "Autoregressive"
-msgstr ""
+msgstr "Autoregressiv"
 
 msgctxt "ClassicalMetaAnalysisMultilevelMultivariate|"
 msgid "Spatial"
-msgstr ""
+msgstr "Rumslig"
 
 msgctxt "ClassicalMetaAnalysisMultilevelMultivariate|"
 msgid "Known correlation"
@@ -1776,7 +1778,7 @@ msgstr ""
 
 msgctxt "ClassicalMetaAnalysisMultilevelMultivariate|"
 msgid "Compound symmetry"
-msgstr ""
+msgstr "Sammansatt symmetri"
 
 msgctxt "ClassicalMetaAnalysisMultilevelMultivariate|"
 msgid "Heteroscedastic compound symmetry"
@@ -1792,11 +1794,11 @@ msgstr ""
 
 msgctxt "ClassicalMetaAnalysisMultilevelMultivariate|"
 msgid "Diagonal"
-msgstr ""
+msgstr "Diagonal"
 
 msgctxt "ClassicalMetaAnalysisMultilevelMultivariate|"
 msgid "AR(1)"
-msgstr ""
+msgstr "AR(1)"
 
 msgctxt "ClassicalMetaAnalysisMultilevelMultivariate|"
 msgid "Heteroscedastic AR(1)"
@@ -1824,7 +1826,7 @@ msgstr "Rationellt kvadratisk"
 
 msgctxt "ClassicalMetaAnalysisMultilevelMultivariate|"
 msgid "Spherical"
-msgstr ""
+msgstr "Sfärisk"
 
 msgctxt "ClassicalMetaAnalysisMultilevelMultivariate|"
 msgid "Specification"
@@ -1983,7 +1985,7 @@ msgstr ""
 
 msgctxt "ClassicalMetaAnalysisMultilevelMultivariate|"
 msgid "Manhattan"
-msgstr ""
+msgstr "Manhattan"
 
 msgctxt "ClassicalMetaAnalysisMultilevelMultivariate|"
 msgid "Maximum"
@@ -2067,7 +2069,7 @@ msgstr "Kvantitativ"
 
 msgctxt "EffectSizeComputation|"
 msgid "Binary"
-msgstr ""
+msgstr "Binär"
 
 msgctxt "EffectSizeComputation|"
 msgid "Counts per time"
@@ -2091,7 +2093,7 @@ msgstr "Partiell korrelation"
 
 msgctxt "EffectSizeComputation|"
 msgid "Model fit"
-msgstr ""
+msgstr "Modellanpassning"
 
 msgctxt "EffectSizeComputation|"
 msgid "Heterozygosity"
@@ -2131,7 +2133,7 @@ msgstr "VR"
 
 msgctxt "EffectSizeComputation|"
 msgid "RR"
-msgstr ""
+msgstr "RR"
 
 msgctxt "EffectSizeComputation|"
 msgid "OR"
@@ -2399,7 +2401,7 @@ msgstr "Utfall +/+"
 
 msgctxt "EffectSizeComputation|"
 msgid "Coefficient α"
-msgstr ""
+msgstr "Koefficient α"
 
 msgctxt "EffectSizeComputation|"
 msgid "Homozygous Dominant Alleles"
@@ -2447,11 +2449,11 @@ msgstr "Utfall -/+ och -/-"
 
 msgctxt "EffectSizeComputation|"
 msgid "Events Group 1"
-msgstr ""
+msgstr "Händelser i grupp 1"
 
 msgctxt "EffectSizeComputation|"
 msgid "Events"
-msgstr ""
+msgstr "Händelser"
 
 msgctxt "EffectSizeComputation|"
 msgid "Non-Events"
@@ -2467,11 +2469,11 @@ msgstr ""
 
 msgctxt "EffectSizeComputation|"
 msgid "Events Group 2"
-msgstr ""
+msgstr "Händelser i grupp 2"
 
 msgctxt "EffectSizeComputation|"
 msgid "Person-Time Group 1"
-msgstr ""
+msgstr "Persontid i grupp 1"
 
 msgctxt "EffectSizeComputation|"
 msgid "Person-Time"
@@ -2479,7 +2481,7 @@ msgstr "Persontid"
 
 msgctxt "EffectSizeComputation|"
 msgid "Person-Time Group 2"
-msgstr ""
+msgstr "Persontid i grupp 2"
 
 msgctxt "EffectSizeComputation|"
 msgid "Mean Group 1"
@@ -2523,11 +2525,11 @@ msgstr ""
 
 msgctxt "EffectSizeComputation|"
 msgid "Sample Size Group 1"
-msgstr ""
+msgstr "Stickprovsstorlek i grupp 1"
 
 msgctxt "EffectSizeComputation|"
 msgid "Sample Size Group 2"
-msgstr ""
+msgstr "Stickprovsstorlek i grupp 2"
 
 msgctxt "EffectSizeComputation|"
 msgid "Correlation"
@@ -2539,7 +2541,7 @@ msgstr "Andel +/+"
 
 msgctxt "EffectSizeComputation|"
 msgid "Sample Size"
-msgstr ""
+msgstr "Stickprovsstorlek"
 
 msgctxt "EffectSizeComputation|"
 msgid "Cohen's d"
@@ -2563,7 +2565,7 @@ msgstr "(Semi)partiell korrelation"
 
 msgctxt "EffectSizeComputation|"
 msgid "P-Value"
-msgstr ""
+msgstr "p-värde"
 
 msgctxt "EffectSizeComputation|"
 msgid "Effect Size"
@@ -2587,7 +2589,7 @@ msgstr "Typ av samplingsvarians: blandad"
 
 msgctxt "EffectSizeComputation|"
 msgid "Subset"
-msgstr ""
+msgstr "Delmängd"
 
 msgctxt "EffectSizeComputation|"
 msgid "Subset Level"
@@ -2599,11 +2601,11 @@ msgstr "Justering av cellfrekvenser/händelseantal"
 
 msgctxt "EffectSizeComputation|"
 msgid "Add"
-msgstr ""
+msgstr "Lägg till"
 
 msgctxt "EffectSizeComputation|"
 msgid "To"
-msgstr ""
+msgstr "Till"
 
 msgctxt "EffectSizeComputation|"
 msgid "All"
@@ -2611,11 +2613,11 @@ msgstr ""
 
 msgctxt "EffectSizeComputation|"
 msgid "Only zero"
-msgstr ""
+msgstr "Endast studier med nollvärden"
 
 msgctxt "EffectSizeComputation|"
 msgid "If any zero"
-msgstr ""
+msgstr "Alla studier om något nollvärde finns"
 
 msgctxt "EffectSizeComputation|"
 msgid "None"
@@ -2623,7 +2625,7 @@ msgstr ""
 
 msgctxt "EffectSizeComputation|"
 msgid "Drop studies with no cases/events"
-msgstr ""
+msgstr "Uteslut studier utan fall/händelser"
 
 msgctxt "EffectSizeComputation|"
 msgid "Yes"
@@ -2651,7 +2653,7 @@ msgstr "LS2"
 
 msgctxt "EffectSizeComputation|"
 msgid "UB"
-msgstr ""
+msgstr "UB"
 
 msgctxt "EffectSizeComputation|"
 msgid "AV"
@@ -2683,7 +2685,7 @@ msgstr ""
 
 msgctxt "EffectSizeComputation|"
 msgid "Compute sampling variance"
-msgstr ""
+msgstr "Beräkna samplingsvarians"
 
 msgctxt "EffectSizeComputation|"
 msgid "Computed Columns Names"
@@ -2699,7 +2701,7 @@ msgstr ""
 
 msgctxt "EffectSizeComputation|"
 msgid "Sampling variance"
-msgstr ""
+msgstr "Samplingsvarians"
 
 msgctxt "EffectSizeComputation|"
 msgid "Effect size type"
@@ -2724,7 +2726,7 @@ msgstr ""
 
 msgctxt "FunnelPlot|"
 msgid "Study Label"
-msgstr ""
+msgstr "Studieetikett"
 
 msgctxt "FunnelPlot|"
 msgid ""
@@ -2757,7 +2759,7 @@ msgstr ""
 
 msgctxt "FunnelPlot|"
 msgid "μ"
-msgstr ""
+msgstr "μ"
 
 msgctxt "FunnelPlot|"
 msgid "Fixed value for the mean effect size under the null hypothesis."
@@ -2765,7 +2767,7 @@ msgstr "Fast värde för den genomsnittliga effektstorleken under nollhypotesen.
 
 msgctxt "FunnelPlot|"
 msgid "𝜏"
-msgstr ""
+msgstr "𝜏"
 
 msgctxt "FunnelPlot|"
 msgid ""
@@ -2801,15 +2803,15 @@ msgstr ""
 
 msgctxt "FunnelPlot|"
 msgid "Solid"
-msgstr ""
+msgstr "Heldragen"
 
 msgctxt "FunnelPlot|"
 msgid "Dashed"
-msgstr ""
+msgstr "Streckad"
 
 msgctxt "FunnelPlot|"
 msgid "Dotted"
-msgstr ""
+msgstr "Prickad"
 
 msgctxt "FunnelPlot|"
 msgid "Funnel under H₁"
@@ -2997,7 +2999,7 @@ msgstr "Utanför H₁"
 
 msgctxt "FunnelPlot|"
 msgid "Color"
-msgstr ""
+msgstr "Färg"
 
 msgctxt "FunnelPlot|"
 msgid ""
@@ -3021,7 +3023,7 @@ msgstr ""
 
 msgctxt "FunnelPlot|"
 msgid "Legend position"
-msgstr ""
+msgstr "Teckenförklaringens placering"
 
 msgctxt "FunnelPlot|"
 msgid ""
@@ -3089,12 +3091,14 @@ msgstr ""
 
 msgctxt "ClassicalMetaAnalysisAdvanced|"
 msgid "Show metafor R code"
-msgstr ""
+msgstr "Visa R-kod för metafor"
 
 msgctxt "ClassicalMetaAnalysisAdvanced|"
 msgid ""
 "Display the underlying R code used by the metafor package to fit the model."
 msgstr ""
+"Visa den underliggande R-koden som använder paketet metafor för att anpassa "
+"modellen."
 
 msgctxt "ClassicalMetaAnalysisAdvanced|"
 msgid "Weighted estimation"
@@ -3126,7 +3130,7 @@ msgstr ""
 
 msgctxt "ClassicalMetaAnalysisAdvanced|"
 msgid "Small sample correction"
-msgstr ""
+msgstr "Korrigering för små stickprov"
 
 msgctxt "ClassicalMetaAnalysisAdvanced|"
 msgid "Apply a small-sample correction to the clustered standard errors."
@@ -3169,7 +3173,7 @@ msgstr "Fixera parametrar"
 
 msgctxt "ClassicalMetaAnalysisAdvanced|"
 msgid "𝜏²"
-msgstr ""
+msgstr "𝜏²"
 
 msgctxt "ClassicalMetaAnalysisAdvanced|"
 msgid ""
@@ -3435,7 +3439,7 @@ msgstr "Approximativt"
 
 msgctxt "ClassicalMetaAnalysisAdvanced|"
 msgid "Exact"
-msgstr ""
+msgstr "Exakt"
 
 msgctxt "ClassicalMetaAnalysisAdvanced|"
 msgid "Iteration"
@@ -3449,7 +3453,7 @@ msgstr "Ange antalet permutationer för det approximativa permutationstestet."
 
 msgctxt "ClassicalMetaAnalysisAdvanced|"
 msgid "Extend metafor call"
-msgstr ""
+msgstr "Utöka metafor-anropet"
 
 msgctxt "ClassicalMetaAnalysisAdvanced|"
 msgid ""
@@ -3514,7 +3518,7 @@ msgstr "Inkludera prediktorvariabler i den observationsvisa diagnostiken."
 
 msgctxt "ClassicalMetaAnalysisDiagnostics|"
 msgid "Difference in coefficients"
-msgstr ""
+msgstr "Skillnad i koefficienter"
 
 msgctxt "ClassicalMetaAnalysisDiagnostics|"
 msgid ""
@@ -3554,10 +3558,12 @@ msgid ""
 "Variables selected for computing estimated marginal means in the effect size "
 "model."
 msgstr ""
+"Variabler som valts för beräkning av skattade marginalmedelvärden i "
+"effektstorleksmodellen."
 
 msgctxt "ClassicalMetaAnalysisEstimatedMarginalMeans|"
 msgid "SD factor covariates"
-msgstr ""
+msgstr "SD-faktor för kovariater"
 
 msgctxt "ClassicalMetaAnalysisEstimatedMarginalMeans|"
 msgid ""
@@ -3569,7 +3575,7 @@ msgstr ""
 
 msgctxt "ClassicalMetaAnalysisEstimatedMarginalMeans|"
 msgid "Add adjusted estimate"
-msgstr ""
+msgstr "Lägg till justerad skattning"
 
 msgctxt "ClassicalMetaAnalysisEstimatedMarginalMeans|"
 msgid ""
@@ -3578,6 +3584,9 @@ msgid ""
 "influence of moderators, as opposed to the pooled effect which combines the "
 "estimates across all studies."
 msgstr ""
+"Inkludera en justerad effektskattning från metaregressionsmodellen. "
+"Skattningen medelvärdesbildas över de kategoriska moderatorernas nivåer, "
+"medan kontinuerliga moderatorer sätts till sina medelvärden."
 
 msgctxt "ClassicalMetaAnalysisEstimatedMarginalMeans|"
 msgid "Test against"
@@ -3634,10 +3643,13 @@ msgid ""
 "Options for specifing the effect size and heterogeneity models based on the "
 "included predictors, including model terms, intercepts, and link functions."
 msgstr ""
+"Alternativ för att ange modellerna för effektstorlek och heterogenitet "
+"utifrån de ingående prediktorerna, inklusive modelltermer, intercept och "
+"länkfunktioner."
 
 msgctxt "ClassicalMetaAnalysisModel|"
 msgid "Available Components"
-msgstr ""
+msgstr "Tillgängliga komponenter"
 
 msgctxt "ClassicalMetaAnalysisModel|"
 msgid "Model Terms"
@@ -3645,7 +3657,7 @@ msgstr ""
 
 msgctxt "ClassicalMetaAnalysisModel|"
 msgid "Variables assigned as model terms in the effect size model."
-msgstr ""
+msgstr "Variabler som angetts som modelltermer i effektstorleksmodellen."
 
 msgctxt "ClassicalMetaAnalysisModel|"
 msgid "Include intercept"
@@ -3678,7 +3690,7 @@ msgstr "Länkfunktion i heterogenitetsmodellen: ”log” eller ”identity”."
 
 msgctxt "ClassicalMetaAnalysisStatistics|"
 msgid "Options for summarizing the meta-analytic results."
-msgstr ""
+msgstr "Alternativ för att sammanfatta de metaanalytiska resultaten."
 
 msgctxt "ClassicalMetaAnalysisStatistics|"
 msgid "Heterogeneity"
@@ -3690,7 +3702,7 @@ msgstr ""
 
 msgctxt "ClassicalMetaAnalysisStatistics|"
 msgid "Include 𝜏, the square root of the estimated between-study variance."
-msgstr ""
+msgstr "Inkludera 𝜏, kvadratroten ur den skattade variansen mellan studier."
 
 msgctxt "ClassicalMetaAnalysisStatistics|"
 msgid "𝜏²"
@@ -3698,7 +3710,7 @@ msgstr ""
 
 msgctxt "ClassicalMetaAnalysisStatistics|"
 msgid "Include 𝜏², the estimated between-study variance."
-msgstr ""
+msgstr "Inkludera 𝜏², den skattade variansen mellan studier."
 
 msgctxt "ClassicalMetaAnalysisStatistics|"
 msgid "I²"
@@ -3714,7 +3726,7 @@ msgstr ""
 
 msgctxt "ClassicalMetaAnalysisStatistics|"
 msgid "H²"
-msgstr ""
+msgstr "H²"
 
 msgctxt "ClassicalMetaAnalysisStatistics|"
 msgid ""
@@ -3734,17 +3746,19 @@ msgstr "Testa inkludering"
 
 msgctxt "ClassicalMetaAnalysisStatistics|"
 msgid "Meta-Regression"
-msgstr ""
+msgstr "Metaregression"
 
 msgctxt "ClassicalMetaAnalysisStatistics|"
 msgid ""
 "Create summaries of the meta-regression. Available when predictors are "
 "included."
 msgstr ""
+"Skapa sammanfattningar av metaregressionen. Tillgängligt när prediktorer "
+"ingår."
 
 msgctxt "ClassicalMetaAnalysisStatistics|"
 msgid "Term tests"
-msgstr ""
+msgstr "Termtest"
 
 msgctxt "ClassicalMetaAnalysisStatistics|"
 msgid ""
@@ -3753,10 +3767,14 @@ msgid ""
 "variable are equal or that there is no linear association between the effect "
 "size and the continuous variable)."
 msgstr ""
+"Inkludera test för varje term i metaregressionsmodellen. Nollhypotesen anger "
+"att effektstorleken är densamma på alla nivåer av den kategoriska variabeln "
+"eller att det inte finns något linjärt samband mellan effektstorleken och "
+"den kontinuerliga variabeln."
 
 msgctxt "ClassicalMetaAnalysisStatistics|"
 msgid "Coefficient estimates"
-msgstr ""
+msgstr "Koefficientskattningar"
 
 msgctxt "ClassicalMetaAnalysisStatistics|"
 msgid ""
@@ -3780,15 +3798,15 @@ msgstr "Inkludera konfidensintervall i tabellresultaten."
 
 msgctxt "ClassicalMetaAnalysisStatistics|"
 msgid "Prediction intervals"
-msgstr ""
+msgstr "Prediktionsintervall"
 
 msgctxt "ClassicalMetaAnalysisStatistics|"
 msgid "Include prediction intervals in the tabular output."
-msgstr ""
+msgstr "Inkludera prediktionsintervall i tabellresultaten."
 
 msgctxt "ClassicalMetaAnalysisStatistics|"
 msgid "Transform effect size"
-msgstr ""
+msgstr "Transformera effektstorlek"
 
 msgctxt "ClassicalMetaAnalysisStatistics|"
 msgid ""
@@ -3797,6 +3815,10 @@ msgid ""
 "'Estimated Marginal Means Table', 'Forest Plot', and  the 'Bubble Plot'. The "
 "'Meta-Regression Coeffient Estimates' are not transformed."
 msgstr ""
+"Välj en transformation av effektstorleksskattningarna i resultaten. "
+"Transformationen gäller tabellerna över metaanalytiska skattningar och "
+"skattade marginalmedelvärden samt skogsdiagrammet och bubbeldiagrammet. "
+"Metaregressionens koefficientskattningar transformeras inte."
 
 msgctxt "ClassicalMetaAnalysisStatistics|"
 msgid "None"
@@ -3804,7 +3826,7 @@ msgstr ""
 
 msgctxt "ClassicalMetaAnalysisStatistics|"
 msgid "Fisher's z to r"
-msgstr ""
+msgstr "Fishers z till r"
 
 msgctxt "ClassicalMetaAnalysisStatistics|"
 msgid "Exponential"
@@ -3812,47 +3834,47 @@ msgstr ""
 
 msgctxt "ClassicalMetaAnalysisStatistics|"
 msgid "Log odds to proportions"
-msgstr ""
+msgstr "Logaritmerade odds till andelar"
 
 msgctxt "ClassicalMetaAnalysisStatistics|"
 msgid "Log odds to SMD (normal)"
-msgstr ""
+msgstr "Logaritmerade odds till SMD (normal)"
 
 msgctxt "ClassicalMetaAnalysisStatistics|"
 msgid "Log odds to SMD (logistic)"
-msgstr ""
+msgstr "Logaritmerade odds till SMD (logistisk)"
 
 msgctxt "ClassicalMetaAnalysisStatistics|"
 msgid "SMD to log odds (normal)"
-msgstr ""
+msgstr "SMD till logaritmerade odds (normal)"
 
 msgctxt "ClassicalMetaAnalysisStatistics|"
 msgid "SMD to log odds (logistic)"
-msgstr ""
+msgstr "SMD till logaritmerade odds (logistisk)"
 
 msgctxt "ClassicalMetaAnalysisStatistics|"
 msgid "Hakstian & Whalen inverse α"
-msgstr ""
+msgstr "Hakstian–Whalens inversa α"
 
 msgctxt "ClassicalMetaAnalysisStatistics|"
 msgid "Bonett inverse α"
-msgstr ""
+msgstr "Bonetts inversa α"
 
 msgctxt "ClassicalMetaAnalysisStatistics|"
 msgid "Z to R²"
-msgstr ""
+msgstr "Z till R²"
 
 msgctxt "ClassicalMetaAnalysisStatistics|"
 msgid "SMD to Cohen's U₁"
-msgstr ""
+msgstr "SMD till Cohens U₁"
 
 msgctxt "ClassicalMetaAnalysisStatistics|"
 msgid "SMD to Cohen's U₂"
-msgstr ""
+msgstr "SMD till Cohens U₂"
 
 msgctxt "ClassicalMetaAnalysisStatistics|"
 msgid "SMD to Cohen's U₃"
-msgstr ""
+msgstr "SMD till Cohens U₃"
 
 msgctxt "ClassicalMetaAnalysisStatistics|"
 msgid "Include fit statistics for the model, such as AIC and BIC."
@@ -4057,7 +4079,7 @@ msgstr ""
 
 msgctxt "FunnelPlot|"
 msgid "Fail-safe N"
-msgstr ""
+msgstr "Fail-safe N"
 
 msgctxt "FunnelPlot|"
 msgid ""
@@ -4072,7 +4094,7 @@ msgstr ""
 
 msgctxt "FunnelPlot|"
 msgid "Rosenthal"
-msgstr ""
+msgstr "Rosenthal"
 
 msgctxt "FunnelPlot|"
 msgid ""
@@ -4086,7 +4108,7 @@ msgstr ""
 
 msgctxt "FunnelPlot|"
 msgid "Orwin"
-msgstr ""
+msgstr "Orwin"
 
 msgctxt "FunnelPlot|"
 msgid ""
@@ -4102,7 +4124,7 @@ msgstr ""
 
 msgctxt "FunnelPlot|"
 msgid "Rosenberg"
-msgstr ""
+msgstr "Rosenberg"
 
 msgctxt "FunnelPlot|"
 msgid ""
@@ -4165,7 +4187,7 @@ msgstr ""
 
 msgctxt "ClassicalMetaAnalysisMultilevelMultivariate|"
 msgid "Random Effects / Model Components"
-msgstr ""
+msgstr "Slumpmässiga effekter / modellkomponenter"
 
 msgctxt "ClassicalMetaAnalysisMultilevelMultivariate|"
 msgid ""
@@ -4212,7 +4234,7 @@ msgstr ""
 
 msgctxt "ClassicalMetaAnalysisEstimatedMarginalMeans|"
 msgid "Contrasts"
-msgstr ""
+msgstr "Kontraster"
 
 msgctxt "ClassicalMetaAnalysisEstimatedMarginalMeans|"
 msgid "P-value adjustment"
@@ -4248,6 +4270,9 @@ msgid ""
 "Variables to include as predictors (moderators) in the meta-regression "
 "model. See the 'Model' section for the meta-regression specification details."
 msgstr ""
+"Variabler som ska ingå som prediktorer (moderatorer) i "
+"metaregressionsmodellen. Se avsnittet ”Modell” för detaljer om modellens "
+"specifikation."
 
 msgctxt "ClassicalMetaAnalysis|"
 msgid ""
@@ -4271,6 +4296,8 @@ msgid ""
 "Variable indicating subgroup stratification. For each subgroup, an "
 "independent model is fitted to the corresponding data set subset."
 msgstr ""
+"Variabel som anger indelningen i undergrupper. För varje undergrupp anpassas "
+"en separat modell till motsvarande delmängd av datamängden."
 
 msgctxt "ClassicalMetaAnalysisMultilevelMultivariate|"
 msgid "Subgroup"
@@ -4310,11 +4337,11 @@ msgstr ""
 
 msgctxt "BayesianBinomialMetaAnalysis|"
 msgid "Successes Group 1"
-msgstr ""
+msgstr "Lyckade utfall i grupp 1"
 
 msgctxt "BayesianBinomialMetaAnalysis|"
 msgid "Successes Group 2"
-msgstr ""
+msgstr "Lyckade utfall i grupp 2"
 
 msgctxt "BayesianBinomialMetaAnalysis|"
 msgid "Sample Size Group 1"
@@ -4332,7 +4359,7 @@ msgstr ""
 
 msgctxt "BayesianBinomialMetaAnalysis|"
 msgid "Study Level (Multilevel)"
-msgstr ""
+msgstr "Studienivå (flernivå)"
 
 msgctxt "BayesianBinomialMetaAnalysis|"
 msgid ""
@@ -4341,6 +4368,9 @@ msgid ""
 "to specify the model structure and to account for the correlation between "
 "the effect sizes within each study."
 msgstr ""
+"Variabel som anger nästlingen på studienivå. Den används för att ange "
+"metaanalysens modellstruktur och ta hänsyn till korrelationen mellan "
+"effektstorlekar inom varje studie."
 
 msgctxt "BayesianBinomialMetaAnalysis|"
 msgid "Subgroup"
@@ -4361,6 +4391,8 @@ msgid ""
 "Average over the presence vs. absence of the effect. If unspecified, the "
 "resulting model assumes that the effect is present."
 msgstr ""
+"Medelvärdesbilda över modeller med respektive utan effekt. Om alternativet "
+"inte är markerat antar modellen att en effekt finns."
 
 msgctxt "BayesianBinomialMetaAnalysis|"
 msgid "Heterogeneity"
@@ -4371,30 +4403,34 @@ msgid ""
 "Average over the presence vs. absence of heterogeneity. If unspecified, the "
 "resulting model assumes that heterogeneity is present."
 msgstr ""
+"Medelvärdesbilda över modeller med respektive utan heterogenitet. Om "
+"alternativet inte är markerat antar modellen att heterogenitet finns."
 
 msgctxt "BayesianBinomialMetaAnalysis|"
 msgid "Moderation"
-msgstr ""
+msgstr "Moderering"
 
 msgctxt "BayesianBinomialMetaAnalysis|"
 msgid ""
 "Average over the presence vs. absence of moderators. If unspecified, the "
 "resulting model assumes that all moderators models are present."
 msgstr ""
+"Medelvärdesbilda över modeller med respektive utan moderatorer. Om "
+"alternativet inte är markerat ingår alla moderatorer i modellen."
 
 msgctxt "BayesianBinomialMetaAnalysis|"
 msgid "Prior Distributions"
-msgstr ""
+msgstr "Priorfördelningar"
 
 msgctxt "BayesianBinomialMetaAnalysis|"
 msgid "Effect size and heterogeneity"
-msgstr ""
+msgstr "Effektstorlek och heterogenitet"
 
 msgctxt "BayesianBinomialMetaAnalysis|"
 msgid ""
 "Specify the type of prior distributions for the effect size and "
 "heterogeneity."
-msgstr ""
+msgstr "Ange typ av priorfördelningar för effektstorlek och heterogenitet."
 
 msgctxt "BayesianBinomialMetaAnalysis|"
 msgid "Default"
@@ -4405,16 +4441,20 @@ msgid ""
 "Use default prior distributions for the effect size and heterogeneity based "
 "on Bartoš et al. (2022)."
 msgstr ""
+"Använd standardpriorfördelningar för effektstorlek och heterogenitet enligt "
+"Bartoš m.fl. (2022)."
 
 msgctxt "BayesianBinomialMetaAnalysis|"
 msgid "Medicine"
-msgstr ""
+msgstr "Medicin"
 
 msgctxt "BayesianBinomialMetaAnalysis|"
 msgid ""
 "Use prior distributions based on the Cochrane Database of Systematic Reviews "
 "developed by Bartoš et al. (2021)"
 msgstr ""
+"Använd priorfördelningar baserade på Cochrane Database of Systematic "
+"Reviews, utvecklade av Bartoš m.fl. (2021)"
 
 msgctxt "BayesianBinomialMetaAnalysis|"
 msgid "Custom"
@@ -4425,6 +4465,8 @@ msgid ""
 "Use custom prior distributions. This option allows you to specify a custom "
 "model ensemble for the effect size and heterogeneity prior distributions."
 msgstr ""
+"Använd egna priorfördelningar. Alternativet låter dig ange en egen "
+"modellensemble för priorfördelningarna för effektstorlek och heterogenitet."
 
 msgctxt "BayesianBinomialMetaAnalysis|"
 msgid "Scale"
@@ -4436,20 +4478,25 @@ msgid ""
 "distributions. Values smaller than 1 lead to more informative priors, while "
 "values larger than 1 lead to less informative priors."
 msgstr ""
+"Ett annat värde än 1 skalar om de fördefinierade priorfördelningarna. Värden "
+"under 1 ger mer informativa priorfördelningar och värden över 1 ger mindre "
+"informativa priorfördelningar."
 
 msgctxt "BayesianBinomialMetaAnalysis|"
 msgid "Show model specification"
-msgstr ""
+msgstr "Visa modellspecifikation"
 
 msgctxt "BayesianBinomialMetaAnalysis|"
 msgid ""
 "Show the model specification. This is useful for understanding and reporting "
 "the specified model."
 msgstr ""
+"Visa modellspecifikationen. Det är användbart för att förstå och redovisa "
+"den angivna modellen."
 
 msgctxt "BayesianBinomialMetaAnalysis|"
 msgid "Prior Distributions (Custom)"
-msgstr ""
+msgstr "Priorfördelningar (egna)"
 
 msgctxt "BayesianMetaAnalysis|"
 msgid "References"
@@ -4470,7 +4517,7 @@ msgstr ""
 
 msgctxt "BayesianMetaAnalysis|"
 msgid "Effect size measure"
-msgstr ""
+msgstr "Effektstorleksmått"
 
 msgctxt "BayesianMetaAnalysis|"
 msgid ""
@@ -4478,14 +4525,17 @@ msgid ""
 "setting as it determines the defaul prior distributions and the model "
 "fitting transformation."
 msgstr ""
+"Mått för den effektstorlek som anges under ”Effektstorlek”. Inställningen "
+"avgör vilka standardpriorfördelningar och vilken transformation som används "
+"vid modellanpassningen."
 
 msgctxt "BayesianMetaAnalysis|"
 msgid "Standardized mean difference"
-msgstr ""
+msgstr "Standardiserad medelvärdesskillnad"
 
 msgctxt "BayesianMetaAnalysis|"
 msgid "Standardized mean difference such as Cohen's d, Hedge's g"
-msgstr ""
+msgstr "Standardiserad medelvärdesskillnad, såsom Cohens d eller Hedges g"
 
 msgctxt "BayesianMetaAnalysis|"
 msgid "Fisher's z"
@@ -4493,19 +4543,19 @@ msgstr ""
 
 msgctxt "BayesianMetaAnalysis|"
 msgid "Fisher's z transformation of correlation coefficients"
-msgstr ""
+msgstr "Fishers z-transformation av korrelationskoefficienter"
 
 msgctxt "BayesianMetaAnalysis|"
 msgid "Log odds ratio"
-msgstr ""
+msgstr "Logaritmerad oddskvot"
 
 msgctxt "BayesianMetaAnalysis|"
 msgid "Log risk ratio"
-msgstr ""
+msgstr "Logaritmerad riskkvot"
 
 msgctxt "BayesianMetaAnalysis|"
 msgid "Log hazard ratio"
-msgstr ""
+msgstr "Logaritmerad hazardkvot"
 
 msgctxt "BayesianMetaAnalysis|"
 msgid "Risk difference"
@@ -4521,6 +4571,9 @@ msgid ""
 "Please, be careful when specifying the prior distributions as no sensible "
 "defaults are available."
 msgstr ""
+"Allmän effektstorlek som inte motsvarar något av måtten ovan. Var noggrann "
+"när du anger priorfördelningarna, eftersom det saknas lämpliga "
+"standardvärden."
 
 msgctxt "BayesianMetaAnalysis|"
 msgid "Predictors"
@@ -4633,6 +4686,8 @@ msgid ""
 "Use prior distributions based on the Cochrane Database of Systematic Reviews "
 "developed by Bartoš et al. (2023)."
 msgstr ""
+"Använd priorfördelningar baserade på Cochrane Database of Systematic "
+"Reviews, utvecklade av Bartoš m.fl. (2023)."
 
 msgctxt "BayesianMetaAnalysis|"
 msgid "Scale"
@@ -4719,7 +4774,7 @@ msgstr ""
 
 msgctxt "BubblePlot|"
 msgid "Model Variables"
-msgstr ""
+msgstr "Modellvariabler"
 
 msgctxt "BubblePlot|"
 msgid "Selected Variable"
@@ -4731,7 +4786,7 @@ msgstr "Variabel som ska visas på x-axeln."
 
 msgctxt "BubblePlot|"
 msgid "Separate Lines"
-msgstr ""
+msgstr "Separata linjer"
 
 msgctxt "BubblePlot|"
 msgid ""
@@ -4740,7 +4795,7 @@ msgstr "Variabler som används för att dela upp prediktionerna på olika linjer
 
 msgctxt "BubblePlot|"
 msgid "Separate Plots"
-msgstr ""
+msgstr "Separata diagram"
 
 msgctxt "BubblePlot|"
 msgid ""
@@ -4759,7 +4814,7 @@ msgstr ""
 
 msgctxt "BubblePlot|"
 msgid "Bubbles"
-msgstr ""
+msgstr "Bubblor"
 
 msgctxt "BubblePlot|"
 msgid "Size"
@@ -4781,7 +4836,7 @@ msgstr "Invers varians"
 
 msgctxt "BubblePlot|"
 msgid "Equal"
-msgstr ""
+msgstr "Lika"
 
 msgctxt "BubblePlot|"
 msgid "Sample size"
@@ -4789,7 +4844,7 @@ msgstr ""
 
 msgctxt "BubblePlot|"
 msgid "Relative size"
-msgstr ""
+msgstr "Relativ storlek"
 
 msgctxt "BubblePlot|"
 msgid "Set the relative size of the observed estimates."
@@ -4834,7 +4889,7 @@ msgstr "Inkludera prediktionsintervall för de skattade effektstorlekarna."
 
 msgctxt "BubblePlot|"
 msgid "Theme"
-msgstr ""
+msgstr "Tema"
 
 msgctxt "BubblePlot|"
 msgid "Set the theme of the bubble plot."
@@ -4842,19 +4897,19 @@ msgstr "Ange tema för bubbeldiagrammet."
 
 msgctxt "BubblePlot|"
 msgid "White background"
-msgstr ""
+msgstr "Vit bakgrund"
 
 msgctxt "BubblePlot|"
 msgid "Light"
-msgstr ""
+msgstr "Ljust"
 
 msgctxt "BubblePlot|"
 msgid "Minimal"
-msgstr ""
+msgstr "Minimalt"
 
 msgctxt "BubblePlot|"
 msgid "Relative text size"
-msgstr ""
+msgstr "Relativ textstorlek"
 
 msgctxt "BubblePlot|"
 msgid "Adjust the text size of the bubble plot."
@@ -4910,7 +4965,7 @@ msgstr ""
 
 msgctxt "ForestPlot|"
 msgid "Settings"
-msgstr ""
+msgstr "Inställningar"
 
 msgctxt "ForestPlot|"
 msgid "Subgroup"
@@ -4943,7 +4998,7 @@ msgstr ""
 
 msgctxt "RobustBayesianMetaAnalysisAdvanced|"
 msgid "Shorten prior names"
-msgstr ""
+msgstr "Förkorta priorfördelningarnas namn"
 
 msgctxt "RobustBayesianMetaAnalysisAdvanced|"
 msgid "Shorten the prior names in the output."
@@ -5373,7 +5428,7 @@ msgstr ""
 
 msgctxt "RobustBayesianMetaAnalysisInference|"
 msgid "Conditional estimates"
-msgstr ""
+msgstr "Betingade skattningar"
 
 msgctxt "RobustBayesianMetaAnalysisInference|"
 msgid ""
@@ -5532,7 +5587,7 @@ msgstr ""
 
 msgctxt "RobustBayesianMetaAnalysisPlots|"
 msgid "Estimated marginal means"
-msgstr ""
+msgstr "Skattade marginalmedelvärden"
 
 msgctxt "RobustBayesianMetaAnalysisPlots|"
 msgid "Include prior distribution"
@@ -5724,7 +5779,7 @@ msgstr "Ortonormal"
 
 msgctxt "RobustBayesianMetaAnalysisPriorsFactorModerators|"
 msgid "Independent"
-msgstr ""
+msgstr "Oberoende"
 
 msgctxt "Description|"
 msgid "Meta-Analytic SEM"
@@ -5761,7 +5816,7 @@ msgstr "Variabel som innehåller studiernas stickprovsstorlekar"
 
 msgctxt "MetaAnalyticSem|"
 msgid "Means"
-msgstr ""
+msgstr "Medelvärden"
 
 msgctxt "MetaAnalyticSem|"
 msgid ""
@@ -5789,7 +5844,7 @@ msgstr "Välj detta alternativ för indata i form av korrelationer."
 
 msgctxt "MetaAnalyticSem|"
 msgid "Covariance"
-msgstr ""
+msgstr "Kovarians"
 
 msgctxt "MetaAnalyticSem|"
 msgid "Select this option for a covariance input."
@@ -5824,7 +5879,7 @@ msgstr ""
 
 msgctxt "MetaAnalyticSem|"
 msgid "Descriptives"
-msgstr ""
+msgstr "Beskrivande statistik"
 
 msgctxt "MetaAnalyticSem|"
 msgid "Number of estimates"
@@ -5840,7 +5895,7 @@ msgstr ""
 
 msgctxt "MetaAnalyticSem|"
 msgid "Number of observations"
-msgstr ""
+msgstr "Antal observationer"
 
 msgctxt "MetaAnalyticSem|"
 msgid ""
@@ -5885,11 +5940,11 @@ msgstr ""
 
 msgctxt "MetaAnalyticSem|"
 msgid "Model 1"
-msgstr ""
+msgstr "Modell 1"
 
 msgctxt "MetaAnalyticSem|"
 msgid "Specify model using a lavaan style syntax."
-msgstr ""
+msgstr "Ange modellen med syntax i lavaan-stil."
 
 msgctxt "MetaAnalyticSem|"
 msgid "Model Settings"
@@ -5941,11 +5996,11 @@ msgstr ""
 
 msgctxt "MetaAnalyticSem|"
 msgid "Pairwise model comparison"
-msgstr ""
+msgstr "Parvis modelljämförelse"
 
 msgctxt "MetaAnalyticSem|"
 msgid "Show a pairwise model comparison table."
-msgstr ""
+msgstr "Visa en tabell med parvisa modelljämförelser."
 
 msgctxt "MetaAnalyticSem|"
 msgid "Model summary"
@@ -5954,10 +6009,12 @@ msgstr ""
 msgctxt "MetaAnalyticSem|"
 msgid "Show a summary of the model coefficients and computed estimates."
 msgstr ""
+"Visa en sammanfattning av modellkoefficienterna och de beräknade "
+"skattningarna."
 
 msgctxt "MetaAnalyticSem|"
 msgid "Regression"
-msgstr ""
+msgstr "Regression"
 
 msgctxt "MetaAnalyticSem|"
 msgid "Show regression estimates (A-Matrix) in the model summary."
@@ -5965,7 +6022,7 @@ msgstr "Visa regressionsskattningar (A-matris) i modellsammanfattningen."
 
 msgctxt "MetaAnalyticSem|"
 msgid "Covariances"
-msgstr ""
+msgstr "Kovarianser"
 
 msgctxt "MetaAnalyticSem|"
 msgid "Show covariance estimates (S-Matrix) in the model summary."
@@ -5993,7 +6050,7 @@ msgstr "Visa ett stigdiagram över modellen."
 
 msgctxt "SemBasedMetaAnalysisPlot|"
 msgid "Layout"
-msgstr ""
+msgstr "Layout"
 
 msgctxt "SemBasedMetaAnalysisPlot|"
 msgid "Tree"
@@ -6001,11 +6058,11 @@ msgstr "Träd"
 
 msgctxt "SemBasedMetaAnalysisPlot|"
 msgid "Circle"
-msgstr ""
+msgstr "Cirkel"
 
 msgctxt "SemBasedMetaAnalysisPlot|"
 msgid "Spring"
-msgstr ""
+msgstr "Fjäder"
 
 msgctxt "SemBasedMetaAnalysisPlot|"
 msgid "Tree2"
@@ -6053,7 +6110,7 @@ msgstr "Bredden på enhetsvektornoderna (konstantnoderna)."
 
 msgctxt "SemBasedMetaAnalysisPlot|"
 msgid "Label size"
-msgstr ""
+msgstr "Etikettstorlek"
 
 msgctxt "SemBasedMetaAnalysisPlot|"
 msgid "Size of the labels."
@@ -6129,7 +6186,7 @@ msgstr ""
 
 msgctxt "ClassicalMetaAnalysisStatistics|"
 msgid "SMD to CLES, Pr(superiority)"
-msgstr ""
+msgstr "SMD till CLES, Pr(överlägsenhet)"
 
 msgctxt "MetaAnalyticSem|"
 msgid "SEM fit measures"
@@ -6141,11 +6198,11 @@ msgstr "Visa en sammanfattning av SEM-modellens anpassningsmått."
 
 msgctxt "MetaAnalyticSem|"
 msgid "Model fit measures"
-msgstr ""
+msgstr "Modellens anpassningsmått"
 
 msgctxt "MetaAnalyticSem|"
 msgid "Show a summary of the model fit statistics."
-msgstr ""
+msgstr "Visa en sammanfattning av modellens anpassningsmått."
 
 msgctxt "MetaAnalyticSem|"
 msgid "Model convergence"
@@ -6335,7 +6392,7 @@ msgstr ""
 
 msgctxt "ClassicalMantelHaenszelPeto|"
 msgid "Log incidence rate ratio"
-msgstr ""
+msgstr "Logaritmerad incidensratkvot"
 
 msgctxt "ClassicalMantelHaenszelPeto|"
 msgid "Incidence rate difference"
@@ -6454,7 +6511,7 @@ msgstr ""
 
 msgctxt "BayesianBinomialMetaAnalysis|"
 msgid "Bayesian Model Averaging"
-msgstr ""
+msgstr "Bayesiansk modellmedelvärdesbildning"
 
 msgctxt "BayesianBinomialMetaAnalysis|"
 msgid ""
@@ -6465,6 +6522,13 @@ msgid ""
 "test is not conducted). The displayed estimates are averaged across null and "
 "alternative prior distributions of all specified components."
 msgstr ""
+"Ange vilka komponenter som ska ingå i den bayesianska "
+"modellmedelvärdesbildningen. För varje markerad komponent anges "
+"priorfördelningar både under antagandet att komponenten finns och att den "
+"saknas. Det gör det möjligt att testa dessa antaganden mot varandra med en "
+"bayesfaktor. För omarkerade komponenter görs inget sådant test. De "
+"redovisade skattningarna medelvärdesbildas över modellerna med vikter enligt "
+"deras posteriora modellsannolikheter."
 
 msgctxt "BayesianMetaAnalysis|"
 msgid "Bayesian Model Averaging"
@@ -6486,7 +6550,7 @@ msgstr ""
 
 msgctxt "ClassicalMetaAnalysisEstimatedMarginalMeans|"
 msgid "Selected Variables"
-msgstr ""
+msgstr "Valda variabler"
 
 msgctxt "RobustBayesianMetaAnalysisEstimatedMarginalMeans|"
 msgid "Model Variables"
@@ -6855,7 +6919,7 @@ msgstr ""
 
 msgctxt "RobustBayesianMetaAnalysis|"
 msgid "Publication bias"
-msgstr ""
+msgstr "Publikationsbias"
 
 msgctxt "RobustBayesianMetaAnalysis|"
 msgid ""
@@ -7056,7 +7120,7 @@ msgstr "Aggregering av effektstorlekar"
 
 msgctxt "Description|"
 msgid "Forest Plot"
-msgstr ""
+msgstr "Skogsdiagram"
 
 msgctxt "Description|"
 msgid "Risk of Bias Plot"
@@ -7207,7 +7271,7 @@ msgstr ""
 
 msgctxt "ClassicalGeneralizedMetaAnalysis|"
 msgid "z"
-msgstr ""
+msgstr "z"
 
 msgctxt "ClassicalGeneralizedMetaAnalysis|"
 msgid "t"
@@ -7297,7 +7361,7 @@ msgstr "Variabel som innehåller effektstorlekarnas medelfel."
 
 msgctxt "EffectSizeAggregation|"
 msgid "Cluster"
-msgstr ""
+msgstr "Kluster"
 
 msgctxt "EffectSizeAggregation|"
 msgid ""
@@ -7493,7 +7557,7 @@ msgstr ""
 
 msgctxt "ForestPlot|"
 msgid "Study"
-msgstr ""
+msgstr "Studie"
 
 msgctxt "ForestPlot|"
 msgid ""
@@ -7834,7 +7898,7 @@ msgstr "Exportera råa residualer."
 
 msgctxt "ClassicalMetaAnalysisExport|"
 msgid "Pearson"
-msgstr ""
+msgstr "Pearson"
 
 msgctxt "ClassicalMetaAnalysisExport|"
 msgid "Export Pearson residuals."
@@ -7850,7 +7914,7 @@ msgstr "Exportera standardiserade residualer."
 
 msgctxt "ClassicalMetaAnalysisExport|"
 msgid "Studentized"
-msgstr ""
+msgstr "Studentiserade"
 
 msgctxt "ClassicalMetaAnalysisExport|"
 msgid "Export studentized residuals."
@@ -8022,11 +8086,11 @@ msgstr ""
 
 msgctxt "ClassicalMetaAnalysisMultivariate|"
 msgid "Compound symmetry + autoregressive"
-msgstr ""
+msgstr "Sammansatt symmetri + autoregressiv"
 
 msgctxt "ClassicalMetaAnalysisMultivariate|"
 msgid "Compound symmetry × autoregressive"
-msgstr ""
+msgstr "Sammansatt symmetri × autoregressiv"
 
 msgctxt "ClassicalMetaAnalysisMultivariate|"
 msgid ""
@@ -8045,11 +8109,11 @@ msgstr ""
 
 msgctxt "ClassicalMetaAnalysisMultivariate|"
 msgid "Compound Symmetry"
-msgstr ""
+msgstr "Sammansatt symmetri"
 
 msgctxt "ClassicalMetaAnalysisMultivariate|"
 msgid "Construct"
-msgstr ""
+msgstr "Konstrukt"
 
 msgctxt "ClassicalMetaAnalysisMultivariate|"
 msgid ""
@@ -8108,7 +8172,7 @@ msgstr ""
 
 msgctxt "ClassicalMetaAnalysisMultivariate|"
 msgid "Correlation Matrix"
-msgstr ""
+msgstr "Korrelationsmatris"
 
 msgctxt "ClassicalMetaAnalysisMultivariate|"
 msgid ""
@@ -8173,7 +8237,7 @@ msgstr ""
 
 msgctxt "ClassicalMetaAnalysisMultivariate|"
 msgid "Group 1"
-msgstr ""
+msgstr "Grupp 1"
 
 msgctxt "ClassicalMetaAnalysisMultivariate|"
 msgid ""
@@ -8187,7 +8251,7 @@ msgstr ""
 
 msgctxt "ClassicalMetaAnalysisMultivariate|"
 msgid "Group 2"
-msgstr ""
+msgstr "Grupp 2"
 
 msgctxt "ClassicalMetaAnalysisMultivariate|"
 msgid ""
@@ -8358,7 +8422,7 @@ msgstr ""
 
 msgctxt "ForestPlotEstimateInformation|"
 msgid "Alignment"
-msgstr ""
+msgstr "Justering"
 
 msgctxt "ForestPlotEstimateInformation|"
 msgid ""
@@ -8374,7 +8438,7 @@ msgstr ""
 
 msgctxt "ForestPlotEstimateInformation|"
 msgid "Middle"
-msgstr ""
+msgstr "Mitten"
 
 msgctxt "ForestPlotEstimateInformation|"
 msgid "Right"
@@ -8608,7 +8672,7 @@ msgstr ""
 
 msgctxt "ForestPlotSection|"
 msgid "Fixed effect estimate"
-msgstr ""
+msgstr "Skattning med fasta effekter"
 
 msgctxt "ForestPlotSection|"
 msgid ""
@@ -8830,7 +8894,7 @@ msgstr "Teststatistika och p-värde"
 
 msgctxt "ForestPlotSettings|"
 msgid "P-value"
-msgstr ""
+msgstr "p-värde"
 
 msgctxt "ForestPlotSettings|"
 msgid "Color"
@@ -8842,7 +8906,7 @@ msgstr "Ändra färg på objekten i diagrammet."
 
 msgctxt "ForestPlotSettings|"
 msgid "Black"
-msgstr ""
+msgstr "Svart"
 
 msgctxt "ForestPlotSettings|"
 msgid "Blue"
@@ -8850,7 +8914,7 @@ msgstr ""
 
 msgctxt "ForestPlotSettings|"
 msgid "Red"
-msgstr ""
+msgstr "Röd"
 
 msgctxt "ForestPlotSettings|"
 msgid "Add vertical line"
@@ -8882,7 +8946,7 @@ msgstr "Ändra x-axelns etikett i skogsdiagrammet."
 
 msgctxt "ForestPlotSettings|"
 msgid "Limits"
-msgstr ""
+msgstr "Gränser"
 
 msgctxt "ForestPlotSettings|"
 msgid "Change the default x-axis limits."
@@ -8931,7 +8995,7 @@ msgstr ""
 
 msgctxt "ForestPlotSettings|"
 msgid "Text"
-msgstr ""
+msgstr "Text"
 
 msgctxt "ForestPlotSettings|"
 msgid "Axis labels"
@@ -9107,7 +9171,7 @@ msgstr "Välj metod för att aggregera skattningarna."
 
 msgctxt "ForestPlotStudyInformation|"
 msgid "Boxplot"
-msgstr ""
+msgstr "Lådagram"
 
 msgctxt "ForestPlotStudyInformation|"
 msgid "Aggregate the estimates by boxplot."
@@ -9302,7 +9366,7 @@ msgstr ""
 
 msgctxt "RiskOfBiasPlot|"
 msgid "Point size"
-msgstr ""
+msgstr "Punktstorlek"
 
 msgctxt "RiskOfBiasPlot|"
 msgid "Size of the traffic light circles."
@@ -9310,7 +9374,7 @@ msgstr "Storleken på trafikljuscirklarna."
 
 msgctxt "RiskOfBiasPlot|"
 msgid "Appearance"
-msgstr ""
+msgstr "Utseende"
 
 msgctxt "RiskOfBiasPlot|"
 msgid "Color scheme"
