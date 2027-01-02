@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: jaspMetaAnalysis 0.97.5\n"
 "POT-Creation-Date: 2026-11-28 02:32\n"
-"PO-Revision-Date: 2027-01-02 09:09+0000\n"
+"PO-Revision-Date: 2027-01-02 09:15+0000\n"
 "Last-Translator: Daniel Nylander "
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/jasp/"
@@ -24,13 +24,13 @@ msgid "Study"
 msgstr ""
 
 msgid "Observed study effects"
-msgstr ""
+msgstr "Observerade studieeffekter"
 
 msgid "Estimated study effects"
-msgstr ""
+msgstr "Skattade studieeffekter"
 
 msgid "Observed and estimated study effects"
-msgstr ""
+msgstr "Observerade och skattade studieeffekter"
 
 msgid "Cumulative forest plot"
 msgstr ""
@@ -42,7 +42,7 @@ msgid "Random effects"
 msgstr ""
 
 msgid "Averaged"
-msgstr ""
+msgstr "Modellmedelvärde"
 
 msgid "Ordered effects"
 msgstr ""
@@ -69,10 +69,10 @@ msgid "Heterogeneity"
 msgstr ""
 
 msgid "Density"
-msgstr ""
+msgstr "Täthet"
 
 msgid "Prior and Posteriors"
-msgstr ""
+msgstr "Prior- och posteriorfördelningar"
 
 msgid "Fixed H"
 msgstr ""
@@ -90,66 +90,68 @@ msgid "Ordered H"
 msgstr ""
 
 msgid "Sequential Analysis"
-msgstr ""
+msgstr "Sekventiell analys"
 
 msgid "Bayes factors effect size"
-msgstr ""
+msgstr "Bayesfaktorer för effektstorlek"
 
 msgid "Bayes factors heterogeneity"
-msgstr ""
+msgstr "Bayesfaktorer för heterogenitet"
 
 msgid "Posterior model probabilities"
 msgstr ""
 
 msgid "Evidence for random effects"
-msgstr ""
+msgstr "Evidens för slumpmässiga effekter"
 
 msgid "Evidence for fixed effects"
-msgstr ""
+msgstr "Evidens för fasta effekter"
 
 msgid "random"
 msgstr ""
 
 msgid "fixed"
-msgstr ""
+msgstr "fasta effekter"
 
 msgid "Anecdotal"
-msgstr ""
+msgstr "Anekdotisk"
 
 msgid "Moderate"
-msgstr ""
+msgstr "Måttlig"
 
 msgid "Strong"
-msgstr ""
+msgstr "Stark"
 
 msgid "Very Strong"
-msgstr ""
+msgstr "Mycket stark"
 
 msgid "Extreme"
-msgstr ""
+msgstr "Extrem"
 
 msgid "Evidence for %s:"
-msgstr ""
+msgstr "Evidens för %s:"
 
 msgid "Plotting failed: The Bayes factors contain infinity."
 msgstr ""
 
 msgid "Studies"
-msgstr ""
+msgstr "Studier"
 
 msgid ""
 "Posterior model \n"
 " probability"
 msgstr ""
+"Posterior\n"
+"modellsannolikhet"
 
 msgid "Posterior Estimates per Model"
-msgstr ""
+msgstr "Posteriora skattningar per modell"
 
 msgid "BF%1$s%2$s"
-msgstr ""
+msgstr "BF%1$s%2$s"
 
 msgid "Log(BF%1$s%2$s)"
-msgstr ""
+msgstr "Log(BF%1$s%2$s)"
 
 msgid "Mean"
 msgstr "Medelvärde"
@@ -161,7 +163,7 @@ msgid "Lower"
 msgstr "Undre"
 
 msgid "95%% Credible Interval"
-msgstr ""
+msgstr "95 %% trovärdighetsintervall"
 
 msgid "Upper"
 msgstr "Övre"
@@ -228,7 +230,7 @@ msgid ""
 msgstr ""
 
 msgid "Model Probabilities"
-msgstr ""
+msgstr "Modellsannolikheter"
 
 msgid "Posterior"
 msgstr ""
@@ -243,7 +245,7 @@ msgid "Ordered H%s"
 msgstr ""
 
 msgid "Effect Sizes per Study"
-msgstr ""
+msgstr "Effektstorlekar per studie"
 
 msgid ""
 "Posterior mean and 95%% credible interval estimates from the random effects "
@@ -256,7 +258,7 @@ msgid ""
 msgstr ""
 
 msgid "The prior lower bound is not smaller than the upper bound."
-msgstr ""
+msgstr "Priorfördelningens nedre gräns är inte mindre än den övre gränsen."
 
 msgid "Your prior contains negative values."
 msgstr ""
@@ -265,10 +267,10 @@ msgid "Your prior contains positive values."
 msgstr ""
 
 msgid "No positive numbers found in %s"
-msgstr ""
+msgstr "Inga positiva tal hittades i %s"
 
 msgid "No negative numbers found in %s"
-msgstr ""
+msgstr "Inga negativa tal hittades i %s"
 
 msgid "The 95%% CI Lower Bound must be smaller than the Upper Bound."
 msgstr ""
@@ -364,7 +366,7 @@ msgid "Bubble Plots"
 msgstr "Bubbeldiagram"
 
 msgid "Subgroup: %1$s"
-msgstr ""
+msgstr "Undergrupp: %1$s"
 
 msgid "%1$s (%2$s)"
 msgstr "%1$s (%2$s)"
@@ -406,7 +408,7 @@ msgid "Residual Funnel Plot"
 msgstr "Trattdiagram för residualer"
 
 msgid "Residual Value"
-msgstr ""
+msgstr "Residualvärde"
 
 msgid "Standard Error"
 msgstr "Standardfel"
@@ -442,7 +444,7 @@ msgid "Parameters"
 msgstr ""
 
 msgid "VIF"
-msgstr ""
+msgstr "VIF"
 
 msgid "SIF"
 msgstr "SIF"
@@ -454,16 +456,16 @@ msgid "Label"
 msgstr ""
 
 msgid "Predictor"
-msgstr ""
+msgstr "Prediktor"
 
 msgid "Standardized Residual"
-msgstr ""
+msgstr "Standardiserad residual"
 
 msgid "DFFITS"
-msgstr ""
+msgstr "DFFITS"
 
 msgid "Cook's Distance"
-msgstr ""
+msgstr "Cooks avstånd"
 
 msgid "Covariance ratio"
 msgstr "Kovarianskvot"
@@ -481,7 +483,7 @@ msgid "Qₑ"
 msgstr "Qₑ"
 
 msgid "Hat"
-msgstr ""
+msgstr "Hävstångsvärde"
 
 msgid "Weight"
 msgstr ""
@@ -493,7 +495,7 @@ msgid "Influential"
 msgstr "Inflytelserik"
 
 msgid "No influential cases found."
-msgstr ""
+msgstr "Inga inflytelserika observationer hittades."
 
 msgid "%1$sNo influential cases found."
 msgstr "%1$sInga inflytelserika observationer hittades."
@@ -547,7 +549,7 @@ msgid "Contrasts"
 msgstr ""
 
 msgid "Comparison"
-msgstr ""
+msgstr "Jämförelse"
 
 msgid "Contrast tests based on Wald-type z-tests."
 msgstr "Kontrasttest baserade på Walds z-test."
@@ -646,7 +648,7 @@ msgid "Estimating Meta-Analytic Model"
 msgstr "Skattar metaanalytisk modell"
 
 msgid "Full dataset"
-msgstr ""
+msgstr "Hela datamängden"
 
 msgid "Estimating Subgroup Models"
 msgstr "Skattar undergruppsmodeller"
@@ -696,7 +698,7 @@ msgid "%s%% CI"
 msgstr "%s %% KI"
 
 msgid "%s%% PI"
-msgstr ""
+msgstr "%s %% prediktionsintervall"
 
 msgid "Subgroup"
 msgstr ""
@@ -895,7 +897,7 @@ msgid "The model for subgroup '%1$s' failed with the following error: %2$s"
 msgstr "Modellen för undergruppen ”%1$s” misslyckades med följande fel: %2$s"
 
 msgid "Error:"
-msgstr ""
+msgstr "Fel:"
 
 msgid "Moderation test based on a Wald-type F-test."
 msgstr "Modereringstest baserat på ett Waldtest med F-fördelning."
@@ -933,13 +935,13 @@ msgid "Fit Measures"
 msgstr "Anpassningsmått"
 
 msgid "Observations"
-msgstr ""
+msgstr "Observationer"
 
 msgid "Log Lik."
-msgstr ""
+msgstr "Log-likelihood"
 
 msgid "Deviance"
-msgstr ""
+msgstr "Devians"
 
 msgid "AIC"
 msgstr "AIC"
@@ -981,7 +983,7 @@ msgid "Subgroup %1$s"
 msgstr "Undergrupp %1$s"
 
 msgid "%1$s: %2$s"
-msgstr ""
+msgstr "%1$s: %2$s"
 
 msgid ""
 "NAs in the %1$s were introduced due to the %2$s transformation. Please "
@@ -1136,22 +1138,22 @@ msgid "None"
 msgstr ""
 
 msgid "Bonferroni"
-msgstr ""
+msgstr "Bonferroni"
 
 msgid "Holm"
-msgstr ""
+msgstr "Holm"
 
 msgid "Hochberg"
-msgstr ""
+msgstr "Hochberg"
 
 msgid "Hommel"
-msgstr ""
+msgstr "Hommel"
 
 msgid "Benjamini-Hochberg"
-msgstr ""
+msgstr "Benjamini–Hochberg"
 
 msgid "Benjamini-Yekutieli"
-msgstr ""
+msgstr "Benjamini–Yekutieli"
 
 msgid "Metafor R Code"
 msgstr "R-kod för metafor"
@@ -1247,7 +1249,7 @@ msgid "σ²"
 msgstr "σ²"
 
 msgid "σ"
-msgstr ""
+msgstr "σ"
 
 msgid "Levels"
 msgstr ""
@@ -1256,7 +1258,7 @@ msgid "Fixed"
 msgstr ""
 
 msgid "Confidence Intervals"
-msgstr ""
+msgstr "Konfidensintervall"
 
 msgid "Inclusion Tests"
 msgstr "Inkluderingstest"
@@ -1290,7 +1292,7 @@ msgid "Structured"
 msgstr ""
 
 msgid "Summary"
-msgstr ""
+msgstr "Sammanfattning"
 
 msgid "Autoregressive"
 msgstr ""
@@ -1324,7 +1326,7 @@ msgstr ""
 "till noll (t.ex. nivåer med endast en skattning)."
 
 msgid "ρ"
-msgstr ""
+msgstr "ρ"
 
 msgid "Error reading the variance-covariance matrix file: %1$s"
 msgstr "Fel vid läsning av filen med varians-kovariansmatris: %1$s"
@@ -1455,7 +1457,7 @@ msgid "%1$s with lag-1 correlation of %2$s"
 msgstr "%1$s med korrelationen %2$s vid tidsavstånd 1"
 
 msgid "%1$s and %2$s"
-msgstr ""
+msgstr "%1$s och %2$s"
 
 msgid "%1$s, and %2$s"
 msgstr "%1$s och %2$s"
@@ -1779,7 +1781,7 @@ msgid "Component Effects"
 msgstr "Komponenteffekter"
 
 msgid "Component"
-msgstr ""
+msgstr "Komponent"
 
 msgid ""
 "The effects of the components are relative to the inactive treatment %1$s."
@@ -1885,13 +1887,13 @@ msgid "Direct proportion"
 msgstr "Direkt andel"
 
 msgid "Network"
-msgstr ""
+msgstr "Nätverk"
 
 msgid "Direct"
-msgstr ""
+msgstr "Direkt"
 
 msgid "Indirect"
-msgstr ""
+msgstr "Indirekt"
 
 msgid "Ratio"
 msgstr ""
@@ -1900,10 +1902,10 @@ msgid "Difference"
 msgstr ""
 
 msgid "Lower %s%% CI"
-msgstr ""
+msgstr "%s %% intervall, nedre gräns"
 
 msgid "Upper %s%% CI"
-msgstr ""
+msgstr "%s %% intervall, övre gräns"
 
 msgid "The direct and indirect evidence were separated using the %1$s method."
 msgstr "Direkt och indirekt evidens separerades med metoden %1$s."
@@ -1966,7 +1968,7 @@ msgid "Reduction in Q"
 msgstr "Minskning av Q"
 
 msgid "Network Plot"
-msgstr ""
+msgstr "Nätverksdiagram"
 
 msgid ""
 "The edge widths by precision are not available for the component model of a "
@@ -2110,7 +2112,7 @@ msgid "Rank"
 msgstr ""
 
 msgid "Cumulative probability"
-msgstr ""
+msgstr "Kumulativ sannolikhet"
 
 msgid "Probability"
 msgstr "Sannolikhet"
@@ -2383,7 +2385,7 @@ msgid "Input Rows"
 msgstr "Indatarader"
 
 msgid "Clusters"
-msgstr ""
+msgstr "Kluster"
 
 msgid "Method"
 msgstr ""
@@ -2491,7 +2493,7 @@ msgstr ""
 "samplingsvarians eller 95 %% konfidensintervall."
 
 msgid "Step"
-msgstr ""
+msgstr "Steg"
 
 msgid "Computed"
 msgstr ""
@@ -2774,10 +2776,10 @@ msgid "Pooled %1$s Matrix Parameters"
 msgstr "Parametrar för sammanvägd matris för %1$s"
 
 msgid "Row"
-msgstr ""
+msgstr "Rad"
 
 msgid "Column"
-msgstr ""
+msgstr "Kolumn"
 
 msgid "95%% CI"
 msgstr ""
@@ -2792,7 +2794,7 @@ msgid "CLI"
 msgstr "CFI"
 
 msgid "TLI"
-msgstr ""
+msgstr "TLI"
 
 msgid "RMSEA"
 msgstr ""
@@ -2850,7 +2852,7 @@ msgid "Posterior distribution"
 msgstr ""
 
 msgid "Sampling diagnostics"
-msgstr ""
+msgstr "Samplingsdiagnostik"
 
 msgid "Autocorrelation (%1$s)"
 msgstr "Autokorrelation (%1$s)"
@@ -2964,7 +2966,7 @@ msgid "The PET model for subgroup '%1$s' could not be estimated: %2$s"
 msgstr "PET-modellen för undergruppen ”%1$s” kunde inte skattas: %2$s"
 
 msgid "t-statistic"
-msgstr ""
+msgstr "t-statistika"
 
 msgid "The %1$s test failed with the following error: %2$s"
 msgstr "Testet %1$s misslyckades med följande fel: %2$s"
@@ -3049,7 +3051,7 @@ msgid "MCMC error/SD"
 msgstr "MCMC-fel/SD"
 
 msgid "ESS"
-msgstr ""
+msgstr "ESS"
 
 msgid "R-hat"
 msgstr ""
@@ -3076,7 +3078,7 @@ msgid "Autocorrelation Plot"
 msgstr "Autokorrelationsdiagram"
 
 msgid "Density Plot"
-msgstr ""
+msgstr "Täthetsdiagram"
 
 msgid ""
 "Please select at least one 'Type' of diagnostics plot (e.g., 'Trace', "
@@ -3209,16 +3211,16 @@ msgid "RoBMA R Code"
 msgstr "R-kod för RoBMA"
 
 msgid "Model Specification"
-msgstr ""
+msgstr "Modellspecifikation"
 
 msgid "Model Components"
-msgstr ""
+msgstr "Modellkomponenter"
 
 msgid "Models"
-msgstr ""
+msgstr "Modeller"
 
 msgid "P(M)"
-msgstr ""
+msgstr "P(M)"
 
 msgid "Prior Distributions %1$s"
 msgstr "Priorfördelningar: %1$s"
@@ -3227,13 +3229,13 @@ msgid "Prior Distributions Moderators"
 msgstr "Priorfördelningar för moderatorer"
 
 msgid "Alternative"
-msgstr ""
+msgstr "Alternativhypotes"
 
 msgid "Null"
 msgstr ""
 
 msgid "P(M|data)"
-msgstr ""
+msgstr "P(M|data)"
 
 msgid ""
 "The analysis will estimate a complex meta-analytic model ensemble using MCMC "
@@ -3287,7 +3289,7 @@ msgid "Model %1$i"
 msgstr "Modell %1$i"
 
 msgid "Model Comparison"
-msgstr ""
+msgstr "Modelljämförelse"
 
 msgid "Model"
 msgstr ""
@@ -3415,7 +3417,7 @@ msgid "Beta"
 msgstr ""
 
 msgid "Half-normal"
-msgstr ""
+msgstr "Halvnormal"
 
 msgid "Negative exponential"
 msgstr "Negativ exponentialfunktion"
@@ -3501,7 +3503,7 @@ msgid "R code unavailable until the specification is valid: %1$s"
 msgstr "R-kod är inte tillgänglig förrän specifikationen är giltig: %1$s"
 
 msgid "R Code"
-msgstr ""
+msgstr "R-kod"
 
 msgid ""
 "Selection p-values were supplied rather than calculated from effect sizes "
@@ -3605,7 +3607,7 @@ msgid "Model Fit Measures"
 msgstr "Modellens anpassningsmått"
 
 msgid "log Lik."
-msgstr ""
+msgstr "Log-likelihood"
 
 msgid "%1$s fit failed with the following message %2$s."
 msgstr "%1$s-anpassningen misslyckades med följande meddelande: %2$s."
@@ -3617,10 +3619,10 @@ msgid "Model Convergence"
 msgstr "Modellkonvergens"
 
 msgid "Status"
-msgstr ""
+msgstr "Status"
 
 msgid "Path Diagram"
-msgstr ""
+msgstr "Stigdiagram"
 
 msgid "Syntax failed with the following message %1$s."
 msgstr "Syntaxen misslyckades med följande meddelande: %1$s."
