@@ -2,14 +2,17 @@ msgid ""
 msgstr ""
 "Project-Id-Version: jaspMetaAnalysis 0.97.5\n"
 "POT-Creation-Date: 2026-11-28 02:32\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: Automatically generated\n"
-"Language-Team: none\n"
+"PO-Revision-Date: 2027-01-02 06:19+0000\n"
+"Last-Translator: Daniel Nylander "
+"<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Swedish <https://hosted.weblate.org/projects/jasp/"
+"jaspmetaanalysis-r/sv/>\n"
 "Language: sv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 msgid "There must be at least one observation in each group."
 msgstr ""
@@ -149,19 +152,19 @@ msgid "Log(BF%1$s%2$s)"
 msgstr ""
 
 msgid "Mean"
-msgstr ""
+msgstr "Medelvärde"
 
 msgid "SD"
-msgstr ""
+msgstr "Standardavvikelse"
 
 msgid "Lower"
-msgstr ""
+msgstr "Undre"
 
 msgid "95%% Credible Interval"
 msgstr ""
 
 msgid "Upper"
-msgstr ""
+msgstr "Övre"
 
 msgid ""
 "%1$s and %2$s are the group-level effect size and standard deviation, "
@@ -299,7 +302,7 @@ msgid "Autocorrelations plot"
 msgstr ""
 
 msgid "Lag"
-msgstr ""
+msgstr "Tidsförskjutning"
 
 msgid "Autocorrelation"
 msgstr ""
@@ -396,7 +399,7 @@ msgid "Residual Value"
 msgstr ""
 
 msgid "Standard Error"
-msgstr ""
+msgstr "Standardfel"
 
 msgid "Profile Likelihood"
 msgstr ""
@@ -505,16 +508,16 @@ msgid "Estimated Marginal Means"
 msgstr ""
 
 msgid "Level"
-msgstr ""
+msgstr "Nivå"
 
 msgid "Estimate"
-msgstr ""
+msgstr "Skattning"
 
 msgid "Heterogeneity Level"
 msgstr ""
 
 msgid "t"
-msgstr ""
+msgstr "t"
 
 msgid "z"
 msgstr ""
@@ -523,7 +526,7 @@ msgid "df"
 msgstr ""
 
 msgid "p"
-msgstr ""
+msgstr "p"
 
 msgid "Contrasts"
 msgstr ""
@@ -625,7 +628,7 @@ msgid "All observations were removed as influential."
 msgstr ""
 
 msgid "Intercept"
-msgstr ""
+msgstr "Intercept"
 
 msgid "Heterogeneity test: not available"
 msgstr ""
@@ -649,7 +652,7 @@ msgid "Moderation: %1$s"
 msgstr ""
 
 msgid "%s%% CI"
-msgstr ""
+msgstr "%s %% KI"
 
 msgid "%s%% PI"
 msgstr ""
@@ -808,13 +811,13 @@ msgid "Subgroup differences"
 msgstr ""
 
 msgid "Model Summary"
-msgstr ""
+msgstr "Modellsammanfattning"
 
 msgid "Meta-Analytic Tests"
 msgstr ""
 
 msgid "Test"
-msgstr ""
+msgstr "Test"
 
 msgid "The model for subgroup '%1$s' failed with the following error: %2$s"
 msgstr ""
@@ -860,13 +863,13 @@ msgid "Deviance"
 msgstr ""
 
 msgid "AIC"
-msgstr ""
+msgstr "AIC"
 
 msgid "BIC"
-msgstr ""
+msgstr "BIC"
 
 msgid "AICc"
-msgstr ""
+msgstr "AICc"
 
 msgid "R²"
 msgstr ""
@@ -1771,7 +1774,7 @@ msgid "Funnel Plot Asymmetry Tests"
 msgstr ""
 
 msgid "Statistic"
-msgstr ""
+msgstr "Teststatistika"
 
 msgid "Asymmetry tests require at least 10 comparisons."
 msgstr ""
@@ -1878,7 +1881,7 @@ msgid "Cumulative probability"
 msgstr ""
 
 msgid "Probability"
-msgstr ""
+msgstr "Sannolikhet"
 
 msgid ""
 "NAs in the treatment effects were introduced due to the %1$s transformation. "
@@ -2497,7 +2500,7 @@ msgid "The model should contain at least one predictor or an intercept."
 msgstr ""
 
 msgid "Coefficients"
-msgstr ""
+msgstr "Koefficienter"
 
 msgid "At least one predictor needs to be specified."
 msgstr ""
