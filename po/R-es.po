@@ -2,8 +2,9 @@ msgid ""
 msgstr ""
 "Project-Id-Version: JASP 0.9.2\n"
 "POT-Creation-Date: 2026-11-28 02:32\n"
-"PO-Revision-Date: 2026-12-28 18:42+0000\n"
-"Last-Translator: ecadrian <ecadrian@users.noreply.hosted.weblate.org>\n"
+"PO-Revision-Date: 2027-01-02 09:09+0000\n"
+"Last-Translator: Jose Ramon Rueda <joserra@users.noreply.hosted.weblate.org>"
+"\n"
 "Language-Team: Spanish <https://hosted.weblate.org/projects/jasp/"
 "jaspmetaanalysis-r/es/>\n"
 "Language: es\n"
@@ -547,7 +548,6 @@ msgstr "No se encontraron casos influyentes."
 msgid "%1$sNo influential cases found."
 msgstr "%1$sNo se encontraron casos influyentes."
 
-#, fuzzy
 msgid "Diagnostics are based on the subgroup models."
 msgstr "Los diagnósticos se basan en los modelos de subgrupos."
 
@@ -725,9 +725,8 @@ msgstr "Todas las observaciones se eliminaron como influyentes."
 msgid "Intercept"
 msgstr "Constante"
 
-#, fuzzy
 msgid "Heterogeneity test: not available"
-msgstr "Estimaciones de la Heterogeneidad"
+msgstr "Prueba de heterogeneidad: no disponible"
 
 msgid "%1$s: not available"
 msgstr "%1$s: No disponible"
@@ -735,9 +734,8 @@ msgstr "%1$s: No disponible"
 msgid "Residual heterogeneity"
 msgstr "Heterogeneidad de los errores"
 
-#, fuzzy
 msgid "not available"
-msgstr "%1$s: No disponible"
+msgstr "no disponible"
 
 msgid "Moderation (effect size): %1$s"
 msgstr "Moderación (Magnitud del efecto): %1$s"
@@ -777,7 +775,7 @@ msgstr ""
 "prudencia."
 
 msgid "There are too few estimates to estimate the model."
-msgstr ""
+msgstr "Hay muy pocas estimaciones para estimar el modelo."
 
 msgid ""
 "The model estimation failed with the following message: %1$s. Please, "
@@ -1018,9 +1016,9 @@ msgstr "AICc"
 msgid "R²"
 msgstr "R²"
 
-#, fuzzy
 msgid "Fixed effects tested using cluster-robust t-distribution."
-msgstr "Efectos fijos contrastados usando la distribución t."
+msgstr ""
+"Efectos fijos evaluados mediante una distribución t robusta por clústeres."
 
 msgid "Fixed effects tested using z-distribution."
 msgstr "Efectos fijos contrastados usando la distribución z."
@@ -1072,6 +1070,7 @@ msgstr ""
 
 msgid "The pooled effect is evaluated at the average moderator design vector."
 msgstr ""
+"El efecto combinado se evalúa en el vector de diseño del moderador promedio."
 
 msgid ""
 "The pooled effect size corresponds to the weighted average effect across "
@@ -1311,9 +1310,8 @@ msgstr "Cuadrática racional"
 msgid "Spherical"
 msgstr "Esférica"
 
-#, fuzzy
 msgid "Random Effects / Model Structure Summary"
-msgstr "Resumen de Efectos aleatorios / Estructura del modelo"
+msgstr "Efectos Aleatorios / Resumen de la Estructura del Modelo"
 
 msgid "Simple / Nested Summary"
 msgstr "Resumen Simple / Anidado"
@@ -1398,6 +1396,8 @@ msgid ""
 "Confidence intervals are not available for variance components fixed to zero "
 "(e.g., levels with a single estimate)."
 msgstr ""
+"No se dispone de intervalos de confianza para los componentes de la varianza "
+"fijados en cero (por ejemplo, niveles con una única estimación)."
 
 msgid "ρ"
 msgstr "ρ"
@@ -1555,69 +1555,84 @@ msgid ""
 "The selected method is only available for the penalized logistic regression "
 "pooling method."
 msgstr ""
+"El método seleccionado solo está disponible para el método de agregación "
+"mediante regresión logística penalizada."
 
 msgid ""
 "The variable '%1$s' must contain positive values, but it contains %2$s in "
 "the study '%3$s'."
 msgstr ""
+"La variable «%1$s» debe contener valores positivos, pero contiene %2$s en el "
+"estudio «%3$s»."
 
-#, fuzzy
 msgid ""
 "The variable '%1$s' must contain non-negative values, but it contains %2$s "
 "in the study '%3$s'."
 msgstr ""
-"La variable de ponderación debe contener valores finitos no negativos con un "
-"valor positivo, al menos."
+"La variable «%1$s» debe contener valores no negativos, pero contiene %2$s en "
+"el estudio «%3$s»."
 
 msgid ""
 "The number of events exceeds the sample size in the study '%1$s' (treatment "
 "'%2$s')."
 msgstr ""
+"El número de eventos supera el tamaño de la muestra en el estudio «%1$s» "
+"(tratamiento «%2$s»)."
 
 msgid "The network meta-analysis requires at least two different treatments."
-msgstr ""
+msgstr "El metaanálisis en red requiere al menos dos tratamientos diferentes."
 
 msgid ""
 "The study '%1$s' contains the treatment '%2$s' in more than one arm. Each "
 "treatment can appear in a study only once."
 msgstr ""
+"El estudio «%1$s» contiene el tratamiento «%2$s» en más de un brazo. Cada "
+"tratamiento solo puede aparecer una vez en un estudio."
 
 msgid ""
 "The study '%1$s' contains a comparison of the treatment '%2$s' with itself. "
 "The two treatments of a comparison must differ."
 msgstr ""
+"El estudio «%1$s» contiene una comparación del tratamiento «%2$s» consigo "
+"mismo. Los dos tratamientos de una comparación deben ser diferentes."
 
 msgid ""
 "The study '%1$s' contains the comparison '%2$s' vs. '%3$s' more than once. "
 "Each comparison can appear in a study only once."
 msgstr ""
+"El estudio «%1$s» contiene la comparación «%2$s» frente a «%3$s» más de una "
+"vez. Cada comparación solo puede aparecer una vez en un estudio."
 
 msgid ""
 "The variable '%1$s' is not constant within the study '%2$s'. The predictor "
 "and the subgroup must be study-level variables."
 msgstr ""
+"La variable «%1$s» no es constante dentro del estudio «%2$s». El predictor y "
+"el subgrupo deben ser variables a nivel de estudio."
 
-#, fuzzy
 msgid "Evidence Structure"
-msgstr "Estructurado"
+msgstr "Estructura de la Evidencia"
 
 msgid "Direct Evidence"
-msgstr ""
+msgstr "Evidencia Directa"
 
 msgid "Direct evidence proportion"
-msgstr ""
+msgstr "Proporción de pruebas directas"
 
 msgid "Mean path length"
-msgstr ""
+msgstr "Longitud media del camino"
 
 msgid "Minimal parallelism"
-msgstr ""
+msgstr "Paralelismo mínimo"
 
 msgid ""
 "The mean path length and the minimal parallelism are not available for the "
 "Mantel-Haenszel, non-central hypergeometric, and penalized logistic "
 "regression pooling methods."
 msgstr ""
+"La longitud media del camino y el paralelismo mínimo no están disponibles "
+"para los métodos de agregación basados en Mantel-Haenszel, la distribución "
+"hipergeométrica no central y la regresión logística penalizada."
 
 msgid ""
 "For the non-central hypergeometric method, the direct evidence proportion "
@@ -1625,49 +1640,62 @@ msgid ""
 "Mantel-Haenszel direct estimate, so comparisons with only direct evidence "
 "can have proportions below 1."
 msgstr ""
+"En el caso del método hipergeométrico no central, la proporción de evidencia "
+"directa compara la varianza de la estimación de red con la varianza de la "
+"estimación directa de Mantel-Haenszel; por tanto, las comparaciones basadas "
+"únicamente en evidencia directa pueden presentar proporciones inferiores a 1."
 
 msgid "The minimal parallelism is not defined for a network of two treatments."
 msgstr ""
+"El paralelismo mínimo no está definido para una red de dos tratamientos."
 
 msgid "Computing Contribution Matrix"
-msgstr ""
+msgstr "Cálculo de la Matriz de Contribución"
 
 msgid "Contribution Matrix"
 msgstr "Matriz de contribuciones"
 
-#, fuzzy
 msgid "Network comparison"
-msgstr "Comparación de modelos por pares"
+msgstr "Comparación de redes"
 
 msgid ""
 "Percentage contribution of each direct comparison (columns) to each network "
 "estimate (rows)."
 msgstr ""
+"Contribución porcentual de cada comparación directa (columnas) a cada "
+"estimación de la red (filas)."
 
 msgid ""
 "The study impact cannot be computed because removing a single study "
 "disconnects the network."
 msgstr ""
+"El impacto de un estudio no puede calcularse porque, al eliminar un único "
+"estudio, la red queda desconectada."
 
 msgid "Computing Study Impact"
-msgstr ""
+msgstr "Análisis del Impacto del Estudio"
 
 msgid "Study Impact"
-msgstr ""
+msgstr "Impacto del Estudio"
 
 msgid ""
 "Percentage loss of precision of each network estimate (columns) when the "
 "study (rows) is removed."
 msgstr ""
+"Porcentaje de pérdida de precisión de cada estimación de red (columnas) al "
+"eliminar el estudio (filas)."
 
 msgid "Pairwise Meta-Analyses"
-msgstr ""
+msgstr "Metaanálisis por Pares"
 
 msgid ""
 "The confidence intervals and tests of the pairwise meta-analyses use the "
 "normal distribution, also if the t-distribution is used for the treatment "
 "effects of the network."
 msgstr ""
+"Los intervalos de confianza y las pruebas de los metaanálisis por pares "
+"emplean la distribución normal, incluso si para los efectos del tratamiento "
+"en la red se utiliza la distribución t."
 
 msgid ""
 "The fixed between-study variance of the network meta-analysis is not "
@@ -1675,60 +1703,76 @@ msgid ""
 "variance by the %1$s estimator (a comparison with a single study has no "
 "between-study variance)."
 msgstr ""
+"No se aplica la varianza entre estudios fija del metaanálisis en red: cada "
+"metaanálisis por pares estima su propia varianza entre estudios mediante el "
+"estimador %1$s (una comparación basada en un único estudio no presenta "
+"varianza entre estudios)."
 
 msgid ""
 "Penalized logistic regression provides no between-study variance: 𝜏² is not "
 "available for the pairwise meta-analyses."
 msgstr ""
+"La regresión logística penalizada no proporciona varianza entre estudios: 𝜏² "
+"no está disponible para los metaanálisis por pares."
 
-#, fuzzy
 msgid "%1$s vs. %2$s"
-msgstr "%1$s como %2$s"
+msgstr "%1$s frente a %2$s"
 
-#, fuzzy
 msgid "Network Meta-Regression"
-msgstr "Resumen de la Meta-Regresión"
+msgstr "Metarregresión en Red"
 
 msgid "Not available for the selected pooling method."
-msgstr ""
+msgstr "No disponible para el método de agrupación seleccionado."
 
 msgid ""
 "Network meta-regression supports a continuous predictor or a predictor with "
 "two levels."
 msgstr ""
+"La metarregresión en red admite un predictor continuo o un predictor con dos "
+"niveles."
 
 msgid "The predictor has no variation among the studies."
-msgstr ""
+msgstr "El predictor no presenta variación entre los estudios."
 
 msgid ""
 "For this input, netmeta treats the comparisons of a multi-arm study as "
 "independent in the meta-regression, so the standard errors may be "
 "understated."
 msgstr ""
+"Para este caso, netmeta trata las comparaciones de un estudio de múltiples "
+"brazos como independientes en la metarregresión, por lo que los errores "
+"estándar podrían estar subestimados."
 
 msgid ""
 "The predictor does not vary among the studies that include the reference "
 "treatment '%1$s'. Please, select another reference treatment."
 msgstr ""
+"El predictor no varía entre los estudios que incluyen el tratamiento de "
+"referencia «%1$s». Por favor, seleccione otro tratamiento de referencia."
 
 msgid ""
 "The network meta-regression does not support the DerSimonian-Laird "
 "estimator: the restricted maximum likelihood estimator is used."
 msgstr ""
+"La metarregresión en red no admite el estimador de DerSimonian-Laird; se "
+"utiliza el estimador de máxima verosimilitud restringida."
 
 msgid ""
 "The network meta-regression uses z-tests (the t-distribution is not "
 "available)."
 msgstr ""
+"La metarregresión en red utiliza pruebas z (la distribución t no está "
+"disponible)."
 
 msgid ""
 "The fixed value of the between-study variance is not applied in the network "
 "meta-regression: the between-study variance is estimated."
 msgstr ""
+"En la metarregresión en red no se aplica un valor fijo para la varianza "
+"entre estudios; dicha varianza se estima."
 
-#, fuzzy
 msgid "Network Meta-Regression Tests"
-msgstr "Contrastes de los elementos de la Meta-Regresión de heterogeneidad"
+msgstr "Pruebas de Metarregresión en Red"
 
 msgid "Moderation"
 msgstr "Moderación"
@@ -1738,81 +1782,98 @@ msgid ""
 "the predictor); the slopes are the differences in the treatment effects "
 "between %1$s = %3$s and %1$s = %2$s."
 msgstr ""
+"Los efectos del tratamiento se estiman en %1$s = %2$s (el nivel de "
+"referencia del predictor); las pendientes representan las diferencias en los "
+"efectos del tratamiento entre %1$s = %3$s y %1$s = %2$s."
 
 msgid "The treatment effects are estimated at %1$s = 0."
-msgstr ""
+msgstr "Los efectos del tratamiento se estiman en %1$s = 0."
 
-#, fuzzy
 msgid "Network Meta-Regression Coefficients"
-msgstr "Coeficientes de la Meta-Regresión"
+msgstr "Coeficientes de Metarregresión en Red"
 
 msgid ""
 "The slopes and their standard errors are not transformed (they are shown on "
 "the scale of the analysis). No standard errors are shown for the transformed "
 "treatment effects."
 msgstr ""
+"Las pendientes y sus errores estándar no se transforman (se presentan en la "
+"escala del análisis). No se muestran errores estándar para los efectos del "
+"tratamiento transformados."
 
 msgid ""
 "The slopes are not transformed (they are shown on the scale of the analysis)."
 msgstr ""
+"Las pendientes no se transforman (se presentan a la escala del análisis)."
 
-#, fuzzy
 msgid "%1$s vs. %2$s × %3$s"
-msgstr "%1$s como %2$s %3$s"
+msgstr "%1$s frente a %2$s × %3$s"
 
-#, fuzzy
 msgid "Test for Subgroup Differences"
-msgstr "Diferencias de subgrupos"
+msgstr "Prueba de Diferencias entre Subgrupos"
 
 msgid ""
 "The test for subgroup differences requires network estimates from at least "
 "two subgroups."
 msgstr ""
+"La prueba de diferencias entre subgrupos requiere estimaciones de red "
+"provenientes de al menos dos subgrupos."
 
 msgid "No treatment comparison is estimated in at least two subgroups."
 msgstr ""
+"No se estima ninguna comparación entre tratamientos en al menos dos "
+"subgrupos."
 
 msgid ""
 "The test is based on the estimates on the scale of the analysis (not "
 "transformed)."
 msgstr ""
+"La prueba se basa en las estimaciones en la escala del análisis (sin "
+"transformar)."
 
 msgid "The component separator must be a single character."
-msgstr ""
+msgstr "El separador de componentes debe ser un único carácter."
 
 msgid "The inactive treatment '%1$s' must consist of a single component."
-msgstr ""
+msgstr "El tratamiento inactivo «%1$s» debe constar de un único componente."
 
-#, fuzzy
 msgid "Please, assign the component indicator variables."
-msgstr "Por favor, proporcione las variables de la matriz de correlaciones."
+msgstr "Por favor, asigne las variables indicadoras de los componentes."
 
 msgid "The component indicator '%1$s' must contain only the values 0 and 1."
 msgstr ""
+"El indicador de componente '%1$s' debe contener únicamente los valores 0 y 1."
 
 msgid ""
 "The component indicator '%1$s' is not constant within the treatment '%2$s'."
 msgstr ""
+"El indicador de componente «%1$s» no es constante dentro del tratamiento "
+"«%2$s»."
 
 msgid "The component indicators are 0 for all treatments."
-msgstr ""
+msgstr "Los indicadores de componentes son 0 para todos los tratamientos."
 
 msgid ""
 "The interaction combination '%1$s' must consist of at least two active "
 "components."
 msgstr ""
+"La combinación de interacciones «%1$s» debe constar de al menos dos "
+"componentes activos."
 
-#, fuzzy
 msgid "The component model is not available for the selected pooling method."
-msgstr "El método no está disponible con una única observación."
+msgstr ""
+"El modelo de componentes no está disponible para el método de agrupación "
+"seleccionado."
 
 msgid ""
 "The network is disconnected: the component model is fitted to the "
 "subnetworks jointly (the standard model is not available)."
 msgstr ""
+"La red está desconectada: el modelo de componentes se ajusta a las subredes "
+"de forma conjunta (el modelo estándar no está disponible)."
 
 msgid "The following components are not uniquely identifiable: %1$s."
-msgstr ""
+msgstr "Los siguientes componentes no son identificables de forma única: %1$s."
 
 msgid "Component Effects"
 msgstr "Efectos de los componentes"
@@ -1823,39 +1884,48 @@ msgstr "Componente"
 msgid ""
 "The effects of the components are relative to the inactive treatment %1$s."
 msgstr ""
+"Los efectos de los componentes son relativos al tratamiento inactivo %1$s."
 
 msgid ""
 "No inactive treatment was selected. Each treatment name contributes its "
 "components to the model, including the reference treatment."
 msgstr ""
+"No se seleccionó ningún tratamiento inactivo. El nombre de cada tratamiento "
+"aporta sus componentes al modelo, incluido el tratamiento de referencia."
 
 msgid "Components"
 msgstr "Componentes"
 
-#, fuzzy
 msgid "Component Forest Plot"
-msgstr "Gráfico forestal"
+msgstr "Gráfico de Bosque de Componentes"
 
 msgid ""
 "The network is disconnected: it consists of %1$s separate subnetworks, %2$s."
-msgstr ""
+msgstr "La red está desconectada: consta de %1$s subredes independientes, %2$s."
 
 msgid "A component network meta-analysis can analyse disconnected networks."
 msgstr ""
+"Un metaanálisis de redes por componentes puede analizar redes desconectadas."
 
 msgid ""
 "Study '%1$s' has a wrong number of comparisons: a study with %2$s arms needs "
 "all %3$s pairwise comparisons."
 msgstr ""
+"El estudio «%1$s» presenta un número incorrecto de comparaciones: un estudio "
+"con %2$s brazos requiere la totalidad de las %3$s comparaciones por pares."
 
 msgid ""
 "Please check the data of the multi-arm studies. The tolerance of the "
 "consistency check can be changed by the 'Multi-arm consistency tolerance' "
 "option in the 'Advanced' section."
 msgstr ""
+"Por favor, revise los datos de los estudios de múltiples brazos. La "
+"tolerancia de la comprobación de coherencia puede modificarse mediante la "
+"opción «Tolerancia de coherencia en estudios de múltiples brazos», situada "
+"en la sección «Avanzado»."
 
 msgid "Please check the data of the multi-arm studies."
-msgstr ""
+msgstr "Por favor, revise los datos de los estudios de múltiples brazos."
 
 msgid ""
 "The analysis failed after the studies and designs that the selected pooling "
@@ -1864,317 +1934,337 @@ msgid ""
 "the exclusions can disconnect the network. Penalized logistic regression "
 "keeps all studies and designs."
 msgstr ""
+"El análisis no pudo llevarse a cabo tras excluir aquellos estudios y diseños "
+"que el método de agregación seleccionado no permite analizar (estudios sin "
+"eventos o con eventos en todos los casos, así como ramas de tratamiento sin "
+"eventos o con eventos en todos los casos dentro de un diseño); dichas "
+"exclusiones pueden provocar la desconexión de la red. La regresión logística "
+"penalizada permite incluir todos los estudios y diseños."
 
 msgid "The error of the analysis: %1$s"
-msgstr ""
+msgstr "El error del análisis: %1$s"
 
 msgid "Penalized logistic regression requires at least three treatments."
-msgstr ""
+msgstr "La regresión logística penalizada requiere al menos tres tratamientos."
 
-#, fuzzy
 msgid "Estimating Network Meta-Analysis"
-msgstr "Estimando el modelo Meta-Analítico"
+msgstr "Estimación del Metaanálisis en Red"
 
 msgid "Inconsistency"
-msgstr ""
+msgstr "Inconsistencia"
 
-#, fuzzy
 msgid "Within-Design Heterogeneity"
-msgstr "Contraste de Heterogeneidad"
+msgstr "Heterogeneidad Dentro del Diseño"
 
 msgid "Design"
-msgstr ""
+msgstr "Diseño"
 
 msgid "Between-Designs Inconsistency After Detaching Single Designs"
-msgstr ""
+msgstr "Inconsistencia Entre Diseños Tras Separar Diseños Individuales"
 
 msgid "Detached design"
-msgstr ""
+msgstr "Diseño independiente"
 
 msgid "Not available for a network of two treatments."
-msgstr ""
+msgstr "No disponible para una red de dos tratamientos."
 
 msgid ""
 "Designs whose removal disconnects the network cannot be detached and are not "
 "shown."
 msgstr ""
+"Los diseños cuya eliminación desconecta la red no pueden separarse y no se "
+"muestran."
 
 msgid "Separating Direct and Indirect Evidence"
-msgstr ""
+msgstr "Distinguir entre Evidencia Directa e Indirecta"
 
 msgid "Direct and Indirect Evidence"
-msgstr ""
+msgstr "Evidencia Directa e Indirecta"
 
-#, fuzzy
 msgid "Direct proportion"
-msgstr "Log de probabilidades a proporciones"
+msgstr "Proporción directa"
 
 msgid "Network"
-msgstr ""
+msgstr "Red"
 
 msgid "Direct"
-msgstr ""
+msgstr "Directa"
 
 msgid "Indirect"
-msgstr ""
+msgstr "Indirecta"
 
 msgid "Ratio"
-msgstr ""
+msgstr "Razón"
 
 msgid "Difference"
 msgstr "Diferencia"
 
-#, fuzzy
 msgid "Lower %s%% CI"
-msgstr "Inferior IC de 95%%"
+msgstr "Límite inferior del IC del %s%%"
 
-#, fuzzy
 msgid "Upper %s%% CI"
-msgstr "Superior IC de 95%%"
+msgstr "Límite superior del IC del %s%%"
 
-#, fuzzy
 msgid "The direct and indirect evidence were separated using the %1$s method."
-msgstr "El modelo se estimó utilizando el método %1$s."
+msgstr ""
+"Las evidencias directas e indirectas se separaron mediante el método %1$s."
 
 msgid ""
 "The SIDDE method of the Mantel-Haenszel and non-central hypergeometric fits "
 "provides no direct evidence proportion."
 msgstr ""
+"El método SIDDE, basado en el ajuste de Mantel-Haenszel y la distribución "
+"hipergeométrica no central, no proporciona evidencia directa sobre la "
+"proporción."
 
 msgid "Node splitting uses normal-theory (z) inference."
-msgstr ""
+msgstr "La división de nodos utiliza inferencia basada en la teoría normal (z)."
 
 msgid ""
 "The node-splitting forest plot shows normal-theory (z) intervals, also for "
 "the network estimates."
 msgstr ""
+"El gráfico de bosque (forest plot) de la descomposición de nodos (node-"
+"splitting) muestra intervalos basados en la teoría normal (z), incluso para "
+"las estimaciones de la red."
 
 msgid "The test of disagreement (z, p) is on the analysis scale."
-msgstr ""
+msgstr "La prueba de discrepancia (z, p) se sitúa en la escala de análisis."
 
 msgid "There are no comparisons with both direct and indirect evidence."
 msgstr ""
+"No existen comparaciones que abarquen tanto pruebas directas como indirectas."
 
 msgid "Direct vs. indirect"
-msgstr ""
+msgstr "Directo vs. indirecto"
 
 msgid "Net Heat Plot"
-msgstr ""
+msgstr "Gráfico de Calor Neto"
 
-#, fuzzy
 msgid ""
 "The net heat plot is not available for a network with only %1$s designs."
 msgstr ""
-"El gráfico de Baujat no está disponible para modelos con conglomeración."
+"El gráfico de calor neto no está disponible para una red que solo cuenta con "
+"%1$s diseños."
 
 msgid ""
 "The net heat plot is not available because the network does not contain a "
 "loop of more than one design."
 msgstr ""
+"El gráfico de calor neto no está disponible porque la red no contiene ningún "
+"bucle con más de un diseño."
 
-#, fuzzy
 msgid ""
 "The net heat plot is not available because the network contains no between-"
 "design heterogeneity."
 msgstr ""
-"El gráfico de Baujat no está disponible para modelos con Meta-Regresión "
-"sobre heterogeneidad."
+"El gráfico de calor neto no está disponible porque la red no presenta "
+"heterogeneidad entre diseños."
 
 msgid ""
 "The net heat plot is not available because the network contains too few "
 "informative designs."
 msgstr ""
+"El gráfico de calor neto no está disponible porque la red contiene muy pocos "
+"diseños informativos."
 
 msgid "Reduction in Q"
-msgstr ""
+msgstr "Reducción de Q"
 
-#, fuzzy
 msgid "Network Plot"
-msgstr "Gráfico forestal"
+msgstr "Gráfico de Red"
 
 msgid ""
 "The edge widths by precision are not available for the component model of a "
 "disconnected network: the edge widths show the number of studies."
 msgstr ""
+"Los grosores de las aristas según la precisión no están disponibles para el "
+"modelo de componentes de una red desconectada: los grosores de las aristas "
+"indican el número de estudios."
 
 msgid "Multi-arm study"
-msgstr ""
+msgstr "Estudio de múltiples brazos"
 
 msgid "vs. %1$s"
-msgstr ""
+msgstr "vs. %1$s"
 
 msgid "Small-Study Effects"
 msgstr "Efectos de estudio pequeño"
 
 msgid "Comparison-Adjusted Funnel Plot"
-msgstr ""
+msgstr "Gráfico de Embudo Ajustado por Comparación"
 
 msgid "There are no comparisons with an effect size and a standard error."
 msgstr ""
+"No hay comparaciones que incluyan un tamaño del efecto y un error estándar."
 
-#, fuzzy
 msgid "Comparison-Adjusted Effect Size"
-msgstr "Efecto ajustado"
+msgstr "Tamaño del Efecto Ajustado por Comparación"
 
 msgid "Funnel Plot Asymmetry Tests"
 msgstr "Contrastes de asimetría de gráficos en embudo"
 
-#, fuzzy
 msgid "Statistic"
-msgstr "Estadístico t"
+msgstr "Estadístico"
 
 msgid "Asymmetry tests require at least 10 comparisons."
-msgstr ""
+msgstr "Las pruebas de asimetría requieren al menos 10 comparaciones."
 
-#, fuzzy
 msgid "Egger (t)"
-msgstr "Egger (no ponderado)"
+msgstr "Egger (t)"
 
 msgid "Begg and Mazumdar (z)"
-msgstr ""
+msgstr "Begg y Mazumdar (z)"
 
 msgid "Thompson and Sharp (t)"
-msgstr ""
+msgstr "Thompson y Sharp (t)"
 
-#, fuzzy
 msgid "netmeta R Code"
-msgstr "Código de R de Metafor"
+msgstr "Código R para netmeta"
 
 msgid "Complete cases of the variables used by the analysis"
-msgstr ""
+msgstr "Casos completos de las variables utilizadas en el análisis"
 
 msgid "The contrasts could not be computed:"
 msgstr "No se pudieron calcular los contrastes:"
 
 msgid "The module reported: %1$s"
-msgstr ""
+msgstr "El módulo informó: %1$s"
 
 msgid ""
 "The standard network meta-analysis is not available for a disconnected "
 "network:"
-msgstr ""
+msgstr "El metaanálisis en red estándar no es aplicable a una red desconectada:"
 
 msgid "The network meta-analysis could not be fitted:"
 msgstr "No fue posible ajustar el metaanálisis en red:"
 
 msgid "Network meta-regression"
-msgstr ""
+msgstr "Metarregresión en red"
 
 msgid ""
 "The levels of the predictor are renamed (see the factor() call): "
 "netmetareg() fails if a level has the name of a treatment."
 msgstr ""
+"Los niveles del predictor se renombran (véase la llamada a factor()): "
+"netmetareg() falla si un nivel tiene el mismo nombre que un tratamiento."
 
 msgid ""
 "Labels of the levels in metareg$results (columns cov_lvl and cov_ref; the "
 "first level is the reference level):"
 msgstr ""
+"Etiquetas de los niveles en metareg$results (columnas cov_lvl y cov_ref; el "
+"primer nivel es el nivel de referencia):"
 
 msgid "Component model (additive component network meta-analysis)"
-msgstr ""
+msgstr "Modelo de componentes (metaanálisis de redes de componentes aditivos)"
 
 msgid "Not estimable (reported as NA by the module): %1$s."
-msgstr ""
+msgstr "No se puede estimar (el módulo lo indica como NA): %1$s."
 
 msgid "Treatment Ranking"
-msgstr ""
+msgstr "Clasificación de Tratamientos"
 
-#, fuzzy
 msgid "Simulating Rank Probabilities"
-msgstr "Probabilidad de Publicación"
+msgstr "Simulación de Probabilidades de Clasificación"
 
 msgid "Ranking of Treatments"
-msgstr ""
+msgstr "Clasificación de los Tratamientos"
 
 msgid "Treatment"
-msgstr ""
+msgstr "Tratamiento"
 
 msgid "P-score"
-msgstr ""
+msgstr "Puntuación P"
 
 msgid "SUCRA"
-msgstr ""
+msgstr "SUCRA"
 
 msgid "P(best)"
-msgstr ""
+msgstr "P(mejor)"
 
-#, fuzzy
 msgid "Mean rank"
-msgstr "Media"
+msgstr "Rango medio"
 
-#, fuzzy
 msgid "Median rank"
-msgstr "Mediana"
+msgstr "Rango mediano"
 
 msgid "Negative treatment effects are considered beneficial."
-msgstr ""
+msgstr "Los efectos negativos del tratamiento se consideran beneficiosos."
 
 msgid "Positive treatment effects are considered beneficial."
-msgstr ""
+msgstr "Los efectos positivos del tratamiento se consideran beneficiosos."
 
 msgid ""
 "The ranking metrics other than the P-score are based on %1$s simulations of "
 "the treatment effects."
 msgstr ""
+"Las métricas de clasificación, aparte de la puntuación P (P-score), se basan "
+"en %1$s simulaciones de los efectos del tratamiento."
 
 msgid ""
 "The P-scores are based on the p-values of the normal distribution because "
 "the network has no degrees of freedom for heterogeneity (the t-distribution "
 "is not available)."
 msgstr ""
+"Las puntuaciones P se basan en los valores p de la distribución normal, ya "
+"que la red no dispone de grados de libertad para la heterogeneidad (la "
+"distribución t no está disponible)."
 
 msgid "Rankogram"
-msgstr ""
+msgstr "Gráfico de rangos"
 
-#, fuzzy
 msgid "Rank"
-msgstr "Contraste de rangos"
+msgstr "Rango"
 
-#, fuzzy
 msgid "Cumulative probability"
-msgstr "Probabilidad de Publicación"
+msgstr "Probabilidad acumulada"
 
-#, fuzzy
 msgid "Probability"
-msgstr "Probabilidades del Modelo"
+msgstr "Probabilidad"
 
-#, fuzzy
 msgid ""
 "NAs in the treatment effects were introduced due to the %1$s transformation. "
 "Please verify that you are using the correct effect size transformation."
 msgstr ""
-"Los NAs en las estimaciones de las medias marginales se presentaron debido a "
-"la transformación %1$s. Por favor, verifique que está usando la "
-"transformación correcta de la magnitud del efecto."
+"Se han introducido valores ND en los efectos del tratamiento debido a la "
+"transformación %1$s. Por favor, verifique que está utilizando la "
+"transformación del tamaño del efecto correcta."
 
-#, fuzzy
 msgid ""
 "The treatment effects are transformed using %1$s transformation. For "
 "nonlinear transformations, the transformed estimates are interpreted as "
 "medians on the transformed scale."
 msgstr ""
-"Se transformó %1$s utilizando la transformación %2$s. Para transformaciones "
-"no lineales, la estimación transformada se interpreta como la mediana en la "
-"escala transformada."
+"Los efectos del tratamiento se transforman mediante la transformación %1$s. "
+"En el caso de transformaciones no lineales, las estimaciones transformadas "
+"se interpretan como medianas en la escala transformada."
 
 msgid ""
 "Estimates above one indicate higher values for the treatment than for %1$s."
 msgstr ""
+"Las estimaciones superiores a 1 indican valores más elevados para el "
+"tratamiento que para %1$s."
 
-#, fuzzy
 msgid ""
 "Positive estimates indicate higher values for the treatment than for %1$s."
-msgstr "Las estimaciones y los intervalos corresponden a %1$s."
+msgstr ""
+"Las estimaciones positivas indican valores más elevados para el tratamiento "
+"que para %1$s."
 
 msgid ""
 "Estimates above one indicate higher values for the first treatment of the "
 "comparison than for the second."
 msgstr ""
+"Las estimaciones superiores a 1 indican valores más elevados para el primer "
+"tratamiento de la comparación que para el segundo."
 
 msgid ""
 "Positive estimates indicate higher values for the first treatment of the "
 "comparison than for the second."
 msgstr ""
+"Las estimaciones positivas indican valores más elevados para el primer "
+"tratamiento de la comparación que para el segundo."
 
 msgid "Subgroup '%1$s'"
 msgstr "Subgrupo %1$s"
@@ -2187,49 +2277,53 @@ msgid ""
 "estimable (the treatments are in different subnetworks and their components "
 "do not identify the contrasts)."
 msgstr ""
+"La clasificación no está disponible porque algunas comparaciones entre "
+"tratamientos no son estimables (los tratamientos se encuentran en subredes "
+"distintas y sus componentes no permiten identificar los contrastes)."
 
 msgid "Network Meta-Analysis Summary"
-msgstr ""
+msgstr "Resumen del Metaanálisis en Red"
 
-#, fuzzy
 msgid "Input Summary"
-msgstr "Resumen"
+msgstr "Resumen de las entradas ((inputs)"
 
-#, fuzzy
 msgid "Studies (k)"
-msgstr "Estudios"
+msgstr "Estudios (k)"
 
-#, fuzzy
 msgid "Comparisons (m)"
-msgstr "Comparación"
+msgstr "Comparaciones (m)"
 
 msgid "Treatments (n)"
-msgstr ""
+msgstr "Tratamientos n)"
 
 msgid "Designs (d)"
-msgstr ""
+msgstr "Diseños (d)"
 
 msgid "Multi-arm studies"
-msgstr ""
+msgstr "Estudios de múltiples brazos"
 
 msgid "Person-time"
-msgstr ""
+msgstr "Tiempo-persona"
 
 msgid "and %1$i more"
-msgstr ""
+msgstr "y %1$i más"
 
 msgid ""
 "Penalized logistic regression models random effects by a dispersion factor. "
 "The between-study variance, the Q statistics, I², and the prediction "
 "intervals are not available."
 msgstr ""
+"La regresión logística penalizada modela los efectos aleatorios mediante un "
+"factor de dispersión. La varianza entre estudios, los estadísticos Q, el I² "
+"y los intervalos de predicción no están disponibles."
 
-#, fuzzy
 msgid "Network Meta-Analytic Tests"
-msgstr "Contrastes Meta-Analíticos"
+msgstr "Pruebas de Metaanálisis en Red"
 
 msgid "Select a reference treatment to see results that depend on this choice."
 msgstr ""
+"Seleccione un tratamiento de referencia para ver los resultados que dependen "
+"de esta elección."
 
 msgid ""
 "Heterogeneity and inconsistency tests are not available for the selected "
@@ -2242,9 +2336,11 @@ msgid ""
 "No heterogeneity or inconsistency tests are available because the network "
 "has no degrees of freedom."
 msgstr ""
+"No se dispone de pruebas de heterogeneidad o inconsistencia, ya que la red "
+"no tiene grados de libertad."
 
 msgid "Additive model"
-msgstr ""
+msgstr "Modelo aditivo"
 
 msgid "Standard model"
 msgstr "Modelo estándar"
@@ -2253,67 +2349,82 @@ msgid "Total"
 msgstr "Total"
 
 msgid "Within designs"
-msgstr ""
+msgstr "Dentro de los diseños"
 
 msgid "Between designs"
-msgstr ""
+msgstr "Entre diseños"
 
 msgid "Between designs (design-by-treatment interaction)"
-msgstr ""
+msgstr "Entre diseños (interacción diseño-tratamiento)"
 
 msgid "The between-study variance 𝜏² was fixed to %1$s."
-msgstr ""
+msgstr "La varianza entre estudios 𝜏² se fijó en %1$s."
 
 msgid "Network Treatment Effects"
-msgstr ""
+msgstr "Red de Efectos del Tratamiento"
 
-#, fuzzy
 msgid "Treatment Effects vs. %1$s"
-msgstr "Magnitud agregada de efectos y %1$s"
+msgstr "Efectos del Tratamiento frente a %1$s"
 
-#, fuzzy
 msgid "Treatment Effects"
-msgstr "Contraste del Efecto"
+msgstr "Efectos del Tratamiento"
 
 msgid ""
 "%1$s: the t-distribution is not available because the network has no degrees "
 "of freedom for heterogeneity; z-tests are reported (the statistic is z, df "
 "is empty)."
 msgstr ""
+"%1$s: la distribución t no está disponible porque la red no tiene grados de "
+"libertad para la heterogeneidad; se presentan pruebas z (el estadístico es "
+"z, los grados de libertad están vacíos)."
 
 msgid ""
 "The t-distribution is not available because the network has no degrees of "
 "freedom for heterogeneity; z-tests are reported."
 msgstr ""
+"La distribución t no está disponible porque la red no cuenta con grados de "
+"libertad para la heterogeneidad; se presentan pruebas z."
 
 msgid ""
 "Prediction intervals are based on very few degrees of freedom and may be "
 "very wide."
 msgstr ""
+"Los intervalos de predicción se basan en muy pocos grados de libertad y "
+"pueden ser muy amplios."
 
 msgid ""
 "Prediction intervals are not available because the network has fewer than "
 "two degrees of freedom for heterogeneity (the degrees of freedom of the "
 "overall Q statistic)."
 msgstr ""
+"Los intervalos de predicción no están disponibles porque la red tiene menos "
+"de dos grados de libertad para la heterogeneidad (los grados de libertad del "
+"estadístico Q global)."
 
 msgid ""
 "Reference treatment '%1$s' is not part of the analysed network (%2$s); "
 "'%3$s' is used as reference."
 msgstr ""
+"El tratamiento de referencia «%1$s» no forma parte de la red analizada (%2$s)"
+"; se utiliza «%3$s» como referencia."
 
 msgid ""
 "Reference treatment '%1$s' is not part of the analysed network; '%2$s' is "
 "used as reference."
 msgstr ""
+"El tratamiento de referencia «%1$s» no forma parte de la red analizada; se "
+"utiliza «%2$s» como referencia."
 
 msgid ""
 "The effect of a comparison is not estimable (NA) if the treatments are in "
 "different subnetworks and their components do not identify the contrast."
 msgstr ""
+"El efecto de una comparación no es estimable (ND) si los tratamientos se "
+"encuentran en subredes distintas y sus componentes no permiten identificar "
+"el contraste."
 
 msgid "League Table"
-msgstr ""
+msgstr "Tabla de Clasificación"
 
 msgid "The treatments could not be ordered by the ranking: %1$s"
 msgstr "Los tratamientos no se pueden ordenar según el ranking: %1$s"
