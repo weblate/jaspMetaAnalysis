@@ -3,10 +3,16 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Language: es\n"
 "X-Source-Language: American English\n"
 "X-Qt-Contexts: true\n"
+"PO-Revision-Date: 2026-12-28 18:42+0000\n"
+"Last-Translator: ecadrian <ecadrian@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Spanish <https://hosted.weblate.org/projects/jasp/"
+"jaspmetaanalysis-qml/es/>\n"
+"Language: es\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 msgctxt "Description|"
 msgid "Meta-Analysis"
@@ -394,7 +400,7 @@ msgstr "Previas"
 
 msgctxt "BayesianMetaAnalysisPriors|"
 msgid "Effect size"
-msgstr "Magnitud del efecto"
+msgstr "Tamaño del efecto"
 
 msgctxt "BayesianMetaAnalysisPriors|"
 msgid "Cauchy"
@@ -734,7 +740,7 @@ msgstr "Estadístico C"
 
 msgctxt "PredictionPerformanceData|"
 msgid "Standard Error"
-msgstr "Error Típico"
+msgstr "Error típico"
 
 msgctxt "PredictionPerformanceData|"
 msgid "95% CI Lower and Upper Bound"
@@ -1306,7 +1312,7 @@ msgstr "Función de ponderación"
 
 msgctxt "RobustBayesianMetaAnalysisPlots|"
 msgid "Rescale x-axis"
-msgstr "Cambiar la escala del eje x"
+msgstr "Cambiar la escala del eje X"
 
 msgctxt "RobustBayesianMetaAnalysisPlots|"
 msgid "PET-PEESE"
@@ -1952,7 +1958,7 @@ msgstr "Magnitud del efecto"
 
 msgctxt "EffectSizeComputation|"
 msgid "Standard Error"
-msgstr "Error Típico"
+msgstr "Error típico"
 
 msgctxt "EffectSizeComputation|"
 msgid "Sampling Variance"
@@ -8923,7 +8929,6 @@ msgstr ""
 "verosimilitud y z/Wald. El mismo método y moderadores se aplican a todos los "
 "candidatos."
 
-#, fuzzy
 msgctxt "ClassicalMetaAnalysisMethod|"
 msgid ""
 "Method used for model estimation in the meta-analysis. The available methods "
@@ -8931,24 +8936,20 @@ msgid ""
 msgstr ""
 "Método utilizado para la estimación de modelos en el Meta-Análisis. Los "
 "métodos disponibles dependen de la inclusión de términos de heterogeneidad "
-"en el modelo."
+"del modelo."
 
-#, fuzzy
 msgctxt "ClassicalMetaAnalysisMethod|"
 msgid "Equal Effects"
 msgstr "Efectos Iguales"
 
-#, fuzzy
 msgctxt "ClassicalMetaAnalysisMethod|"
 msgid "Fixed Effects"
 msgstr "Efectos fijos"
 
-#, fuzzy
 msgctxt "ClassicalMetaAnalysisMethod|"
 msgid "Maximum Likelihood"
 msgstr "Máxima-Verosimilitud"
 
-#, fuzzy
 msgctxt "ClassicalMetaAnalysisMethod|"
 msgid "Restricted ML"
 msgstr "MV restringida"
@@ -8973,7 +8974,6 @@ msgctxt "ClassicalMetaAnalysisMethod|"
 msgid "Sidik-Jonkman"
 msgstr "Sidik-Jonkman"
 
-#, fuzzy
 msgctxt "ClassicalMetaAnalysisMethod|"
 msgid "Empirical Bayes"
 msgstr "Bayes Empírico"
@@ -8986,31 +8986,26 @@ msgctxt "ClassicalMetaAnalysisMethod|"
 msgid "Paule-Mandel (MU)"
 msgstr "Paule-Mandel (MU)"
 
-#, fuzzy
 msgctxt "ClassicalMetaAnalysisMethod|"
 msgid "Generalized Q-stat"
 msgstr "Estad-Q generalizado"
 
-#, fuzzy
 msgctxt "ClassicalMetaAnalysisMethod|"
 msgid "Generalized Q-stat (MU)"
 msgstr "Estad-Q generalizado (MU)"
 
-#, fuzzy
 msgctxt "ClassicalMetaAnalysisMethod|"
 msgid "Unrestricted Weighted Least Squares (UWLS)"
 msgstr "Mínimos Cuadrados Ponderados sin restricciones (MCPSR, UWLS)"
 
-#, fuzzy
 msgctxt "ClassicalMetaAnalysisOptimizer|"
 msgid "Optimizer"
 msgstr "Optimizador"
 
 msgctxt "ClassicalMetaAnalysisOptimizer|"
 msgid "Optimizer settings for fitting the selection models."
-msgstr ""
+msgstr "Configuración del optimizador para ajustar los modelos de selección."
 
-#, fuzzy
 msgctxt "ClassicalMetaAnalysisOptimizer|"
 msgid ""
 "Optimizer settings for estimating the meta-analytic models. A more complex/"
@@ -9020,7 +9015,6 @@ msgstr ""
 "puede especificar una configuración más compleja/no disponible mediante la "
 "opción 'Extender la invocación a metafor'."
 
-#, fuzzy
 msgctxt "ClassicalMetaAnalysisOptimizer|"
 msgid "Method"
 msgstr "Método"
@@ -9030,8 +9024,9 @@ msgid ""
 "Select the optimizer used by metafor. The default is BFGS, including for "
 "ordinal step functions."
 msgstr ""
+"Seleccionar el optimizador utilizado por metafor. El predeterminado es BFGS, "
+"incluyéndose para funciones habituales por etapas."
 
-#, fuzzy
 msgctxt "ClassicalMetaAnalysisOptimizer|"
 msgid ""
 "Select the optimization method to use for fitting the model. Available in "
@@ -9040,19 +9035,16 @@ msgid ""
 msgstr ""
 "Elegir el método de optimización a usar para ajustar el modelo. Disponible "
 "en Mata-Análisis multinivel/multivariante o cuando se incluyen términos de "
-"modelos de heterogeneidad."
+"heterogeneidad de modelos."
 
-#, fuzzy
 msgctxt "ClassicalMetaAnalysisOptimizer|"
 msgid "Default"
 msgstr "Por defecto"
 
-#, fuzzy
 msgctxt "ClassicalMetaAnalysisOptimizer|"
 msgid "Initial 𝜏²"
 msgstr "𝜏² inicial"
 
-#, fuzzy
 msgctxt "ClassicalMetaAnalysisOptimizer|"
 msgid ""
 "Specify the initial value of 𝜏² for the optimization algorithm. Available "
@@ -9061,15 +9053,13 @@ msgid ""
 msgstr ""
 "Especificar el valor inicial de 𝜏² para el algoritmo de optimización. "
 "Disponible solo para métodos específicos de optimización; y no disponible en "
-"Meta-Análisis multinivel/multivariante ni cuando se incluyen términos del "
-"modelo de heterogeneidad."
+"Meta-Análisis multinivel/multivariante ni cuando se incluyen términos de "
+"heterogeneidad del modelo."
 
-#, fuzzy
 msgctxt "ClassicalMetaAnalysisOptimizer|"
 msgid "Minimum 𝜏²"
 msgstr "Mínimo 𝜏²"
 
-#, fuzzy
 msgctxt "ClassicalMetaAnalysisOptimizer|"
 msgid ""
 "Specify the minimum allowable value of 𝜏² during optimization. Available "
@@ -9078,15 +9068,13 @@ msgid ""
 msgstr ""
 "Especificar el valor mínimo admisible de 𝜏² durante la optimización. "
 "Disponible solo para métodos específicos de optimización; y no disponible en "
-"Meta-Análisis multinivel/multivariante ni cuando se incluyen términos del "
-"modelo de heterogeneidad."
+"Meta-Análisis multinivel/multivariante ni cuando se incluyen términos de "
+"heterogeneidad del modelo."
 
-#, fuzzy
 msgctxt "ClassicalMetaAnalysisOptimizer|"
 msgid "Maximum 𝜏²"
 msgstr "Máximo 𝜏²"
 
-#, fuzzy
 msgctxt "ClassicalMetaAnalysisOptimizer|"
 msgid ""
 "Specify the maximum allowable value of 𝜏² during optimization. Available "
@@ -9095,15 +9083,13 @@ msgid ""
 msgstr ""
 "Especificar el valor máximo admisible para 𝜏² durante la optimización. Solo "
 "disponible para métodos concretos de optimización; y no disponible en Meta-"
-"Análisis multinivel/multivariante ni cuando se incluyen los términos del "
-"modelo de heterogeneidad."
+"Análisis multinivel/multivariante ni cuando se incluyen los términos de "
+"heterogeneidad del modelo."
 
-#, fuzzy
 msgctxt "ClassicalMetaAnalysisOptimizer|"
 msgid "Maximum evaluations"
 msgstr "Máximo de evaluaciones"
 
-#, fuzzy
 msgctxt "ClassicalMetaAnalysisOptimizer|"
 msgid ""
 "Set the maximum number of function evaluations for the optimizer. Available "
@@ -9114,12 +9100,10 @@ msgstr ""
 "optimizador. Disponible cuando se usan métodos específicos de optimización "
 "en Meta-Análisis multinivel/multivariante."
 
-#, fuzzy
 msgctxt "ClassicalMetaAnalysisOptimizer|"
 msgid "Maximum iterations"
 msgstr "Máximo de iteraciones"
 
-#, fuzzy
 msgctxt "ClassicalMetaAnalysisOptimizer|"
 msgid ""
 "Set the maximum number of iterations for the optimizer. Available when using "
@@ -9128,12 +9112,10 @@ msgstr ""
 "Establecer el número máximo de iteraciones para el optimizador. Disponible "
 "cuando se usan determinados métodos de optimización o estimación."
 
-#, fuzzy
 msgctxt "ClassicalMetaAnalysisOptimizer|"
 msgid "Convergence tolerance"
 msgstr "Tolerancia de la convergencia"
 
-#, fuzzy
 msgctxt "ClassicalMetaAnalysisOptimizer|"
 msgid ""
 "Set the convergence tolerance for the optimizer. Available when using "
@@ -9141,20 +9123,18 @@ msgid ""
 "multilevel/multivariate meta-analysis."
 msgstr ""
 "Establecer la tolerancia de la convergencia para el optimizador. Disponible "
-"cuando se usan determinados métodos sin términos del modelo de "
-"heterogeneidad, o determinados optimizadores en Meta-Análisis multinivel/"
+"cuando se usan determinados métodos sin términos de heterogeneidad del "
+"modelo, o determinados optimizadores en Meta-Análisis multinivel/"
 "multivariante."
 
-#, fuzzy
 msgctxt "ClassicalMetaAnalysisOptimizer|"
 msgid "Convergence relative tolerance"
 msgstr "Tolerancia relativa de la convergencia"
 
 msgctxt "ClassicalMetaAnalysisOptimizer|"
 msgid "Override the optimizer's relative convergence tolerance."
-msgstr ""
+msgstr "Anular la tolerancia relativa de la convergencia del optimizador."
 
-#, fuzzy
 msgctxt "ClassicalMetaAnalysisOptimizer|"
 msgid ""
 "Set the relative convergence tolerance for the optimizer. Available when "
@@ -9162,31 +9142,27 @@ msgid ""
 "multilevel/multivariate meta-analysis."
 msgstr ""
 "Establecer la tolerancia relativa de la convergencia para el optimizador. "
-"Disponible cuando se incluyen términos del modelo de heterogeneidad o se "
+"Disponible cuando se incluyen términos de heterogeneidad del modelo o se "
 "usan optimizadores específicos en Meta-Análisis multinivel/multivariante."
 
-#, fuzzy
 msgctxt "ClassicalMetaAnalysisOptimizer|"
 msgid "Step adjustment"
-msgstr "Ajuste del paso"
+msgstr "Ajuste de etapa"
 
-#, fuzzy
 msgctxt "ClassicalMetaAnalysisOptimizer|"
 msgid ""
 "Set the step adjustment factor for the optimizer. Available when using "
 "certain methods without heterogeneity model terms and unavailable in "
 "multilevel/multivariate meta-analysis."
 msgstr ""
-"Establecer el factor de ajuste del paso para el optimizador. Disponible "
-"cuando se usan determinados métodos sin términos del modelo de "
-"heterogeneidad, y no disponible en Meta-Análisis multinivel/multivariante."
+"Establecer el factor de ajuste de etapa para el optimizador. Disponible "
+"cuando se usan determinados métodos sin términos de heterogeneidad del "
+"modelo, y no disponible en Meta-Análisis multinivel/multivariante."
 
-#, fuzzy
 msgctxt "ClassicalMetaAnalysisOptimizer|"
 msgid "Initial trust region radius"
 msgstr "Radio de la región de confianza inicial"
 
-#, fuzzy
 msgctxt "ClassicalMetaAnalysisOptimizer|"
 msgid ""
 "Set the initial trust region radius for the optimizer. Available when using "
@@ -9196,12 +9172,10 @@ msgstr ""
 "Disponible cuando se usan métodos específicos de optimización en Meta-"
 "Análisis multinivel/multivariante."
 
-#, fuzzy
 msgctxt "ClassicalMetaAnalysisOptimizer|"
 msgid "Final trust region radius"
 msgstr "Radio de la región de confianza final"
 
-#, fuzzy
 msgctxt "ClassicalMetaAnalysisOptimizer|"
 msgid ""
 "Set the final trust region radius for the optimizer. Available when using "
@@ -9211,12 +9185,10 @@ msgstr ""
 "Disponible cuando se usan métodos específicos de optimización en Meta-"
 "Análisis multinivel/multivariante."
 
-#, fuzzy
 msgctxt "ClassicalMetaAnalysisOptimizer|"
 msgid "Maximum restarts"
 msgstr "Número máximo de reinicios"
 
-#, fuzzy
 msgctxt "ClassicalMetaAnalysisOptimizer|"
 msgid ""
 "Set the maximum number of restarts for the optimizer. Available when using "
@@ -9226,16 +9198,16 @@ msgstr ""
 "cuando se usa el método de Nelder-Mead ('nmk') en Meta-Análisis multinivel/"
 "multivariante."
 
-#, fuzzy
 msgctxt "ClassicalMetaAnalysisStatistics|"
 msgid "Weight Function"
-msgstr "Función de Ponderación"
+msgstr "Función de ponderación"
 
 msgctxt "ClassicalMetaAnalysisStatistics|"
 msgid "Include weight function estimates in the output."
 msgstr ""
+"Incluir estimaciones de la función de ponderaciones en la salida de "
+"resultados."
 
-#, fuzzy
 msgctxt "ClassicalMetaAnalysisStatistics|"
 msgid "P-value frequency table"
 msgstr "Tabla de frecuencias de valores P"
@@ -9243,8 +9215,8 @@ msgstr "Tabla de frecuencias de valores P"
 msgctxt "ClassicalMetaAnalysisStatistics|"
 msgid "Estimate counts within the specified p-value intervals."
 msgstr ""
+"Estimar los recuentos dentro de los intervalos especificados de valores P."
 
-#, fuzzy
 msgctxt "ClassicalMetaAnalysisStatistics|"
 msgid "Plot"
 msgstr "Gráfico"
@@ -9254,66 +9226,65 @@ msgid ""
 "Visualize the relative probability of study being published across the range "
 "of p-values."
 msgstr ""
+"Visualizar la probabilidad relativa del estudio que se publica a través del "
+"rango de valores P."
 
-#, fuzzy
 msgctxt "ClassicalMetaAnalysisStatistics|"
 msgid "Rescale x-axis"
-msgstr "Cambiar la escala del eje x"
+msgstr "Cambiar la escala del eje X"
 
 msgctxt "ClassicalMetaAnalysisStatistics|"
 msgid "Space p-value thresholds equally along the x-axis."
-msgstr ""
+msgstr "Separar por igual los umbrales de los valores P a lo largo del eje X."
 
 #, qt-format
 msgctxt "SelectionModelsWeightfunction|"
 msgid "Model %1"
-msgstr ""
+msgstr "Modelo %1"
 
-#, fuzzy
 msgctxt "SelectionModelsWeightfunction|"
 msgid "Weight function"
 msgstr "Función de ponderación"
 
 msgctxt "SelectionModelsWeightfunction|"
 msgid "Step function"
-msgstr ""
+msgstr "Función de etapa"
 
 msgctxt "SelectionModelsWeightfunction|"
 msgid "Beta"
-msgstr ""
+msgstr "Beta"
 
 msgctxt "SelectionModelsWeightfunction|"
 msgid "Half-normal"
-msgstr ""
+msgstr "Mitad-Normal"
 
 msgctxt "SelectionModelsWeightfunction|"
 msgid "Negative exponential"
-msgstr ""
+msgstr "Exponencial negativa"
 
 msgctxt "SelectionModelsWeightfunction|"
 msgid "Logistic"
-msgstr ""
+msgstr "Logística"
 
 msgctxt "SelectionModelsWeightfunction|"
 msgid "Power"
-msgstr ""
+msgstr "Potencia"
 
 msgctxt "SelectionModelsWeightfunction|"
 msgid "Negative exponential power"
-msgstr ""
+msgstr "Potencia de la exponencial negativa"
 
-#, fuzzy
 msgctxt "SelectionModelsWeightfunction|"
 msgid "Truncation"
 msgstr "Truncamiento"
 
 msgctxt "SelectionModelsWeightfunction|"
 msgid "Estimated truncation (experimental)"
-msgstr ""
+msgstr "Truncamiento estimado (experimental)"
 
 msgctxt "SelectionModelsWeightfunction|"
 msgid "None"
-msgstr ""
+msgstr "Ninguno"
 
 msgctxt "SelectionModelsWeightfunction|"
 msgid ""
@@ -9374,7 +9345,6 @@ msgctxt "SelectionModelsWeightfunction|"
 msgid "Precision dependence"
 msgstr ""
 
-#, fuzzy
 msgctxt "SelectionModelsWeightfunction|"
 msgid "Standard error"
 msgstr "Error típico"
@@ -9385,11 +9355,11 @@ msgstr ""
 
 msgctxt "SelectionModelsWeightfunction|"
 msgid "Inverse sample size"
-msgstr ""
+msgstr "Tamaño inverso de la muestra"
 
 msgctxt "SelectionModelsWeightfunction|"
 msgid "Inverse square root sample size"
-msgstr ""
+msgstr "Raíz cuadrada de la inversa del tamaño muestral"
 
 msgctxt "SelectionModelsWeightfunction|"
 msgid ""
@@ -9397,7 +9367,6 @@ msgid ""
 "values."
 msgstr ""
 
-#, fuzzy
 msgctxt "SelectionModelsWeightfunction|"
 msgid "Sample size"
 msgstr "Tamaño de la muestra"
@@ -9458,7 +9427,7 @@ msgstr ""
 #, qt-format
 msgctxt "SelectionModelsWeightfunctions|"
 msgid "Model %1"
-msgstr ""
+msgstr "Modelo %1"
 
 msgctxt "SelectionModelsWeightfunctions|"
 msgid ""
@@ -9524,7 +9493,6 @@ msgid ""
 "determined separately for each subgroup."
 msgstr ""
 
-#, fuzzy
 msgctxt "SelectionModels|"
 msgid "P-Value"
 msgstr "Valor P"
@@ -9989,7 +9957,6 @@ msgctxt "ClassicalMetaAnalysisRandomEffects|"
 msgid "Continuous-time AR"
 msgstr "AR en tiempo continuo"
 
-#, fuzzy
 msgctxt "ClassicalMetaAnalysisRandomEffects|"
 msgid "Exponential"
 msgstr "Exponencial"
@@ -10850,7 +10817,6 @@ msgid ""
 "Variable containing the standard deviation of the outcome in the study arm."
 msgstr ""
 
-#, fuzzy
 msgctxt "ClassicalNetworkMetaAnalysis|"
 msgid "Sample Size"
 msgstr "Tamaño de la muestra"
@@ -12051,7 +12017,6 @@ msgctxt "NetworkMetaAnalysisNetworkPlot|"
 msgid "Nodes are larger for treatments evaluated in more studies."
 msgstr ""
 
-#, fuzzy
 msgctxt "NetworkMetaAnalysisNetworkPlot|"
 msgid "Sample size"
 msgstr "Tamaño de la muestra"
@@ -12216,7 +12181,7 @@ msgstr ""
 
 msgctxt "NetworkMetaAnalysisSmallStudyEffects|"
 msgid "Small-Study Effects"
-msgstr ""
+msgstr "Efectos de estudio pequeño"
 
 msgctxt "NetworkMetaAnalysisSmallStudyEffects|"
 msgid ""

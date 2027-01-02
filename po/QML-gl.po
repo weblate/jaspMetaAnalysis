@@ -3,10 +3,16 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Language: gl_ES\n"
 "X-Source-Language: C\n"
 "X-Qt-Contexts: true\n"
+"PO-Revision-Date: 2026-12-28 18:42+0000\n"
+"Last-Translator: ecadrian <ecadrian@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Galician <https://hosted.weblate.org/projects/jasp/"
+"jaspmetaanalysis-qml/gl/>\n"
+"Language: gl\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 msgctxt "ClassicalMetaAnalysis|"
 msgid "Study Labels"
@@ -1306,7 +1312,7 @@ msgstr "Función de ponderación"
 
 msgctxt "RobustBayesianMetaAnalysisPlots|"
 msgid "Rescale x-axis"
-msgstr "Volver escalar o eixe x"
+msgstr "Volver escalar o eixe X"
 
 msgctxt "RobustBayesianMetaAnalysisPlots|"
 msgid "PET-PEESE"
@@ -8846,100 +8852,82 @@ msgid ""
 "same method and moderators apply to all candidates."
 msgstr ""
 
-#, fuzzy
 msgctxt "ClassicalMetaAnalysisMethod|"
 msgid ""
 "Method used for model estimation in the meta-analysis. The available methods "
 "depend on the inclusion of heterogeneity model terms."
 msgstr ""
 "Método utilizado para a estimación de modelos na Meta-Análise. Os métodos "
-"dispoñibles dependen da inclusión de termos de heteroxeneidade no modelo."
+"dispoñibles dependen da inclusión de termos de heteroxeneidade do modelo."
 
-#, fuzzy
 msgctxt "ClassicalMetaAnalysisMethod|"
 msgid "Equal Effects"
 msgstr "Efectos Iguais"
 
-#, fuzzy
 msgctxt "ClassicalMetaAnalysisMethod|"
 msgid "Fixed Effects"
 msgstr "Efectos Fixos"
 
-#, fuzzy
 msgctxt "ClassicalMetaAnalysisMethod|"
 msgid "Maximum Likelihood"
 msgstr "Máxima-Verosimilitude"
 
-#, fuzzy
 msgctxt "ClassicalMetaAnalysisMethod|"
 msgid "Restricted ML"
 msgstr "MV restrinxida"
 
-#, fuzzy
 msgctxt "ClassicalMetaAnalysisMethod|"
 msgid "DerSimonian-Laird"
 msgstr "DerSimonian-Laird"
 
-#, fuzzy
 msgctxt "ClassicalMetaAnalysisMethod|"
 msgid "Hedges"
 msgstr "Hedges"
 
-#, fuzzy
 msgctxt "ClassicalMetaAnalysisMethod|"
 msgid "Hunter-Schmidt"
 msgstr "Hunter-Schmidt"
 
-#, fuzzy
 msgctxt "ClassicalMetaAnalysisMethod|"
 msgid "Hunter-Schmidt (SSC)"
 msgstr "Hunter-Schmidt (SSC)"
 
-#, fuzzy
 msgctxt "ClassicalMetaAnalysisMethod|"
 msgid "Sidik-Jonkman"
 msgstr "Sidik-Jonkman"
 
-#, fuzzy
 msgctxt "ClassicalMetaAnalysisMethod|"
 msgid "Empirical Bayes"
 msgstr "Bayes Empírico"
 
-#, fuzzy
 msgctxt "ClassicalMetaAnalysisMethod|"
 msgid "Paule-Mandel"
 msgstr "Paule-Mandel"
 
-#, fuzzy
 msgctxt "ClassicalMetaAnalysisMethod|"
 msgid "Paule-Mandel (MU)"
 msgstr "Paule-Mandel (MU)"
 
-#, fuzzy
 msgctxt "ClassicalMetaAnalysisMethod|"
 msgid "Generalized Q-stat"
 msgstr "Estat-Q xeneralizado"
 
-#, fuzzy
 msgctxt "ClassicalMetaAnalysisMethod|"
 msgid "Generalized Q-stat (MU)"
 msgstr "Estat-Q xeneralizado (MU)"
 
-#, fuzzy
 msgctxt "ClassicalMetaAnalysisMethod|"
 msgid "Unrestricted Weighted Least Squares (UWLS)"
 msgstr "Mínimos Cadrados Ponderados sen restricións (MCPSR, UWLS)"
 
-#, fuzzy
 msgctxt "ClassicalMetaAnalysisOptimizer|"
 msgid "Optimizer"
 msgstr "Optimizador"
 
 msgctxt "ClassicalMetaAnalysisOptimizer|"
 msgid "Optimizer settings for fitting the selection models."
-msgstr ""
+msgstr "Configuración do optimizador para axustar os modelos de selección."
 
-#, fuzzy
 msgctxt "ClassicalMetaAnalysisOptimizer|"
 msgid ""
 "Optimizer settings for estimating the meta-analytic models. A more complex/"
@@ -8949,7 +8937,6 @@ msgstr ""
 "especificar unha configuración máis complexa/non dispoñible mediante a "
 "opción 'Extender a invocación a metafor'."
 
-#, fuzzy
 msgctxt "ClassicalMetaAnalysisOptimizer|"
 msgid "Method"
 msgstr "Método"
@@ -8959,8 +8946,9 @@ msgid ""
 "Select the optimizer used by metafor. The default is BFGS, including for "
 "ordinal step functions."
 msgstr ""
+"Seleccionar o optimizador utilizado por metafor. O predeterminado é BFGS, "
+"incluíndose para funcións habituais por etapas."
 
-#, fuzzy
 msgctxt "ClassicalMetaAnalysisOptimizer|"
 msgid ""
 "Select the optimization method to use for fitting the model. Available in "
@@ -8968,20 +8956,17 @@ msgid ""
 "included."
 msgstr ""
 "Elixir o método de optimización a usar para axustar o modelo. Dispoñible en "
-"Mata-Análises multinivel/multivariante ou cando se inclúen termos de modelos "
-"de heteroxeneidade."
+"Mata-Análises multinivel/multivariante ou cando se inclúen termos de "
+"heteroxeneidade de modelos."
 
-#, fuzzy
 msgctxt "ClassicalMetaAnalysisOptimizer|"
 msgid "Default"
 msgstr "Por defecto"
 
-#, fuzzy
 msgctxt "ClassicalMetaAnalysisOptimizer|"
 msgid "Initial 𝜏²"
 msgstr "𝜏² inicial"
 
-#, fuzzy
 msgctxt "ClassicalMetaAnalysisOptimizer|"
 msgid ""
 "Specify the initial value of 𝜏² for the optimization algorithm. Available "
@@ -8990,15 +8975,13 @@ msgid ""
 msgstr ""
 "Especificar o valor inicial de 𝜏² para o algoritmo de optimización. "
 "Dispoñible só para métodos específicos de optimización; e non dispoñible en "
-"Meta-Análise multinivel/multivariante nin cando se inclúen termos do modelo "
-"de heteroxeneidade."
+"Meta-Análise multinivel/multivariante nin cando se inclúen termos de "
+"heteroxeneidade do modelo."
 
-#, fuzzy
 msgctxt "ClassicalMetaAnalysisOptimizer|"
 msgid "Minimum 𝜏²"
 msgstr "Mínimo 𝜏²"
 
-#, fuzzy
 msgctxt "ClassicalMetaAnalysisOptimizer|"
 msgid ""
 "Specify the minimum allowable value of 𝜏² during optimization. Available "
@@ -9007,15 +8990,13 @@ msgid ""
 msgstr ""
 "Especificar o valor mínimo admisible de 𝜏² durante a optimización. "
 "Dispoñible só para métodos específicos de optimización; e non dispoñible en "
-"Meta-Análise multinivel/multivariante nin cando se inclúen termos do modelo "
-"de heteroxeneidade."
+"Meta-Análise multinivel/multivariante nin cando se inclúen termos de "
+"heteroxeneidade do modelo."
 
-#, fuzzy
 msgctxt "ClassicalMetaAnalysisOptimizer|"
 msgid "Maximum 𝜏²"
 msgstr "Máximo 𝜏²"
 
-#, fuzzy
 msgctxt "ClassicalMetaAnalysisOptimizer|"
 msgid ""
 "Specify the maximum allowable value of 𝜏² during optimization. Available "
@@ -9024,15 +9005,13 @@ msgid ""
 msgstr ""
 "Especificar o valor máximo admisible para 𝜏² durante a optimización. Só "
 "dispoñible para métodos concretos de optimización; e non dispoñible na Meta-"
-"Análise multinivel/multivariante nin cando se inclúen os termos do modelo de "
-"heteroxeneidade."
+"Análise multinivel/multivariante nin cando se inclúen os termos de "
+"heteroxeneidade do modelo."
 
-#, fuzzy
 msgctxt "ClassicalMetaAnalysisOptimizer|"
 msgid "Maximum evaluations"
 msgstr "Máximo de avaliacións"
 
-#, fuzzy
 msgctxt "ClassicalMetaAnalysisOptimizer|"
 msgid ""
 "Set the maximum number of function evaluations for the optimizer. Available "
@@ -9043,12 +9022,10 @@ msgstr ""
 "Dispoñible cando se usan métodos específicos de optimización en Meta-Análise "
 "multinivel/multivariante."
 
-#, fuzzy
 msgctxt "ClassicalMetaAnalysisOptimizer|"
 msgid "Maximum iterations"
 msgstr "Máximo de iteracións"
 
-#, fuzzy
 msgctxt "ClassicalMetaAnalysisOptimizer|"
 msgid ""
 "Set the maximum number of iterations for the optimizer. Available when using "
@@ -9057,12 +9034,10 @@ msgstr ""
 "Establecer o número máximo de iteracións para o optimizador. Dispoñible "
 "cando se usan determinados métodos de optimización ou estimación."
 
-#, fuzzy
 msgctxt "ClassicalMetaAnalysisOptimizer|"
 msgid "Convergence tolerance"
 msgstr "Tolerancia da converxencia"
 
-#, fuzzy
 msgctxt "ClassicalMetaAnalysisOptimizer|"
 msgid ""
 "Set the convergence tolerance for the optimizer. Available when using "
@@ -9070,19 +9045,17 @@ msgid ""
 "multilevel/multivariate meta-analysis."
 msgstr ""
 "Establecer a tolerancia da converxencia para o optimizador. Dispoñible cando "
-"se usan determinados métodos sen termos do modelo de heteroxeneidade, ou "
+"se usan determinados métodos sen termos de heteroxeneidade do modelo, ou "
 "determinados optimizadores en Meta-Análise multinivel/multivariante."
 
-#, fuzzy
 msgctxt "ClassicalMetaAnalysisOptimizer|"
 msgid "Convergence relative tolerance"
 msgstr "Tolerancia relativa da converxencia"
 
 msgctxt "ClassicalMetaAnalysisOptimizer|"
 msgid "Override the optimizer's relative convergence tolerance."
-msgstr ""
+msgstr "Anular a tolerancia relativa da converxencia do optimizador."
 
-#, fuzzy
 msgctxt "ClassicalMetaAnalysisOptimizer|"
 msgid ""
 "Set the relative convergence tolerance for the optimizer. Available when "
@@ -9090,31 +9063,28 @@ msgid ""
 "multilevel/multivariate meta-analysis."
 msgstr ""
 "Establecer a tolerancia relativa da converxencia para o optimizador. "
-"Dispoñible cando se inclúen termos do modelo de heteroxeneidade ou se usan "
-"optimizadores específicos en Meta-Análise multinivel/multivariante."
+"Dispoñible cando se inclúen termos de heteroxeneidade do modelo de "
+"heteroxeneidade ou se usan optimizadores específicos en Meta-Análise "
+"multinivel/multivariante."
 
-#, fuzzy
 msgctxt "ClassicalMetaAnalysisOptimizer|"
 msgid "Step adjustment"
-msgstr "Axuste do paso"
+msgstr "Axuste de etapa"
 
-#, fuzzy
 msgctxt "ClassicalMetaAnalysisOptimizer|"
 msgid ""
 "Set the step adjustment factor for the optimizer. Available when using "
 "certain methods without heterogeneity model terms and unavailable in "
 "multilevel/multivariate meta-analysis."
 msgstr ""
-"Establecer o factor de axuste do paso para o optimizador. Dispoñible cando "
-"se usan determinados métodos sen termos do modelo de heteroxeneidade, e non "
+"Establecer o factor de axuste da etapa para o optimizador. Dispoñible cando "
+"se usan determinados métodos sen termos de heteroxeneidade do modelo, e non "
 "dispoñible en Meta-Análise multinivel/multivariante."
 
-#, fuzzy
 msgctxt "ClassicalMetaAnalysisOptimizer|"
 msgid "Initial trust region radius"
 msgstr "Radio da rexión de confianza inicial"
 
-#, fuzzy
 msgctxt "ClassicalMetaAnalysisOptimizer|"
 msgid ""
 "Set the initial trust region radius for the optimizer. Available when using "
@@ -9124,12 +9094,10 @@ msgstr ""
 "Dispoñible cando se usan métodos específicos de optimización en Meta-Análise "
 "multinivel/multivariante."
 
-#, fuzzy
 msgctxt "ClassicalMetaAnalysisOptimizer|"
 msgid "Final trust region radius"
 msgstr "Radio da rexión de confianza final"
 
-#, fuzzy
 msgctxt "ClassicalMetaAnalysisOptimizer|"
 msgid ""
 "Set the final trust region radius for the optimizer. Available when using "
@@ -9139,12 +9107,10 @@ msgstr ""
 "Dispoñible cando se usan métodos específicos de optimización en Meta-Análise "
 "multinivel/multivariante."
 
-#, fuzzy
 msgctxt "ClassicalMetaAnalysisOptimizer|"
 msgid "Maximum restarts"
 msgstr "Número máximo de reinicios"
 
-#, fuzzy
 msgctxt "ClassicalMetaAnalysisOptimizer|"
 msgid ""
 "Set the maximum number of restarts for the optimizer. Available when using "
@@ -9154,25 +9120,22 @@ msgstr ""
 "se usa o método de Nelder-Mead ('nmk') en Meta-Análise multinivel/"
 "multivariante."
 
-#, fuzzy
 msgctxt "ClassicalMetaAnalysisStatistics|"
 msgid "Weight Function"
-msgstr "Función de Ponderación"
+msgstr "Función de ponderación"
 
 msgctxt "ClassicalMetaAnalysisStatistics|"
 msgid "Include weight function estimates in the output."
-msgstr ""
+msgstr "Incluír estimacións da función de ponderacións na saída de resultados."
 
-#, fuzzy
 msgctxt "ClassicalMetaAnalysisStatistics|"
 msgid "P-value frequency table"
 msgstr "Táboa de frecuencias de valores P"
 
 msgctxt "ClassicalMetaAnalysisStatistics|"
 msgid "Estimate counts within the specified p-value intervals."
-msgstr ""
+msgstr "Estimar os recontos dentro dos intervalos especificados de valores P."
 
-#, fuzzy
 msgctxt "ClassicalMetaAnalysisStatistics|"
 msgid "Plot"
 msgstr "Gráfica"
@@ -9182,66 +9145,65 @@ msgid ""
 "Visualize the relative probability of study being published across the range "
 "of p-values."
 msgstr ""
+"Visualizar a probabilidade relativa do estudo que se publica a través do "
+"rango de valores P."
 
-#, fuzzy
 msgctxt "ClassicalMetaAnalysisStatistics|"
 msgid "Rescale x-axis"
-msgstr "Volver escalar o eixe x"
+msgstr "Volver escalar o eixe X"
 
 msgctxt "ClassicalMetaAnalysisStatistics|"
 msgid "Space p-value thresholds equally along the x-axis."
-msgstr ""
+msgstr "Separar por igual os lindeiros dos valores P ao longo do eixe X."
 
 #, qt-format
 msgctxt "SelectionModelsWeightfunction|"
 msgid "Model %1"
-msgstr ""
+msgstr "Modelo %1"
 
-#, fuzzy
 msgctxt "SelectionModelsWeightfunction|"
 msgid "Weight function"
 msgstr "Función de ponderación"
 
 msgctxt "SelectionModelsWeightfunction|"
 msgid "Step function"
-msgstr ""
+msgstr "Función de etapa"
 
 msgctxt "SelectionModelsWeightfunction|"
 msgid "Beta"
-msgstr ""
+msgstr "Beta"
 
 msgctxt "SelectionModelsWeightfunction|"
 msgid "Half-normal"
-msgstr ""
+msgstr "Metade-Normal"
 
 msgctxt "SelectionModelsWeightfunction|"
 msgid "Negative exponential"
-msgstr ""
+msgstr "Exponencial negativa"
 
 msgctxt "SelectionModelsWeightfunction|"
 msgid "Logistic"
-msgstr ""
+msgstr "Loxística"
 
 msgctxt "SelectionModelsWeightfunction|"
 msgid "Power"
-msgstr ""
+msgstr "Potencia"
 
 msgctxt "SelectionModelsWeightfunction|"
 msgid "Negative exponential power"
-msgstr ""
+msgstr "Potencia da exponencial negativa"
 
-#, fuzzy
 msgctxt "SelectionModelsWeightfunction|"
 msgid "Truncation"
 msgstr "Tronzado"
 
 msgctxt "SelectionModelsWeightfunction|"
 msgid "Estimated truncation (experimental)"
-msgstr ""
+msgstr "Tronzado estimado (experimental)"
 
 msgctxt "SelectionModelsWeightfunction|"
 msgid "None"
-msgstr ""
+msgstr "Ningún"
 
 msgctxt "SelectionModelsWeightfunction|"
 msgid ""
@@ -9386,7 +9348,7 @@ msgstr ""
 #, qt-format
 msgctxt "SelectionModelsWeightfunctions|"
 msgid "Model %1"
-msgstr ""
+msgstr "Modelo %1"
 
 msgctxt "SelectionModelsWeightfunctions|"
 msgid ""
@@ -9828,7 +9790,6 @@ msgctxt "ClassicalMetaAnalysisRandomEffects|"
 msgid "Type of random effect to include in the model."
 msgstr "Tipo de efecto aleatorio a incluír no modelo."
 
-#, fuzzy
 msgctxt "ClassicalMetaAnalysisRandomEffects|"
 msgid "Simple"
 msgstr "Simple"
@@ -9899,7 +9860,6 @@ msgctxt "ClassicalMetaAnalysisRandomEffects|"
 msgid "Identity"
 msgstr "Identidade"
 
-#, fuzzy
 msgctxt "ClassicalMetaAnalysisRandomEffects|"
 msgid "Diagonal"
 msgstr "Diagonal"
@@ -10126,7 +10086,6 @@ msgctxt "ClassicalMetaAnalysisRandomEffects|"
 msgid "Euclidean"
 msgstr "Euclídea"
 
-#, fuzzy
 msgctxt "ClassicalMetaAnalysisRandomEffects|"
 msgid "Manhattan"
 msgstr "Manhattan"
