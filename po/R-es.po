@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: JASP 0.9.2\n"
 "POT-Creation-Date: 2026-11-28 02:32\n"
-"PO-Revision-Date: 2027-01-02 09:09+0000\n"
+"PO-Revision-Date: 2027-01-02 10:00+0000\n"
 "Last-Translator: Jose Ramon Rueda <joserra@users.noreply.hosted.weblate.org>"
 "\n"
 "Language-Team: Spanish <https://hosted.weblate.org/projects/jasp/"
@@ -2434,27 +2434,37 @@ msgid ""
 "treatment. Upper triangle: direct estimates of the row treatment versus the "
 "column treatment."
 msgstr ""
+"Triángulo inferior: estimaciones de red del tratamiento de la columna frente "
+"al tratamiento de la fila. Triángulo superior: estimaciones directas del "
+"tratamiento de la fila frente al tratamiento de la columna."
 
 msgid ""
 "Lower triangle: network estimates of the column treatment versus the row "
 "treatment. Upper triangle: network estimates of the row treatment versus the "
 "column treatment."
 msgstr ""
+"Triángulo inferior: estimaciones de red del tratamiento de la columna frente "
+"al tratamiento de la fila. Triángulo superior: estimaciones de red del "
+"tratamiento de la fila frente al tratamiento de la columna."
 
 msgid ""
 "The confidence intervals of the direct estimates (upper triangle) are based "
 "on the normal distribution; the confidence intervals of the network "
 "estimates (lower triangle) are based on the t-distribution."
 msgstr ""
+"Los intervalos de confianza de las estimaciones directas (triángulo "
+"superior) se basan en la distribución normal; los intervalos de confianza de "
+"las estimaciones de red (triángulo inferior) se basan en la distribución t."
 
 msgid ""
 "The component model with indicators requires the component indicator "
 "variables."
 msgstr ""
+"El modelo de componentes con indicadores requiere las variables indicadoras "
+"de los componentes."
 
-#, fuzzy
 msgid "The fixed value for tau2 must be a finite, non-negative number."
-msgstr "El valor fijo de tau2 debe ser un número positivo."
+msgstr "El valor fijo para tau2 debe ser un número finito y no negativo."
 
 msgid ""
 "The within-cluster correlation is set to 0. This corresponds to no "
@@ -2643,21 +2653,18 @@ msgstr "Estimación de efectos fijos"
 msgid "Intercept estimate"
 msgstr "Estimación de la constante"
 
-#, fuzzy
 msgid "Unadjusted fixed effect"
-msgstr "Efecto ajustado"
+msgstr "Efecto fijo no ajustado"
 
-#, fuzzy
 msgid "Unadjusted random effects"
-msgstr "Efecto ajustado"
+msgstr "Efectos aleatorios no ajustados"
 
-#, fuzzy
 msgid "The unadjusted fixed effect estimate could not be calculated."
-msgstr "No puede calcularse la magnitud fija del efecto."
+msgstr "No se pudo calcular la estimación del efecto fijo sin ajustar."
 
-#, fuzzy
 msgid "The unadjusted random effects estimate could not be calculated."
-msgstr "No puede calcularse la magnitud combinada del efecto."
+msgstr ""
+"No fue posible calcular la estimación de efectos aleatorios sin ajustar."
 
 msgid ""
 "No rows to display. Check that the visualization type mapping assigns at "
@@ -3000,42 +3007,35 @@ msgstr ""
 "más pequeño es %1$.2f < %2$1.0f. Para aumentar la precisión, por favor, "
 "aumenta 'Iteraciones', o 'Delta de ajuste' en la sección Opciones."
 
-#, fuzzy
 msgid "Regression Plot"
-msgstr "Estimaciones de la Regresión"
+msgstr "Gráfico de Regresión"
 
-#, fuzzy
 msgid "The regression plot could not be created."
-msgstr "No puede calcularse la magnitud combinada del efecto."
+msgstr "No se pudo crear el gráfico de regresión."
 
 msgid "Subject to selection"
-msgstr ""
+msgstr "Sujeta a selección"
 
-#, fuzzy
 msgid "Unaffected"
-msgstr "Efecto"
+msgstr "No afectada"
 
 msgid "R code unavailable: %1$s"
 msgstr "Código R no disponible: %1$s"
 
-#, fuzzy
 msgid "Publication bias (PEESE)"
-msgstr "Sesgo de publicación"
+msgstr "Sesgo de publicación (PEESE)"
 
-#, fuzzy
 msgid "Publication bias (PET)"
-msgstr "Sesgo de publicación"
+msgstr "Sesgo de publicación (PET)"
 
-#, fuzzy
 msgid "PET-PEESE Summary"
-msgstr "PET-PEESE"
+msgstr "Resumen PET-PEESE"
 
-#, fuzzy
 msgid "Bias Coefficient Estimates"
-msgstr "Estimaciones de los Efectos Fijos"
+msgstr "Estimaciones de los Coeficientes de Sesgo"
 
 msgid "The coefficient is not transformed."
-msgstr ""
+msgstr "El coeficiente no se transforma."
 
 msgid "Results are based on the %1$s model."
 msgstr "Los resultados se basan en el modelo %1$s."
@@ -3044,6 +3044,8 @@ msgid ""
 "Results are based on the %1$s model: the PET adjusted effect test resulted "
 "in %2$s (threshold %3$s)."
 msgstr ""
+"Los resultados se basan en el modelo %1$s: la prueba del efecto ajustado por "
+"PET dio como resultado %2$s (umbral %3$s)."
 
 msgid "Standard error (PET)"
 msgstr "Error típico (PET)"
@@ -3055,26 +3057,37 @@ msgid ""
 "The unaffected level is not present in the no-selection variable. Choose an "
 "available level."
 msgstr ""
+"El nivel no afectado no está presente en la variable de «sin selección». "
+"Elija un nivel disponible."
 
 msgid ""
 "No estimates are subject to selection (all estimates are at the unaffected "
 "level). The publication bias adjustment is not estimable."
 msgstr ""
+"Ninguna estimación está sujeta a selección (todas las estimaciones se "
+"encuentran en el nivel no afectado). El ajuste por sesgo de publicación no "
+"es estimable."
 
 msgid ""
 "The publication bias adjustment is not estimable: the standard errors are "
 "constant or redundant with the moderators."
 msgstr ""
+"El ajuste por sesgo de publicación no es estimable: los errores estándar son "
+"constantes o redundantes con respecto a los moderadores."
 
 msgid ""
 "PET-PEESE model selection is unavailable because the test of the PET "
 "adjusted effect could not be computed."
 msgstr ""
+"La selección del modelo PET-PEESE no está disponible porque no fue posible "
+"calcular la prueba del efecto ajustado mediante PET."
 
 msgid ""
 "The PET model could not be estimated because there are too few estimates "
 "(%1$i)."
 msgstr ""
+"No fue posible estimar el modelo PET porque hay muy pocas estimaciones (%1$i)"
+"."
 
 msgid "The PET model could not be estimated: %1$s"
 msgstr "El modelo PET no se pudo estimar: %1$s"
@@ -3083,10 +3096,11 @@ msgid ""
 "The PET model for subgroup '%1$s' could not be estimated because there are "
 "too few estimates (%2$i)."
 msgstr ""
+"No se ha podido estimar el modelo PET para el subgrupo «%1$s» porque hay muy "
+"pocas estimaciones (%2$i)."
 
-#, fuzzy
 msgid "The PET model for subgroup '%1$s' could not be estimated: %2$s"
-msgstr "El modelo para el subgrupo '%1$s' fracasó con el siguiente fallo: %2$s"
+msgstr "No se pudo estimar el modelo PET para el subgrupo «%1$s»: %2$s"
 
 msgid "t-statistic"
 msgstr "Estadístico t"
@@ -3432,73 +3446,79 @@ msgstr ""
 msgid "Model %1$i"
 msgstr "Modelo %1$i"
 
-#, fuzzy
 msgid "Model Comparison"
-msgstr "Comparación de modelos por pares"
+msgstr "Comparación de Modelos"
 
-#, fuzzy
 msgid "Model"
-msgstr "Modelos"
+msgstr "Modelo"
 
-#, fuzzy
 msgid "AIC weight"
-msgstr "Ponderación"
+msgstr "Peso AIC"
 
 msgid "AICc weight"
-msgstr ""
+msgstr "Peso AICc"
 
-#, fuzzy
 msgid "BIC weight"
-msgstr "Ponderación"
+msgstr "Peso BIC"
 
 msgid "Add at least one weight-function model in the Custom section."
 msgstr ""
+"Añade al menos un modelo de función de ponderación en la sección "
+"Personalizado."
 
-#, fuzzy
 msgid "Model %1$i: %2$s"
-msgstr "%1$s: %2$s"
+msgstr "Modelo %1$i: %2$s"
 
-#, fuzzy
 msgid "Model %1$i, %2$s: %3$s"
-msgstr "%1$s como %2$s %3$s"
+msgstr "Modelo %1$i, %2$s: %3$s"
 
-#, fuzzy
 msgid "Model %1$i: %2$s: %3$s"
-msgstr "%1$s como %2$s %3$s"
+msgstr "Modelo %1$i: %2$s: %3$s"
 
 msgid "Assign a sample-size variable for this precision measure."
-msgstr ""
+msgstr "Asigna una variable de tamaño muestral para esta medida de precisión."
 
 msgid ""
 "No estimates are marked as subject to selection. Use the unadjusted model "
 "(None) or choose a different unaffected level."
 msgstr ""
+"Ninguna estimación está marcada como sujeta a selección. Utilice el modelo "
+"sin ajustar (Ninguno) o elija un nivel distinto que no se vea afectado."
 
 msgid ""
 "The reference interval or an interval with an estimated weight contains no "
 "selected estimates. Change the cutoffs or fix the empty interval's weight; "
 "intervals are not merged automatically."
 msgstr ""
+"El intervalo de referencia, o un intervalo con un peso estimado, no contiene "
+"ninguna estimación seleccionada. Modifique los puntos de corte o asigne un "
+"peso al intervalo vacío; los intervalos no se combinan automáticamente."
 
 msgid ""
 "Selection model fitting failed. In Advanced Options, try a different "
 "optimizer or increase the maximum number of iterations. Also check the "
 "cutoffs and fixed selection parameters."
 msgstr ""
+"El ajuste del modelo de selección ha fallado. En las opciones avanzadas, "
+"pruebe con otro optimizador o aumente el número máximo de iteraciones. "
+"Compruebe también los umbrales y los parámetros de selección fijos."
 
 msgid ""
 "Enter comma-separated numbers, optionally enclosed in parentheses. Use NA "
 "for parameters to estimate."
 msgstr ""
+"Introduce números separados por comas, opcionalmente encerrados entre "
+"paréntesis. Utiliza «ND» para los parámetros que deban estimarse."
 
-#, fuzzy
 msgid "All specified numbers must be finite."
-msgstr "Todos los valores de persona-tiempo deben ser positivos."
+msgstr "Todos los números especificados deben ser finitos."
 
 msgid ""
 "Step-function cutoffs must be strictly increasing and greater than 0, with a "
 "maximum of 1."
 msgstr ""
+"Los umbrales de la función escalón deben ser estrictamente crecientes y "
+"mayores que 0, con un máximo de 1."
 
 msgid "Specify at least one cutoff below 1."
 msgstr ""
